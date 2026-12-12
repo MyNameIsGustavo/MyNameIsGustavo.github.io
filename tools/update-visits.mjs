@@ -6,8 +6,11 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 const SITE = process.env.GOATCOUNTER_SITE || 'mynameisgustavo';
 const START = '2026-12-01T00:00:00Z'; // início da contagem
 const OUT = new URL('../data/visits.json', import.meta.url);
-const TOKEN = process.env.GOATCOUNTER_TOKEN;
+// aceita o token colado com espaços, quebra de linha ou com "Bearer " na frente
+const TOKEN = (process.env.GOATCOUNTER_TOKEN || '').trim().replace(/^Bearer\s+/i, '').trim();
 if (!TOKEN) { console.log('GOATCOUNTER_TOKEN não definido: visitas não atualizadas.'); process.exit(0); }
+// diagnóstico sem expor o token (o log de um repositório público é público): só o tamanho e o formato
+console.log(`Token: ${TOKEN.length} caracteres, ${/^[a-z0-9]+$/i.test(TOKEN) ? 'só letras e números' : 'com caracteres inesperados'}.`);
 
 const hour = (d) => { const x = new Date(d); x.setUTCMinutes(0, 0, 0); return x.toISOString().replace('.000Z', 'Z'); };
 const end = hour(Date.now() + 3600e3); // até a próxima hora cheia, para incluir a hora atual
@@ -15,7 +18,15 @@ const api = async (path, params = {}) => {
   const url = new URL(`https://${SITE}.goatcounter.com/api/v0/${path}`);
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
   const r = await fetch(url, { headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' } });
-  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  if (!r.ok) {
+    // o GoatCounter explica o erro no corpo (JSON ou HTML): mostra só a mensagem
+    const body = await r.text();
+    const msg = (body.match(/"errors?"\s*:\s*"([^"]+)"/) || body.match(/<p>([^<]+)<\/p>/) || [])[1] || body.slice(0, 200);
+    const hint = r.status === 401 ? ' (token desconhecido: crie outra chave em goatcounter → seu usuário → API e cole no secret GOATCOUNTER_TOKEN)'
+      : r.status === 403 ? ' (falta a permissão de ler estatísticas na chave)'
+      : r.status === 404 ? ' (o secret GOATCOUNTER_TOKEN não é desta conta ou a chave não tem acesso a mynameisgustavo.goatcounter.com)' : '';
+    throw new Error(`${path}: HTTP ${r.status}: ${msg.trim()}${hint}`);
+  }
   return r.json();
 };
 const list = async (page, limit) => {
