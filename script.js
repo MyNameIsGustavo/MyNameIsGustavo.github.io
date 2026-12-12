@@ -19,7 +19,7 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261239';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261240';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
   let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
