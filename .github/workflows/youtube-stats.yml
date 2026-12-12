@@ -20,17 +20,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # cada fonte pode falhar sem impedir que as outras sejam salvas (a falha fica marcada no passo)
       - name: Buscar números do canal
         run: node tools/update-stats.mjs
+        continue-on-error: true
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - name: Buscar visitas do site
         run: node tools/update-visits.mjs
+        continue-on-error: true
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+      - name: Buscar atividade no GitHub
+        run: node tools/update-github.mjs
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Salvar se mudou
         run: |
-          if [ -z "$(git status --porcelain -- data/stats.json data/visits.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/)" ]; then
             echo "Nada a salvar."
             exit 0
           fi

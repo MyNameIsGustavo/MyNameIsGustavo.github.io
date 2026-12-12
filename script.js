@@ -17,7 +17,7 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261225';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261226';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
   let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let vFmt=()=>{};let kgRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
@@ -384,6 +384,19 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     const bar=document.createElement('span');bar.className='progress';bar.setAttribute('aria-hidden','true');nav.appendChild(bar);
     let tick=false;const prog=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${h>0?Math.min(1,scrollY/h):0})`;};
     addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(prog);}},{passive:true});addEventListener('resize',prog);prog();
+  }
+
+  /* microinterações: botões que acompanham levemente o cursor e cartões que inclinam com um brilho seguindo o mouse;
+     só com mouse (não em toque) e sem a opção de reduzir movimento. Funciona também nos cartões criados depois (vídeos recentes). */
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const MAG='.btn',TILT='.ys,.yl,.ytop a,.v-big';
+    const fx=(el,mag)=>{if(el.dataset.fx)return;el.dataset.fx=1;el.classList.add(mag?'mag':'tilt');
+      el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        if(mag){el.style.transform=`translate(${(x*8).toFixed(2)}px,${(y*6).toFixed(2)}px)`;return;}
+        el.style.transform=`perspective(800px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*5).toFixed(2)}deg) translateY(-2px)`;
+        el.style.setProperty('--mx',((x+.5)*100).toFixed(1)+'%');el.style.setProperty('--my',((y+.5)*100).toFixed(1)+'%');});
+      el.addEventListener('pointerleave',()=>{el.style.transform='';});};
+    document.addEventListener('pointerover',e=>{if(!(e.target instanceof Element))return;const m=e.target.closest(MAG);if(m)fx(m,true);const t=e.target.closest(TILT);if(t)fx(t,false);},{passive:true});
   }
 
   apply(lang);

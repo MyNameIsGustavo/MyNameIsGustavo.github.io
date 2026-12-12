@@ -1,0 +1,292 @@
+{
+  "updated": "2026-12-12T21:13:57.008Z",
+  "user": "MyNameIsGustavo",
+  "total": 223,
+  "activeDays": 73,
+  "streak": {
+    "current": 1,
+    "longest": 8
+  },
+  "best": {
+    "date": "2025-12-30",
+    "n": 11
+  },
+  "weeks": [
+    {
+      "start": "2025-12-07",
+      "n": 0
+    },
+    {
+      "start": "2025-12-14",
+      "n": 0
+    },
+    {
+      "start": "2025-12-21",
+      "n": 3
+    },
+    {
+      "start": "2025-12-28",
+      "n": 23
+    },
+    {
+      "start": "2026-01-04",
+      "n": 18
+    },
+    {
+      "start": "2026-01-11",
+      "n": 0
+    },
+    {
+      "start": "2026-01-18",
+      "n": 0
+    },
+    {
+      "start": "2026-01-25",
+      "n": 0
+    },
+    {
+      "start": "2026-02-01",
+      "n": 1
+    },
+    {
+      "start": "2026-02-08",
+      "n": 2
+    },
+    {
+      "start": "2026-02-15",
+      "n": 11
+    },
+    {
+      "start": "2026-02-22",
+      "n": 1
+    },
+    {
+      "start": "2026-03-01",
+      "n": 0
+    },
+    {
+      "start": "2026-03-08",
+      "n": 18
+    },
+    {
+      "start": "2026-03-15",
+      "n": 23
+    },
+    {
+      "start": "2026-03-22",
+      "n": 14
+    },
+    {
+      "start": "2026-03-29",
+      "n": 21
+    },
+    {
+      "start": "2026-04-05",
+      "n": 12
+    },
+    {
+      "start": "2026-04-12",
+      "n": 5
+    },
+    {
+      "start": "2026-04-19",
+      "n": 0
+    },
+    {
+      "start": "2026-04-26",
+      "n": 1
+    },
+    {
+      "start": "2026-05-03",
+      "n": 0
+    },
+    {
+      "start": "2026-05-10",
+      "n": 0
+    },
+    {
+      "start": "2026-05-17",
+      "n": 0
+    },
+    {
+      "start": "2026-05-24",
+      "n": 0
+    },
+    {
+      "start": "2026-05-31",
+      "n": 0
+    },
+    {
+      "start": "2026-06-07",
+      "n": 6
+    },
+    {
+      "start": "2026-06-14",
+      "n": 12
+    },
+    {
+      "start": "2026-06-21",
+      "n": 1
+    },
+    {
+      "start": "2026-06-28",
+      "n": 1
+    },
+    {
+      "start": "2026-07-05",
+      "n": 1
+    },
+    {
+      "start": "2026-07-12",
+      "n": 0
+    },
+    {
+      "start": "2026-07-19",
+      "n": 0
+    },
+    {
+      "start": "2026-07-26",
+      "n": 0
+    },
+    {
+      "start": "2026-08-02",
+      "n": 0
+    },
+    {
+      "start": "2026-08-09",
+      "n": 3
+    },
+    {
+      "start": "2026-08-16",
+      "n": 0
+    },
+    {
+      "start": "2026-08-23",
+      "n": 1
+    },
+    {
+      "start": "2026-08-30",
+      "n": 0
+    },
+    {
+      "start": "2026-09-06",
+      "n": 0
+    },
+    {
+      "start": "2026-09-13",
+      "n": 0
+    },
+    {
+      "start": "2026-09-20",
+      "n": 0
+    },
+    {
+      "start": "2026-09-27",
+      "n": 0
+    },
+    {
+      "start": "2026-10-04",
+      "n": 0
+    },
+    {
+      "start": "2026-10-11",
+      "n": 0
+    },
+    {
+      "start": "2026-10-18",
+      "n": 3
+    },
+    {
+      "start": "2026-10-25",
+      "n": 0
+    },
+    {
+      "start": "2026-11-01",
+      "n": 0
+    },
+    {
+      "start": "2026-11-08",
+      "n": 10
+    },
+    {
+      "start": "2026-11-15",
+      "n": 15
+    },
+    {
+      "start": "2026-11-22",
+      "n": 3
+    },
+    {
+      "start": "2026-11-29",
+      "n": 7
+    },
+    {
+      "start": "2026-12-06",
+      "n": 7
+    }
+  ],
+  "repos": {
+    "count": 22,
+    "stars": 11,
+    "recent": [
+      {
+        "name": "MyNameIsGustavo.github.io",
+        "url": "https://github.com/MyNameIsGustavo/MyNameIsGustavo.github.io",
+        "desc": "",
+        "lang": "HTML",
+        "stars": 0,
+        "pushed": "2026-12-12T20:58:05Z"
+      },
+      {
+        "name": "Hackaton_Backend_FIAP",
+        "url": "https://github.com/MyNameIsGustavo/Hackaton_Backend_FIAP",
+        "desc": "",
+        "lang": "TypeScript",
+        "stars": 0,
+        "pushed": "2026-04-11T00:45:06Z"
+      },
+      {
+        "name": "TechChallengeFase4",
+        "url": "https://github.com/MyNameIsGustavo/TechChallengeFase4",
+        "desc": "",
+        "lang": "TypeScript",
+        "stars": 0,
+        "pushed": "2026-02-18T23:12:32Z"
+      },
+      {
+        "name": "TechChallengeFase2",
+        "url": "https://github.com/MyNameIsGustavo/TechChallengeFase2",
+        "desc": "",
+        "lang": "HTML",
+        "stars": 0,
+        "pushed": "2026-02-17T19:47:17Z"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 38.5
+    },
+    {
+      "name": "HTML",
+      "pct": 31.6
+    },
+    {
+      "name": "C",
+      "pct": 10.1
+    },
+    {
+      "name": "Java",
+      "pct": 9.4
+    },
+    {
+      "name": "JavaScript",
+      "pct": 7
+    },
+    {
+      "name": "CSS",
+      "pct": 2.1
+    }
+  ]
+}
