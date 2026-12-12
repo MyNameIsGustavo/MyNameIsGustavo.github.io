@@ -26,11 +26,6 @@ jobs:
         continue-on-error: true
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-      - name: Buscar visitas do site
-        run: node tools/update-visits.mjs
-        continue-on-error: true
-        env:
-          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       - name: Salvar se mudou
         run: |
           if [ -z "$(git status --porcelain -- data/)" ]; then

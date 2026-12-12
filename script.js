@@ -1,8 +1,10 @@
 {
   const I18N=window.I18N=window.I18N||{};
-  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
-  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation"}};
+  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "Creator Economy", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
+  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas", "mIn": "Acercar", "mOut": "Alejar", "mEU": "Ver Europa y Marruecos", "mBR": "Ver Brasil", "mHome": "Ver el mapa completo"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation", "mIn": "Zoom in", "mOut": "Zoom out", "mEU": "Show Europe and Morocco", "mBR": "Show Brazil", "mHome": "Show the whole map"}};
   const PROJ_BR=[["Alberflex · TOTVS Protheus","Customizações em ADVPL","Desenvolvimento de customizações em <strong>ADVPL</strong> que estendem o <strong>Protheus</strong> para atender às regras e aos processos da Alberflex, integradas às rotinas padrão do <strong>ERP</strong>.",["ADVPL","TOTVS Protheus"]],["Alberflex · expedição e estoque","Gerenciador de Etiquetas","Conferência de entrada de estoque, montagem de carga e expedição integradas ao <strong>Protheus</strong>. A baixa é feita pela etiqueta de cada item, travando <strong>entregas erradas</strong> de móveis enviadas para todo o Brasil.",["Node.js","SQL Server","TOTVS Protheus"]],["Alberflex · uso interno da TI","Tool calling sobre o Protheus","Aplicação com <strong>LLM local</strong> que escolhe, para cada pergunta, a visão certa do banco do <strong>Protheus</strong> a partir de um catálogo em JSON, dando à equipe de TI respostas rápidas sem escrever SQL.",["Qwen3","LLM local","Tool calling"]],["Alberflex · base de conhecimento da TI","Assistente de IA com RAG","Assistente que roda <strong>localmente</strong> (Qwen3:4B via <strong>Ollama</strong>) e indexa a documentação técnica da TI e as visões de dados do <strong>ERP</strong>, reunindo o conhecimento técnico em consultas por linguagem natural.",["Qwen3","Ollama","RAG"]],["Alberflex · automação","Chamados automáticos","Rotina que identifica itens de pedido sem cadastro e abre automaticamente um chamado no <strong>helpdesk</strong>, tirando do fluxo manual um gargalo recorrente.",["Oracle","Automação","Helpdesk"]],["Alberflex · estrutura de produtos","BOM Explorer","Aplicação full stack que explode a estrutura de produtos com <strong>CTE recursiva</strong> e exibe a árvore hierárquica de componentes em uma interface navegável.",["React","TypeScript","Node.js","mssql"]],["Alberflex · dados","Integração Oracle ↔ SQL Server","Integração e <strong>migração de dados</strong> entre o <strong>ERP</strong> legado em <strong>Oracle</strong> e o <strong>Protheus</strong> em <strong>SQL Server</strong>, incluindo correções de dados em larga escala.",["Oracle","SQL Server","ETL"]],["Unicamp · pesquisa","When Documents Lie","Pesquisa em grupo no IC/Unicamp sobre envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos, com um auditor forense para atribuir respostas comprometidas.",["RAG","Segurança de LLMs","Pesquisa"]]];
+  /* títulos dos grupos do menu (não são links) */
+  const GROUPS={"pt-BR":{"intro":"Apresentação","career":"Carreira","study":"Pesquisa e estudos","community":"Comunidade","wrap":"Resumo e contato","social":"Redes"},"pt-PT":{"intro":"Apresentação","career":"Carreira","study":"Investigação e estudos","community":"Comunidade","wrap":"Resumo e contacto","social":"Redes"},"es":{"intro":"Presentación","career":"Carrera","study":"Investigación y estudios","community":"Comunidad","wrap":"Resumen y contacto","social":"Redes"},"en":{"intro":"Introduction","career":"Career","study":"Research and education","community":"Community","wrap":"Summary and contact","social":"Profiles"}};
   const LANGS=['pt-BR','pt-PT','es','en'];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const base={};document.querySelectorAll('[data-i]').forEach(el=>{base[el.dataset.i]=el.innerHTML;});
@@ -10,16 +12,16 @@
   try{const sv=localStorage.getItem('lang');if(LANGS.includes(sv))lang=sv;else{const n=(navigator.language||'').toLowerCase();if(n==='pt-pt')lang='pt-PT';else if(n.startsWith('es'))lang='es';else if(n.startsWith('en'))lang='en';}}catch(e){}
   const root=document.documentElement;
   const nav=document.querySelector('.nav');
-  const links=[...document.querySelectorAll('.links a')];
+  const links=[...document.querySelectorAll('.links .grp:not(.social)>a')];
   const burger=nav.querySelector('.burger');
   const langBox=nav.querySelector('.lang'),langBtn=langBox.querySelector('.lang-btn');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261233';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261234';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let vFmt=()=>{};let kgRender=()=>{};
+  let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
   const TECH={"totvs protheus":"totvs","totvs":"totvs","rm":"totvs","logix":"totvs","advpl":"totvs","oracle":"oracle","sql server":"sqlserver","mssql":"sqlserver","t-sql":"sqlserver","pl/sql":"oracle","node.js":"nodejs","react":"react","typescript":"typescript","java":"java","spring boot":"spring","aws":"aws","qwen3":"qwen",
@@ -28,7 +30,7 @@
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
   const ORG={Alberflex:["img/logos/alberflex.png",22,32],Unicamp:["img/logos/unicamp.png",94,96]};
   const orgLogo=c=>{const k=Object.keys(ORG).find(k=>c.startsWith(k));if(!k)return "";const [f,w,h]=ORG[k];return `<img src="${f}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async">`;};
-  const projHTML=([c,t,d,g])=>`<article class="card"><span class="ctx">${orgLogo(c)}${esc(c)}</span><h3>${esc(t)}</h3><p>${d}</p><div class="tags">${g.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`;
+  const projHTML=([c,t,d,g])=>{const [o,...r]=c.split(' · ');return `<article class="card"><p class="ctx">${orgLogo(c)}<b>${esc(o)}</b>${r.length?`<span>${esc(r.join(', '))}</span>`:''}</p><h3>${esc(t)}</h3><p>${d}</p><div class="tags">${g.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`;};
   let cardsLang=null;
   const render=l=>{
     lang=l;try{localStorage.setItem('lang',l)}catch(e){}
@@ -36,19 +38,20 @@
     const dict=(I18N[l]&&I18N[l].T)||{};
     document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;el.innerHTML=(l!=='pt-BR'&&dict[k]!==undefined)?dict[k]:base[k];});
     const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
-    if(cardsLang!==l){cardsLang=l;document.getElementById('cards').innerHTML=(l==='pt-BR'?PROJ_BR:I18N[l].P).map(projHTML).join('');rvAdd(document.querySelectorAll('#cards>.card'));}
+    if(cardsLang!==l){cardsLang=l;document.getElementById('cards').innerHTML=(l==='pt-BR'?PROJ_BR:I18N[l].P).map(projHTML).join('');}
     const N=NAMES[l];
     links.forEach(a=>{a.querySelector('span').textContent=N[a.getAttribute('href').slice(1)];});
+    nav.querySelectorAll('.gl[data-g]').forEach(p=>{p.textContent=GROUPS[l][p.dataset.g];});
     langBtn.querySelector('b').textContent=l.toUpperCase();
     langBtn.querySelector('.fl').src='img/flags/'+({'pt-BR':'br','pt-PT':'pt','es':'es','en':'gb'})[l]+'.png';
     langBtn.setAttribute('aria-label',UI[l].lang);
+    document.querySelectorAll('.mctl [data-l]').forEach(b=>b.setAttribute('aria-label',UI[l][b.dataset.l]));
     langBox.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-checked',b.dataset.lang===l));
     burger.setAttribute('aria-label',nav.classList.contains('open')?UI[l].close:UI[l].open);
     nav.querySelector('.collapse span').textContent=UI[l].collapse;
     lbLabel(l);
     ghRender(l);
     ytFmt(l);
-    vFmt(l);
     kgRender(l);
     techify();
     setNavH();
@@ -104,7 +107,7 @@
     const cards=[...document.querySelectorAll('.md')],tabs=[...document.querySelectorAll('.mtab')];
     const sel=c=>{cards.forEach(k=>k.classList.toggle('on',k.dataset.c===c));tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.c===c));};
     const hi=c=>{svgM.querySelectorAll('.v').forEach(p=>p.classList.toggle('hi',p.dataset.c===c));};
-    const showTip=(c,cx,cy)=>{const card=cards.find(k=>k.dataset.c===c);if(!card)return;const items=[...card.querySelectorAll('li b')].map(x=>`<li>${esc(x.textContent)}</li>`).join('');tip.innerHTML=`<b>${card.querySelector('svg').outerHTML}${esc(card.querySelector('h3').textContent)}</b><ul>${items}</ul>`;const r=box.getBoundingClientRect();let x=cx-r.left+14,y=cy-r.top+14;tip.classList.add('on');const tw=tip.offsetWidth,th=tip.offsetHeight;if(x+tw>r.width-8)x=cx-r.left-tw-14;if(y+th>r.height-8)y=cy-r.top-th-14;tip.style.left=Math.max(8,x)+'px';tip.style.top=Math.max(8,y)+'px';hi(c);};
+    const showTip=(c,cx,cy)=>{const card=cards.find(k=>k.dataset.c===c);if(!card)return;const items=[...card.querySelectorAll('li b')].map(x=>`<li>${esc(x.textContent)}</li>`).join('');tip.innerHTML=`<b>${(card.querySelector('.fl')||{outerHTML:''}).outerHTML}${esc(card.querySelector('h3').textContent)}</b><ul>${items}</ul>`;const r=box.getBoundingClientRect();let x=cx-r.left+14,y=cy-r.top+14;tip.classList.add('on');const tw=tip.offsetWidth,th=tip.offsetHeight;if(x+tw>r.width-8)x=cx-r.left-tw-14;if(y+th>r.height-8)y=cy-r.top-th-14;tip.style.left=Math.max(8,x)+'px';tip.style.top=Math.max(8,y)+'px';hi(c);};
     const hideTip=()=>{tip.classList.remove('on');hi(null);};
     svgM.addEventListener('pointermove',e=>{if(drag&&drag.moved)return;const t=e.target.closest('.v,.pin');if(t&&e.pointerType==='mouse')showTip(t.dataset.c,e.clientX,e.clientY);else if(e.pointerType==='mouse')hideTip();});
     svgM.addEventListener('pointerleave',()=>{if(!drag)hideTip();});
@@ -150,7 +153,7 @@
       let cells='',labels='',lastM=-1;
       days.forEach((d,i)=>{const k=i+d0,c=Math.floor(k/7),r=k%7,dt=new Date(d.date+'T12:00');
         if(r===0||i===0){const m=dt.getMonth();if(m!==lastM&&dt.getDate()<=7&&c>0){labels+=`<text x="${X+c*S}" y="10">${esc(mon.format(dt).replace('.',''))}</text>`;}if(dt.getDate()<=7)lastM=m;}
-        const n=d.count;cells+=`<rect class="gl${Math.min(4,d.level|0)}" x="${X+c*S}" y="${Y+r*S}" width="10" height="10" rx="2"><title>${n} ${n===1?u.ghOne:u.ghMany} · ${esc(fmt.format(dt))}</title></rect>`;});
+        const n=d.count;cells+=`<rect class="gl${Math.min(4,d.level|0)}" x="${X+c*S}" y="${Y+r*S}" width="10" height="10" rx="2"><title>${n} ${n===1?u.ghOne:u.ghMany}, ${esc(fmt.format(dt))}</title></rect>`;});
       [1,3,5].forEach(r=>{labels+=`<text x="0" y="${Y+r*S+8.5}">${esc(wd.format(new Date(2024,0,r,12)).replace('.',''))}</text>`;});
       const cols=Math.ceil((days.length+d0)/7);
       svg.setAttribute('viewBox',`0 0 ${X+cols*S+12} ${Y+7*S}`);svg.innerHTML=labels+cells;
@@ -161,28 +164,20 @@
     if(state!=='ok')fetch(`https://github-contributions-api.jogruber.de/v4/${encodeURIComponent(user)}?y=last`).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{if(!d||!Array.isArray(d.contributions)||!d.contributions.length)throw 0;data=d;state='ok';try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d}));}catch(e){}draw(ghL);}).catch(()=>{state='fail';draw(ghL);});
   }
 
-  /* números do canal no YouTube: valores fixos na página, formatados no idioma e com contagem ao aparecer na tela */
+  /* números do canal no YouTube: valores fixos na página, formatados no idioma */
   const ytBox=document.getElementById('youtube');
   if(ytBox){
-    let ytL='pt-BR',k=1;const grid=document.getElementById('ytStats');
-    /* só os totais fazem a contagem animada; os demais números aparecem já no valor final */
-    const hlYt=document.querySelector('.hl [data-hl="yt"]');
-    const put=()=>[...ytBox.querySelectorAll('[data-n]'),...(hlYt?[hlYt]:[])].forEach(el=>{el.textContent=Math.round(+el.dataset.n*(grid&&grid.contains(el)?k:1)).toLocaleString(ytL);});
+    let ytL='pt-BR';
+    const put=()=>ytBox.querySelectorAll('[data-n]').forEach(el=>{el.textContent=Math.round(+el.dataset.n).toLocaleString(ytL);});
     /* datas dos vídeos recentes no formato do idioma, no fuso de Brasília */
     const dates=()=>{let f;try{f=new Intl.DateTimeFormat(ytL,{day:'numeric',month:'short',year:'numeric',timeZone:'America/Sao_Paulo'});}catch(e){return;}
       ytBox.querySelectorAll('.yl time[datetime]').forEach(t=>{const d=new Date(t.getAttribute('datetime'));if(!isNaN(d))t.textContent=f.format(d);});};
     ytFmt=l=>{ytL=l;put();dates();};
-    if(grid&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
-      k=0;put();
-      const o=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();const t0=performance.now();
-        const step=t=>{const p=Math.min(1,(t-t0)/1400);k=1-Math.pow(1-p,3);put();if(p<1)requestAnimationFrame(step);};requestAnimationFrame(step);},{threshold:.5});
-      o.observe(grid);
-    }
     /* números atualizados todo dia pelo GitHub Actions em data/stats.json; sem o arquivo, ficam os da página */
     if(location.protocol!=='file:')fetch('data/stats.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{
       const set=(el,v)=>{if(el&&Number.isFinite(+v))el.dataset.n=+v;};
       const q=k=>ytBox.querySelector(`[data-yt="${k}"]`);
-      set(q('total'),d.total);set(hlYt,d.total);set(q('vc'),d.videos&&d.videos.count);set(q('vv'),d.videos&&d.videos.views);set(q('sc'),d.shorts&&d.shorts.count);set(q('sv'),d.shorts&&d.shorts.views);
+      set(q('total'),d.total);set(q('vc'),d.videos&&d.videos.count);set(q('vv'),d.videos&&d.videos.views);set(q('sc'),d.shorts&&d.shorts.count);set(q('sv'),d.shorts&&d.shorts.views);
       ytBox.querySelectorAll('.ytop a[data-top]').forEach(a=>{const t=d[a.dataset.top]&&d[a.dataset.top].top;if(!t||!t.id)return;
         if(a.dataset.id!==t.id){a.dataset.id=t.id;a.href=(a.dataset.top==='shorts'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+encodeURIComponent(t.id);a.querySelector('.t').textContent=t.title;}
         set(a.querySelector('em[data-n]'),t.views);});
@@ -196,21 +191,6 @@
       }
       put();dates();
     }).catch(()=>{});
-  }
-
-  /* visitas do site: data/visits.json, gerado todo dia pelo GitHub Actions a partir do GoatCounter; sem o arquivo, o bloco fica escondido */
-  const vBox=document.getElementById('visits');
-  if(vBox&&location.protocol!=='file:'){
-    let vd=null,vl='pt-BR';
-    const draw=l=>{if(!vd)return;vl=l;const nf=n=>(+n||0).toLocaleString(l),q=k=>vBox.querySelector(`[data-v="${k}"]`);
-      q('total').textContent=nf(vd.total);q('last30').textContent=nf(vd.last30);q('countries').textContent=nf(vd.countries&&vd.countries.count);
-      let dn=null;try{dn=new Intl.DisplayNames([l],{type:'region'});}catch(e){}
-      const bars=(ul,rows)=>{const max=Math.max(1,...rows.map(r=>r.n));
-        ul.innerHTML=rows.map(r=>`<li><span class="vn">${esc(r.name)}</span><span class="vc">${nf(r.n)}</span><i style="width:${(r.n/max*100).toFixed(1)}%"></i></li>`).join('');};
-      bars(q('c-list'),((vd.countries&&vd.countries.top)||[]).map(c=>{let n=c.id;try{n=(dn&&dn.of(c.id))||c.id;}catch(e){}return{name:n,n:c.count};}));
-    };
-    vFmt=l=>{vl=l;draw(l);};
-    fetch('data/visits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{if(!d||!(+d.total>0))return;vd=d;vBox.hidden=false;draw(vl);}).catch(()=>{});
   }
 
   /* grafo da carreira: o currículo em texto vira um grafo de conhecimento conforme a rolagem
@@ -367,41 +347,6 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(kl)build();});
   }
 
-  /* abertura com o nome: some sozinha em ~2,7 s, ou antes com clique, tecla ou rolagem */
-  if(root.classList.contains('intro-on')){
-    try{sessionStorage.setItem('intro','1');}catch(e){}
-    let done=false;const end=fast=>{if(done)return;done=true;if(fast){root.classList.add('intro-skip');setTimeout(()=>root.classList.remove('intro-on','intro-skip'),480);}else root.classList.remove('intro-on');
-      ['pointerdown','keydown','wheel','touchstart'].forEach(t=>removeEventListener(t,skip));};
-    const skip=()=>end(true);
-    ['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,skip,{passive:true}));
-    setTimeout(()=>end(false),2750);
-  }
-
-  /* rolagem suave: os blocos surgem ao entrar na tela, e uma linha dourada marca o progresso */
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
-    const io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.style.setProperty('--d',Math.min(i++,5)*80+'ms');el.classList.add('in');io.unobserve(el);const done=ev=>{if(ev.target!==el||ev.propertyName!=='opacity')return;el.removeEventListener('transitionend',done);el.classList.remove('rv','in');el.style.removeProperty('--d');};el.addEventListener('transitionend',done);});},{rootMargin:'0px 0px -8% 0px'});
-    rvAdd=els=>els.forEach(el=>{el.classList.remove('in');el.classList.add('rv');io.observe(el);});
-    const GROUP='.tl,#cards,.tk,.list,.certs,.facts,.sched,.hl';
-    const els=[...document.querySelectorAll('.me,.hero-main>*,.sec-head')];
-    document.querySelectorAll('.sec-body').forEach(b=>[...b.children].forEach(c=>{if(c.matches(GROUP))els.push(...c.children);else els.push(c);}));
-    rvAdd(els);
-    const bar=document.createElement('span');bar.className='progress';bar.setAttribute('aria-hidden','true');nav.appendChild(bar);
-    let tick=false;const prog=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${h>0?Math.min(1,scrollY/h):0})`;};
-    addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(prog);}},{passive:true});addEventListener('resize',prog);prog();
-  }
-
-  /* microinterações: botões que acompanham levemente o cursor e cartões que inclinam com um brilho seguindo o mouse;
-     só com mouse (não em toque) e sem a opção de reduzir movimento. Funciona também nos cartões criados depois (vídeos recentes). */
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const MAG='.btn',TILT='.ys,.yl,.ytop a,.v-big';
-    const fx=(el,mag)=>{if(el.dataset.fx)return;el.dataset.fx=1;el.classList.add(mag?'mag':'tilt');
-      el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-        if(mag){el.style.transform=`translate(${(x*8).toFixed(2)}px,${(y*6).toFixed(2)}px)`;return;}
-        el.style.transform=`perspective(800px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*5).toFixed(2)}deg) translateY(-2px)`;
-        el.style.setProperty('--mx',((x+.5)*100).toFixed(1)+'%');el.style.setProperty('--my',((y+.5)*100).toFixed(1)+'%');});
-      el.addEventListener('pointerleave',()=>{el.style.transform='';});};
-    document.addEventListener('pointerover',e=>{if(!(e.target instanceof Element))return;const m=e.target.closest(MAG);if(m)fx(m,true);const t=e.target.closest(TILT);if(t)fx(t,false);},{passive:true});
-  }
 
   apply(lang);
   if(document.fonts)document.fonts.ready.then(setNavH);
