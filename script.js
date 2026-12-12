@@ -1,7 +1,7 @@
 {
   const I18N=window.I18N=window.I18N||{};
   const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
-  const UI={"pt-BR": {"vPhone": "Celular", "vDesk": "Computador", "vTab": "Tablet", "vDirect": "Direto", "vDay": "{n} visitas em {d}", "vDay1": "1 visita em {d}", "ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "pt-PT": {"vPhone": "Telemóvel", "vDesk": "Computador", "vTab": "Tablet", "vDirect": "Direto", "vDay": "{n} visitas em {d}", "vDay1": "1 visita em {d}", "ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "es": {"vPhone": "Móvil", "vDesk": "Ordenador", "vTab": "Tableta", "vDirect": "Directo", "vDay": "{n} visitas el {d}", "vDay1": "1 visita el {d}", "ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas"}, "en": {"vPhone": "Phone", "vDesk": "Desktop", "vTab": "Tablet", "vDirect": "Direct", "vDay": "{n} visits on {d}", "vDay1": "1 visit on {d}", "ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation"}};
+  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation"}};
   const PROJ_BR=[["Alberflex · TOTVS Protheus","Customizações em ADVPL","Desenvolvimento de customizações em <strong>ADVPL</strong> que estendem o <strong>Protheus</strong> para atender às regras e aos processos da Alberflex, integradas às rotinas padrão do <strong>ERP</strong>.",["ADVPL","TOTVS Protheus"]],["Alberflex · expedição e estoque","Gerenciador de Etiquetas","Conferência de entrada de estoque, montagem de carga e expedição integradas ao <strong>Protheus</strong>. A baixa é feita pela etiqueta de cada item, travando <strong>entregas erradas</strong> de móveis enviadas para todo o Brasil.",["Node.js","SQL Server","TOTVS Protheus"]],["Alberflex · uso interno da TI","Tool calling sobre o Protheus","Aplicação com <strong>LLM local</strong> que escolhe, para cada pergunta, a visão certa do banco do <strong>Protheus</strong> a partir de um catálogo em JSON, dando à equipe de TI respostas rápidas sem escrever SQL.",["Qwen3","LLM local","Tool calling"]],["Alberflex · automação","Chamados automáticos","Rotina que identifica itens de pedido sem cadastro e abre automaticamente um chamado no <strong>helpdesk</strong>, tirando do fluxo manual um gargalo recorrente.",["Oracle","Automação","Helpdesk"]],["Alberflex · estrutura de produtos","BOM Explorer","Aplicação full stack que explode a estrutura de produtos com <strong>CTE recursiva</strong> e exibe a árvore hierárquica de componentes em uma interface navegável.",["React","TypeScript","Node.js","mssql"]],["Alberflex · dados","Integração Oracle ↔ SQL Server","Integração e <strong>migração de dados</strong> entre o <strong>ERP</strong> legado em <strong>Oracle</strong> e o <strong>Protheus</strong> em <strong>SQL Server</strong>, incluindo correções de dados em larga escala.",["Oracle","SQL Server","ETL"]],["Unicamp · pesquisa","When Documents Lie","Pesquisa em grupo no IC/Unicamp sobre envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos, com um auditor forense para atribuir respostas comprometidas.",["RAG","Segurança de LLMs","Pesquisa"]]];
   const LANGS=['pt-BR','pt-PT','es','en'];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,7 +17,7 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261224';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261225';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
   let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let vFmt=()=>{};let kgRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
@@ -198,26 +198,12 @@
   const vBox=document.getElementById('visits');
   if(vBox&&location.protocol!=='file:'){
     let vd=null,vl='pt-BR';
-    const svg=vBox.querySelector('.v-spark svg'),tip=vBox.querySelector('.v-tip');
-    const draw=l=>{if(!vd)return;vl=l;const u=UI[l],nf=n=>(+n||0).toLocaleString(l),q=k=>vBox.querySelector(`[data-v="${k}"]`);
+    const draw=l=>{if(!vd)return;vl=l;const nf=n=>(+n||0).toLocaleString(l),q=k=>vBox.querySelector(`[data-v="${k}"]`);
       q('total').textContent=nf(vd.total);q('last30').textContent=nf(vd.last30);q('countries').textContent=nf(vd.countries&&vd.countries.count);
       let dn=null;try{dn=new Intl.DisplayNames([l],{type:'region'});}catch(e){}
-      const bars=(ul,rows,pct)=>{const max=Math.max(1,...rows.map(r=>r.n)),sum=rows.reduce((a,r)=>a+r.n,0)||1;
-        ul.innerHTML=rows.map(r=>`<li><span class="vn">${esc(r.name)}</span><span class="vc">${pct?Math.round(r.n/sum*100)+'%':nf(r.n)}</span><i style="width:${(r.n/max*100).toFixed(1)}%"></i></li>`).join('');};
+      const bars=(ul,rows)=>{const max=Math.max(1,...rows.map(r=>r.n));
+        ul.innerHTML=rows.map(r=>`<li><span class="vn">${esc(r.name)}</span><span class="vc">${nf(r.n)}</span><i style="width:${(r.n/max*100).toFixed(1)}%"></i></li>`).join('');};
       bars(q('c-list'),((vd.countries&&vd.countries.top)||[]).map(c=>{let n=c.id;try{n=(dn&&dn.of(c.id))||c.id;}catch(e){}return{name:n,n:c.count};}));
-      const dv=vd.devices||{};bars(q('d-list'),[['phone',u.vPhone],['desktop',u.vDesk],['tablet',u.vTab]].map(([k,n])=>({name:n,n:+dv[k]||0})).filter(r=>r.n).sort((a,b)=>b.n-a.n),true);
-      bars(q('r-list'),(vd.referrers||[]).map(r=>({name:(!r.name||/^\(.*\)$/.test(r.name))?u.vDirect:r.name,n:r.count})));
-      /* visitas por dia nos últimos 30 dias: uma barra por dia, com dica ao passar o mouse ou tocar */
-      const D=(vd.daily||[]).slice(-30),W=300,H=64,n=D.length||1,g=2,bw=(W-g*(n-1))/n,mx=Math.max(1,...D.map(x=>x.n));
-      const df=new Intl.DateTimeFormat(l,{day:'numeric',month:'short',timeZone:'UTC'});
-      svg.innerHTML=D.map((x,i)=>{const h=x.n?Math.max(3,x.n/mx*(H-4)):1.5;return `<rect x="${(i*(bw+g)).toFixed(2)}" y="${(H-h).toFixed(2)}" width="${bw.toFixed(2)}" height="${h.toFixed(2)}" rx="1.5" class="${x.n?'':'z'}"/>`;}).join('');
-      svg.setAttribute('aria-label',D.map(x=>`${df.format(new Date(x.day+'T00:00:00Z'))}: ${x.n}`).join(', '));
-      const show=i=>{if(i<0){tip.classList.remove('on');svg.querySelectorAll('.on').forEach(r=>r.classList.remove('on'));return;}const x=D[i];
-        svg.querySelectorAll('rect').forEach((r,j)=>r.classList.toggle('on',j===i));
-        tip.textContent=(x.n===1?u.vDay1:u.vDay).replace('{n}',nf(x.n)).replace('{d}',df.format(new Date(x.day+'T00:00:00Z')));
-        tip.style.left=((i+.5)/n*100)+'%';tip.classList.add('on');};
-      svg.onpointermove=e=>{const b=svg.getBoundingClientRect();show(Math.min(n-1,Math.max(0,Math.floor((e.clientX-b.left)/b.width*n))));};
-      svg.onpointerleave=()=>show(-1);
     };
     vFmt=l=>{vl=l;draw(l);};
     fetch('data/visits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{if(!d||!(+d.total>0))return;vd=d;vBox.hidden=false;draw(vl);}).catch(()=>{});
@@ -282,7 +268,10 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     /* posição de cada nó: largo (desktop) e alto (celular); o rótulo fica à direita do ponto */
     const LAY={
       wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],rag:[160,372],qwen:[70,440],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450]}},
-      tall:{w:360,h:560,fs:11,lh:20,tx:24,pos:{me:[150,290],alb:[165,215],prot:[205,120],totvs:[140,48],sql:[255,200],ora:[265,275],logix:[66,150],rt:[8,88],etq:[150,392],react:[196,470],rag:[52,382],qwen:[18,458],uni:[20,330],isep:[24,218],fiap:[70,190],yt:[60,535]}}
+      tall:{w:320,h:500,fs:12,lh:21,tx:22,el:10.5,
+        /* onde fica o rótulo de cada ligação, de 0 (origem) a 1 (destino), na ordem de EDGES; ajustado para nenhum texto encostar em outro */
+        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.42,.5,.74,.5,.59,.53,.46],
+        pos:{me:[122,267],alb:[159,174],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],rag:[48,412],qwen:[20,466],uni:[13,332],isep:[10,190],fiap:[24,140],yt:[96,488]}}
     };
     const svg=kgSec.querySelector('.kg-svg'),sr=kgSec.querySelector('.kg-sr'),track=kgSec.querySelector('.kg-track'),sticky=kgSec.querySelector('.kg-sticky');
     const steps=[...kgSec.querySelectorAll('.kg-step')],pills=[...kgSec.querySelectorAll('.kg-pills button')];
@@ -327,7 +316,7 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
       /* ligações */
       EDGES.forEach(([a,b,k],i)=>{const [x1,y1]=P[a],[x2,y2]=P[b],g=mk('g',{'data-a':a,'data-b':b},gEdges);
         const len=Math.hypot(x2-x1,y2-y1);const ln=mk('line',{x1,y1,x2,y2},g);ln.style.setProperty('--len',len.toFixed(1));g.style.setProperty('--d',(.35+i*.04).toFixed(2)+'s');
-        const tx=mk('text',{x:(x1+x2)/2,y:(y1+y2)/2+3,'text-anchor':'middle','font-size':mq.matches?7.5:9},g);tx.textContent=D.e[k];});
+        const t=(L.lt&&L.lt[i])||.5,tx=mk('text',{x:x1+(x2-x1)*t,y:y1+(y2-y1)*t+3,'text-anchor':'middle','font-size':L.el||9},g);tx.textContent=D.e[k];});
       /* nós: começam sobre o texto da entidade e viajam até a posição no grafo */
       const seen={};
       occ.forEach(o=>{const first=!seen[o.id];seen[o.id]=1;
