@@ -18,5 +18,25 @@
       "title": "Pós-Tech na FIAP",
       "views": 1800
     }
-  }
+  },
+  "latest": [
+    {
+      "id": "L-AumYepjkA",
+      "title": "Faculdade de TI ainda vale a pena? Minha opinião",
+      "published": "2026-10-16T22:10:19Z",
+      "views": 49
+    },
+    {
+      "id": "IAAMyfLn21Y",
+      "title": "Vibe coding funciona? Como eu programo com IA",
+      "published": "2026-10-14T22:24:48Z",
+      "views": 69
+    },
+    {
+      "id": "9Aobd4aURUk",
+      "title": "Intercâmbio em Portugal pela FIAP: estudei IA no Porto (ISEP)",
+      "published": "2026-10-13T22:00:08Z",
+      "views": 83
+    }
+  ]
 }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada | Gustavo Rocha</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1424">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0B1424;--gold:#C9A96E;--gold-2:#DCC28F;--ink:#ECE8E1;--mute:#AFB4BD;--faint:#8E96A4;--rule:rgba(236,232,225,.10);--rule-2:rgba(236,232,225,.20);
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;display:grid;place-items:center;padding:32px 22px;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(800px 500px at 80% 10%,rgba(201,169,110,.10),transparent 60%),linear-gradient(rgba(236,232,225,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(236,232,225,.03) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+main{width:100%;max-width:560px}
+.code{display:flex;align-items:center;gap:14px;margin:0;font:500 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.code::before{content:"";width:36px;height:2px;background:var(--gold)}
+.big{margin:22px 0 0;font:500 clamp(96px,24vw,168px)/.9 var(--mono);letter-spacing:-.04em;color:var(--gold)}
+h1{margin:26px 0 0;font-weight:600;font-size:clamp(26px,5vw,34px);line-height:1.2;letter-spacing:-.01em}
+p.msg{margin:12px 0 0;color:var(--mute)}
+.path{margin:18px 0 0;padding:10px 14px;border:1px solid var(--rule);border-radius:6px;font:400 13px/1.5 var(--mono);color:var(--faint);overflow-wrap:anywhere}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 20px;border-radius:6px;font:500 15px/1 var(--sans);text-decoration:none;transition:background-color .15s,border-color .15s,color .15s}
+.btn svg{width:17px;height:17px;flex:none}
+.solid{background:var(--gold);color:#0B1424}
+.solid:hover,.solid:focus-visible{background:var(--gold-2)}
+.ghost{border:1px solid var(--rule-2);color:var(--ink)}
+.ghost:hover,.ghost:focus-visible{border-color:var(--gold);color:var(--gold-2)}
+:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+@media (max-width:480px){.btn{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<main>
+  <p class="code" data-t="k">Erro 404</p>
+  <p class="big" aria-hidden="true">404</p>
+  <h1 data-t="h">Esta página não existe</h1>
+  <p class="msg" data-t="m">O endereço pode ter mudado ou foi digitado errado. O conteúdo do site continua todo na página inicial.</p>
+  <p class="path" id="path"></p>
+  <div class="cta">
+    <a class="btn solid" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h5v-6h4v6h5V9"/></svg><span data-t="b1">Voltar ao início</span></a>
+    <a class="btn ghost" href="/#contato"><span data-t="b2">Falar comigo</span></a>
+  </div>
+</main>
+<script>
+(function(){
+  var T={
+    'pt-PT':{k:'Erro 404',h:'Esta página não existe',m:'O endereço pode ter mudado ou foi escrito incorretamente. Todo o conteúdo do site continua na página inicial.',b1:'Voltar ao início',b2:'Falar comigo',t:'Página não encontrada'},
+    en:{k:'Error 404',h:'This page doesn’t exist',m:'The address may have changed or been mistyped. Everything on the site is still on the home page.',b1:'Back to home',b2:'Get in touch',t:'Page not found'},
+    es:{k:'Error 404',h:'Esta página no existe',m:'La dirección puede haber cambiado o estar mal escrita. Todo el contenido del sitio sigue en la página de inicio.',b1:'Volver al inicio',b2:'Contactarme',t:'Página no encontrada'}
+  };
+  var l=null;try{l=localStorage.getItem('lang')}catch(e){}
+  if(!l){var n=(navigator.language||'').toLowerCase();l=n==='pt-pt'?'pt-PT':n.indexOf('es')===0?'es':n.indexOf('en')===0?'en':'pt-BR';}
+  var d=T[l];
+  if(d){document.documentElement.lang=l;document.title=d.t+' | Gustavo Rocha';
+    [].forEach.call(document.querySelectorAll('[data-t]'),function(el){if(d[el.dataset.t])el.textContent=d[el.dataset.t];});}
+  document.getElementById('path').textContent=location.pathname+location.search;
+})();
+window.goatcounter={path:function(p){return '404'+p;}};
+</script>
+<script data-goatcounter="https://mynameisgustavo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

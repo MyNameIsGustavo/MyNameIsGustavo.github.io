@@ -1,7 +1,7 @@
 {
   const I18N=window.I18N=window.I18N||{};
-  const NAMES={"pt-BR": {"inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
-  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation"}};
+  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
+  const UI={"pt-BR": {"vPhone": "Celular", "vDesk": "Computador", "vTab": "Tablet", "vDirect": "Direto", "vDay": "{n} visitas em {d}", "vDay1": "1 visita em {d}", "ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "pt-PT": {"vPhone": "Telemóvel", "vDesk": "Computador", "vTab": "Tablet", "vDirect": "Direto", "vDay": "{n} visitas em {d}", "vDay1": "1 visita em {d}", "ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas"}, "es": {"vPhone": "Móvil", "vDesk": "Ordenador", "vTab": "Tableta", "vDirect": "Directo", "vDay": "{n} visitas el {d}", "vDay1": "1 visita el {d}", "ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas"}, "en": {"vPhone": "Phone", "vDesk": "Desktop", "vTab": "Tablet", "vDirect": "Direct", "vDay": "{n} visits on {d}", "vDay1": "1 visit on {d}", "ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation"}};
   const PROJ_BR=[["Alberflex · TOTVS Protheus","Customizações em ADVPL","Desenvolvimento de customizações em <strong>ADVPL</strong> que estendem o <strong>Protheus</strong> para atender às regras e aos processos da Alberflex, integradas às rotinas padrão do <strong>ERP</strong>.",["ADVPL","TOTVS Protheus"]],["Alberflex · expedição e estoque","Gerenciador de Etiquetas","Conferência de entrada de estoque, montagem de carga e expedição integradas ao <strong>Protheus</strong>. A baixa é feita pela etiqueta de cada item, travando <strong>entregas erradas</strong> de móveis enviadas para todo o Brasil.",["Node.js","SQL Server","TOTVS Protheus"]],["Alberflex · uso interno da TI","Tool calling sobre o Protheus","Aplicação com <strong>LLM local</strong> que escolhe, para cada pergunta, a visão certa do banco do <strong>Protheus</strong> a partir de um catálogo em JSON, dando à equipe de TI respostas rápidas sem escrever SQL.",["Qwen3","LLM local","Tool calling"]],["Alberflex · automação","Chamados automáticos","Rotina que identifica itens de pedido sem cadastro e abre automaticamente um chamado no <strong>helpdesk</strong>, tirando do fluxo manual um gargalo recorrente.",["Oracle","Automação","Helpdesk"]],["Alberflex · estrutura de produtos","BOM Explorer","Aplicação full stack que explode a estrutura de produtos com <strong>CTE recursiva</strong> e exibe a árvore hierárquica de componentes em uma interface navegável.",["React","TypeScript","Node.js","mssql"]],["Alberflex · dados","Integração Oracle ↔ SQL Server","Integração e <strong>migração de dados</strong> entre o <strong>ERP</strong> legado em <strong>Oracle</strong> e o <strong>Protheus</strong> em <strong>SQL Server</strong>, incluindo correções de dados em larga escala.",["Oracle","SQL Server","ETL"]],["Unicamp · pesquisa","When Documents Lie","Pesquisa em grupo no IC/Unicamp sobre envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos, com um auditor forense para atribuir respostas comprometidas.",["RAG","Segurança de LLMs","Pesquisa"]]];
   const LANGS=['pt-BR','pt-PT','es','en'];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,9 +17,9 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261220';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261224';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};
+  let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let vFmt=()=>{};let kgRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
   const TECH={"totvs protheus":"totvs","totvs":"totvs","rm":"totvs","logix":"totvs","advpl":"totvs","oracle":"oracle","sql server":"sqlserver","mssql":"sqlserver","t-sql":"sqlserver","pl/sql":"oracle","node.js":"nodejs","react":"react","typescript":"typescript","java":"java","spring boot":"spring","aws":"aws","qwen3":"qwen",
@@ -48,6 +48,8 @@
     lbLabel(l);
     ghRender(l);
     ytFmt(l);
+    vFmt(l);
+    kgRender(l);
     techify();
     setNavH();
   };
@@ -158,10 +160,14 @@
   /* números do canal no YouTube: valores fixos na página, formatados no idioma e com contagem ao aparecer na tela */
   const ytBox=document.getElementById('youtube');
   if(ytBox){
-    const nums=[...ytBox.querySelectorAll('[data-n]')];let ytL='pt-BR',k=1;
-    const put=()=>nums.forEach(el=>{el.textContent=Math.round(+el.dataset.n*k).toLocaleString(ytL);});
-    ytFmt=l=>{ytL=l;put();};
-    const grid=document.getElementById('ytStats');
+    let ytL='pt-BR',k=1;const grid=document.getElementById('ytStats');
+    /* só os totais fazem a contagem animada; os demais números aparecem já no valor final */
+    const hlYt=document.querySelector('.hl [data-hl="yt"]');
+    const put=()=>[...ytBox.querySelectorAll('[data-n]'),...(hlYt?[hlYt]:[])].forEach(el=>{el.textContent=Math.round(+el.dataset.n*(grid&&grid.contains(el)?k:1)).toLocaleString(ytL);});
+    /* datas dos vídeos recentes no formato do idioma, no fuso de Brasília */
+    const dates=()=>{let f;try{f=new Intl.DateTimeFormat(ytL,{day:'numeric',month:'short',year:'numeric',timeZone:'America/Sao_Paulo'});}catch(e){return;}
+      ytBox.querySelectorAll('.yl time[datetime]').forEach(t=>{const d=new Date(t.getAttribute('datetime'));if(!isNaN(d))t.textContent=f.format(d);});};
+    ytFmt=l=>{ytL=l;put();dates();};
     if(grid&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
       k=0;put();
       const o=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();const t0=performance.now();
@@ -172,19 +178,217 @@
     if(location.protocol!=='file:')fetch('data/stats.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{
       const set=(el,v)=>{if(el&&Number.isFinite(+v))el.dataset.n=+v;};
       const q=k=>ytBox.querySelector(`[data-yt="${k}"]`);
-      set(q('total'),d.total);set(q('vc'),d.videos&&d.videos.count);set(q('vv'),d.videos&&d.videos.views);set(q('sc'),d.shorts&&d.shorts.count);set(q('sv'),d.shorts&&d.shorts.views);
+      set(q('total'),d.total);set(hlYt,d.total);set(q('vc'),d.videos&&d.videos.count);set(q('vv'),d.videos&&d.videos.views);set(q('sc'),d.shorts&&d.shorts.count);set(q('sv'),d.shorts&&d.shorts.views);
       ytBox.querySelectorAll('.ytop a[data-top]').forEach(a=>{const t=d[a.dataset.top]&&d[a.dataset.top].top;if(!t||!t.id)return;
         if(a.dataset.id!==t.id){a.dataset.id=t.id;a.href=(a.dataset.top==='shorts'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+encodeURIComponent(t.id);a.querySelector('.t').textContent=t.title;}
         set(a.querySelector('em[data-n]'),t.views);});
-      put();
+      /* vídeos mais recentes: refaz os cartões só se a lista mudou */
+      const box=document.getElementById('ytLatest'),L=Array.isArray(d.latest)?d.latest.filter(v=>v&&/^[\w-]{6,20}$/.test(v.id)):[];
+      if(box&&L.length){
+        const ids=L.map(v=>v.id).join(),cur=[...box.querySelectorAll('.yl')].map(a=>a.dataset.id).join();
+        if(ids!==cur){const lbl=(ytBox.querySelector('[data-i="yt5"]')||{}).innerHTML||'';
+          box.innerHTML=L.map(v=>`<a class="yl" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener" data-id="${v.id}"><span class="yl-img"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></span><span class="yl-t">${esc(v.title||'')}</span><span class="yl-k"><time datetime="${esc(v.published||'')}"></time><span class="sep"> · </span><em data-n="0"></em> <i data-i="yt5">${lbl}</i></span></a>`).join('');}
+        box.querySelectorAll('.yl').forEach((a,i)=>set(a.querySelector('em[data-n]'),L[i].views));
+      }
+      put();dates();
     }).catch(()=>{});
+  }
+
+  /* visitas do site: data/visits.json, gerado todo dia pelo GitHub Actions a partir do GoatCounter; sem o arquivo, o bloco fica escondido */
+  const vBox=document.getElementById('visits');
+  if(vBox&&location.protocol!=='file:'){
+    let vd=null,vl='pt-BR';
+    const svg=vBox.querySelector('.v-spark svg'),tip=vBox.querySelector('.v-tip');
+    const draw=l=>{if(!vd)return;vl=l;const u=UI[l],nf=n=>(+n||0).toLocaleString(l),q=k=>vBox.querySelector(`[data-v="${k}"]`);
+      q('total').textContent=nf(vd.total);q('last30').textContent=nf(vd.last30);q('countries').textContent=nf(vd.countries&&vd.countries.count);
+      let dn=null;try{dn=new Intl.DisplayNames([l],{type:'region'});}catch(e){}
+      const bars=(ul,rows,pct)=>{const max=Math.max(1,...rows.map(r=>r.n)),sum=rows.reduce((a,r)=>a+r.n,0)||1;
+        ul.innerHTML=rows.map(r=>`<li><span class="vn">${esc(r.name)}</span><span class="vc">${pct?Math.round(r.n/sum*100)+'%':nf(r.n)}</span><i style="width:${(r.n/max*100).toFixed(1)}%"></i></li>`).join('');};
+      bars(q('c-list'),((vd.countries&&vd.countries.top)||[]).map(c=>{let n=c.id;try{n=(dn&&dn.of(c.id))||c.id;}catch(e){}return{name:n,n:c.count};}));
+      const dv=vd.devices||{};bars(q('d-list'),[['phone',u.vPhone],['desktop',u.vDesk],['tablet',u.vTab]].map(([k,n])=>({name:n,n:+dv[k]||0})).filter(r=>r.n).sort((a,b)=>b.n-a.n),true);
+      bars(q('r-list'),(vd.referrers||[]).map(r=>({name:(!r.name||/^\(.*\)$/.test(r.name))?u.vDirect:r.name,n:r.count})));
+      /* visitas por dia nos últimos 30 dias: uma barra por dia, com dica ao passar o mouse ou tocar */
+      const D=(vd.daily||[]).slice(-30),W=300,H=64,n=D.length||1,g=2,bw=(W-g*(n-1))/n,mx=Math.max(1,...D.map(x=>x.n));
+      const df=new Intl.DateTimeFormat(l,{day:'numeric',month:'short',timeZone:'UTC'});
+      svg.innerHTML=D.map((x,i)=>{const h=x.n?Math.max(3,x.n/mx*(H-4)):1.5;return `<rect x="${(i*(bw+g)).toFixed(2)}" y="${(H-h).toFixed(2)}" width="${bw.toFixed(2)}" height="${h.toFixed(2)}" rx="1.5" class="${x.n?'':'z'}"/>`;}).join('');
+      svg.setAttribute('aria-label',D.map(x=>`${df.format(new Date(x.day+'T00:00:00Z'))}: ${x.n}`).join(', '));
+      const show=i=>{if(i<0){tip.classList.remove('on');svg.querySelectorAll('.on').forEach(r=>r.classList.remove('on'));return;}const x=D[i];
+        svg.querySelectorAll('rect').forEach((r,j)=>r.classList.toggle('on',j===i));
+        tip.textContent=(x.n===1?u.vDay1:u.vDay).replace('{n}',nf(x.n)).replace('{d}',df.format(new Date(x.day+'T00:00:00Z')));
+        tip.style.left=((i+.5)/n*100)+'%';tip.classList.add('on');};
+      svg.onpointermove=e=>{const b=svg.getBoundingClientRect();show(Math.min(n-1,Math.max(0,Math.floor((e.clientX-b.left)/b.width*n))));};
+      svg.onpointerleave=()=>show(-1);
+    };
+    vFmt=l=>{vl=l;draw(l);};
+    fetch('data/visits.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{if(!d||!(+d.total>0))return;vd=d;vBox.hidden=false;draw(vl);}).catch(()=>{});
+  }
+
+  /* grafo da carreira: o currículo em texto vira um grafo de conhecimento conforme a rolagem
+     etapas: 0 documento · 1 entidades marcadas · 2 nós e ligações */
+  const kgSec=document.getElementById('grafo');
+  if(kgSec){
+    const KG={
+      'pt-BR':{doc:`# {me|Gustavo Rocha} · Analista de TI
+## Experiência
+Na {alb|Alberflex} (2025–2026), participei da implantação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 usuários.
+Adequei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
+Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
+Criei o {etq|Gerenciador de Etiquetas} em {react|React e Node.js} e um assistente com {rag|RAG} local usando {qwen|Qwen3}.
+## Formação
+Pós em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
+Aluno especial na {uni|Unicamp}, pesquisando {rag|RAG} e LLMs.
+## Canal
+Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
+        e:{worked:'trabalhou_em',impl:'implantou',with:'com',uses:'usa',adapt:'adequado_à',migr:'migrado_para',runs:'roda_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'pesquisa',special:'aluno_especial',hosts:'apresenta'}},
+      'pt-PT':{doc:`# {me|Gustavo Rocha} · Analista de TI
+## Experiência
+Na {alb|Alberflex} (2025–2026), participei na implementação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 utilizadores.
+Adaptei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
+Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
+Criei o {etq|Gestor de Etiquetas} em {react|React e Node.js} e um assistente com {rag|RAG} local a usar o {qwen|Qwen3}.
+## Formação
+Pós-graduação em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
+Aluno especial na {uni|Unicamp}, a investigar {rag|RAG} e LLMs.
+## Canal
+Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
+        e:{worked:'trabalhou_em',impl:'implementou',with:'com',uses:'usa',adapt:'adaptado_à',migr:'migrado_para',runs:'corre_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'investiga',special:'aluno_especial',hosts:'apresenta'}},
+      en:{doc:`# {me|Gustavo Rocha} · IT Analyst
+## Experience
+At {alb|Alberflex} (2025–2026), I helped deploy {prot|TOTVS Protheus} with {totvs|TOTVS Brasil} for more than 300 users.
+I adapted {logix|TOTVS Logix} to the {rt|2026 tax reform}.
+I migrated data from {ora|Oracle} to {sql|SQL Server}.
+I built the {etq|Label Manager} with {react|React and Node.js} and an assistant using local {rag|RAG} with {qwen|Qwen3}.
+## Education
+Postgrad in Full Stack at {fiap|FIAP} and AI at {isep|ISEP}, in Porto.
+Special student at {uni|Unicamp}, researching {rag|RAG} and LLMs.
+## Channel
+Videos on IT, careers and AI on {yt|YouTube}.`,
+        e:{worked:'worked_at',impl:'deployed',with:'with',uses:'uses',adapt:'adapted_to',migr:'migrated_to',runs:'runs_on',built:'built',stack:'built_with',studied:'studied_at',research:'researches',special:'special_student',hosts:'hosts'}},
+      es:{doc:`# {me|Gustavo Rocha} · Analista de TI
+## Experiencia
+En {alb|Alberflex} (2025–2026), participé en la implantación de {prot|TOTVS Protheus} con {totvs|TOTVS Brasil}, para más de 300 usuarios.
+Adecué {logix|TOTVS Logix} a la {rt|reforma tributaria de 2026}.
+Migré datos de {ora|Oracle} a {sql|SQL Server}.
+Creé el {etq|Gestor de Etiquetas} en {react|React y Node.js} y un asistente con {rag|RAG} local usando {qwen|Qwen3}.
+## Formación
+Posgrado en Full Stack en {fiap|FIAP} e IA en el {isep|ISEP}, en Oporto.
+Alumno especial en la {uni|Unicamp}, investigando {rag|RAG} y LLMs.
+## Canal
+Videos sobre TI, carrera e IA en {yt|YouTube}.`,
+        e:{worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
+    };
+    const EDGES=[['me','alb','worked'],['alb','prot','impl'],['prot','totvs','with'],['alb','logix','uses'],['logix','rt','adapt'],['ora','sql','migr'],['prot','sql','runs'],
+      ['me','etq','built'],['etq','react','stack'],['me','rag','built'],['rag','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts']];
+    /* posição de cada nó: largo (desktop) e alto (celular); o rótulo fica à direita do ponto */
+    const LAY={
+      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],rag:[160,372],qwen:[70,440],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450]}},
+      tall:{w:360,h:560,fs:11,lh:20,tx:24,pos:{me:[150,290],alb:[165,215],prot:[205,120],totvs:[140,48],sql:[255,200],ora:[265,275],logix:[66,150],rt:[8,88],etq:[150,392],react:[196,470],rag:[52,382],qwen:[18,458],uni:[20,330],isep:[24,218],fiap:[70,190],yt:[60,535]}}
+    };
+    const svg=kgSec.querySelector('.kg-svg'),sr=kgSec.querySelector('.kg-sr'),track=kgSec.querySelector('.kg-track'),sticky=kgSec.querySelector('.kg-sticky');
+    const steps=[...kgSec.querySelectorAll('.kg-step')],pills=[...kgSec.querySelectorAll('.kg-pills button')];
+    const NS='http://www.w3.org/2000/svg',mk=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+    const mq=matchMedia('(max-width: 899px)');
+    const still=matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window);
+    let kl=null,step=0,nodes={},ghosts=[];
+    if(still){kgSec.classList.add('static');step=2;}
+
+    /* quebra as linhas do documento sem cortar o nome de uma entidade */
+    const wrapLine=(line,max)=>{
+      const chunks=line.replace(/\{[^}]*\}/g,m=>m.replace(/ /g,'\u0001')).split(' ');
+      const len=c=>c.replace(/\{(\w+)\|([^}]*)\}/g,'$2').length;
+      const out=[];let cur='';
+      for(const c of chunks){const t=cur?cur+' '+c:c;if(cur&&len(t)>max){out.push(cur);cur=c;}else cur=t;}
+      if(cur)out.push(cur);
+      return out.map(l=>l.replace(/\u0001/g,' '));
+    };
+    const place=(g,x,y)=>{g.style.transform=`translate(${x}px,${y}px)`;};
+
+    const build=()=>{
+      const L=LAY[mq.matches?'tall':'wide'],D=KG[kl]||KG['pt-BR'],P=L.pos;
+      svg.setAttribute('viewBox',`0 0 ${L.w} ${L.h}`);svg.innerHTML='';nodes={};ghosts=[];
+      const gHl=mk('g',{class:'kg-hl'},svg),gDoc=mk('g',{class:'kg-doc'},svg),gEdges=mk('g',{class:'kg-edges'},svg),gNodes=mk('g',{class:'kg-nodes'},svg);
+      /* documento: linhas numeradas, entidades marcadas */
+      const cw=L.fs*.6,max=Math.floor((L.w-L.tx-4)/cw),rows=[];
+      D.doc.split('\n').forEach((line,i)=>{const head=line.startsWith('#');wrapLine(line,max).forEach((w,j)=>rows.push({t:w,head,n:j?'':String(i+1)}));});
+      const y0=Math.max(L.fs+4,(L.h-rows.length*L.lh)/2+L.fs);
+      const occ=[];
+      rows.forEach((r,i)=>{
+        const y=y0+i*L.lh;
+        if(r.n)mk('text',{x:L.tx-12,y,'text-anchor':'end','font-size':L.fs-1,class:'kg-ln'},gDoc).textContent=r.n;
+        const t=mk('text',{x:L.tx,y,'font-size':L.fs,class:'kg-line'},gDoc);let ci=0;
+        r.t.split(/(\{\w+\|[^}]*\})/).forEach(part=>{if(!part)return;const m=part.match(/^\{(\w+)\|([^}]*)\}$/);
+          const sp=mk('tspan',{},t);sp.textContent=m?m[2]:part;
+          if(m){sp.setAttribute('class','ent');occ.push({id:m[1],label:m[2],t,ci,n:m[2].length,y});}else if(r.head)sp.setAttribute('class','h');
+          ci+=(m?m[2]:part).length;});
+      });
+      /* posição real de cada entidade no texto (mede a fonte carregada; sem ela, usa a largura média) */
+      occ.forEach(o=>{let x=L.tx+o.ci*cw,w=o.n*cw;try{x=L.tx+(o.ci?o.t.getSubStringLength(0,o.ci):0);w=o.t.getSubStringLength(o.ci,o.n);}catch(e){}o.x=x;o.w=w;
+        mk('rect',{x:x-2,y:o.y-L.fs+1,width:w+4,height:L.fs+5,rx:3},gHl);});
+      /* ligações */
+      EDGES.forEach(([a,b,k],i)=>{const [x1,y1]=P[a],[x2,y2]=P[b],g=mk('g',{'data-a':a,'data-b':b},gEdges);
+        const len=Math.hypot(x2-x1,y2-y1);const ln=mk('line',{x1,y1,x2,y2},g);ln.style.setProperty('--len',len.toFixed(1));g.style.setProperty('--d',(.35+i*.04).toFixed(2)+'s');
+        const tx=mk('text',{x:(x1+x2)/2,y:(y1+y2)/2+3,'text-anchor':'middle','font-size':mq.matches?7.5:9},g);tx.textContent=D.e[k];});
+      /* nós: começam sobre o texto da entidade e viajam até a posição no grafo */
+      const seen={};
+      occ.forEach(o=>{const first=!seen[o.id];seen[o.id]=1;
+        const g=mk('g',{class:first?'kg-node':'kg-ghost','data-id':o.id},gNodes);
+        if(first)mk('circle',{r:o.id==='me'?5.5:3.6},g);
+        mk('text',{x:9,y:4,'font-size':L.fs},g).textContent=o.label;
+        g._doc=[o.x-9,o.y-4];g._graph=P[o.id];
+        if(first){nodes[o.id]=g;if(o.id==='me')g.classList.add('me');}else ghosts.push(g);});
+      /* para leitores de tela: as relações em texto */
+      sr.innerHTML=EDGES.map(([a,b,k])=>`<li>${esc(nodes[a]?nodes[a].textContent:a)} — ${esc(D.e[k].replace(/_/g,' '))} — ${esc(nodes[b]?nodes[b].textContent:b)}</li>`).join('');
+      /* passar o mouse num nó acende os vizinhos */
+      Object.entries(nodes).forEach(([id,g])=>{
+        g.addEventListener('pointerenter',()=>{if(step<2)return;svg.classList.add('hov');g.classList.add('h');
+          svg.querySelectorAll('.kg-edges g').forEach(e=>{if(e.dataset.a===id||e.dataset.b===id){e.classList.add('h');const o=e.dataset.a===id?e.dataset.b:e.dataset.a;nodes[o]&&nodes[o].classList.add('h');}});});
+        g.addEventListener('pointerleave',()=>{svg.classList.remove('hov');svg.querySelectorAll('.h').forEach(e=>e.classList.remove('h'));});
+      });
+      apply(true);
+    };
+
+    const apply=instant=>{
+      if(instant)svg.classList.add('instant');
+      svg.dataset.step=step;
+      const g2=step>=2;
+      Object.values(nodes).forEach(g=>place(g,...(g2?g._graph:g._doc)));
+      ghosts.forEach(g=>place(g,...(g2?g._graph:g._doc)));
+      steps.forEach((s,i)=>s.classList.toggle('on',i===step));
+      pills.forEach((b,i)=>b.setAttribute('aria-pressed',i===step));
+      if(instant){svg.getBoundingClientRect();requestAnimationFrame(()=>svg.classList.remove('instant'));}
+    };
+    const go=s=>{s=Math.max(0,Math.min(2,s));if(s===step)return;step=s;apply(false);};
+
+    /* a rolagem dentro da seção escolhe a etapa */
+    const span=()=>Math.max(1,track.offsetHeight-sticky.offsetHeight);
+    const onScroll=()=>{if(still)return;const top=track.getBoundingClientRect().top-(parseFloat(getComputedStyle(sticky).top)||0);
+      const p=Math.min(.9999,Math.max(0,-top/span()));go(Math.floor(p*3));};
+    if(!still)addEventListener('scroll',onScroll,{passive:true});
+    pills.forEach((b,i)=>b.addEventListener('click',()=>{
+      if(still){go(i);return;}
+      const y=track.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(sticky).top)||0)+span()*(i+.5)/3;
+      scrollTo({top:y,behavior:'smooth'});}));
+
+    kgRender=l=>{if(l===kl)return;kl=l;build();};
+    mq.addEventListener('change',()=>{if(kl)build();});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(kl)build();});
+  }
+
+  /* abertura com o nome: some sozinha em ~2,7 s, ou antes com clique, tecla ou rolagem */
+  if(root.classList.contains('intro-on')){
+    try{sessionStorage.setItem('intro','1');}catch(e){}
+    let done=false;const end=fast=>{if(done)return;done=true;if(fast){root.classList.add('intro-skip');setTimeout(()=>root.classList.remove('intro-on','intro-skip'),480);}else root.classList.remove('intro-on');
+      ['pointerdown','keydown','wheel','touchstart'].forEach(t=>removeEventListener(t,skip));};
+    const skip=()=>end(true);
+    ['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,skip,{passive:true}));
+    setTimeout(()=>end(false),2750);
   }
 
   /* rolagem suave: os blocos surgem ao entrar na tela, e uma linha dourada marca o progresso */
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
     const io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.style.setProperty('--d',Math.min(i++,5)*80+'ms');el.classList.add('in');io.unobserve(el);const done=ev=>{if(ev.target!==el||ev.propertyName!=='opacity')return;el.removeEventListener('transitionend',done);el.classList.remove('rv','in');el.style.removeProperty('--d');};el.addEventListener('transitionend',done);});},{rootMargin:'0px 0px -8% 0px'});
     rvAdd=els=>els.forEach(el=>{el.classList.remove('in');el.classList.add('rv');io.observe(el);});
-    const GROUP='.tl,#cards,.tk,.list,.certs,.facts,.sched';
+    const GROUP='.tl,#cards,.tk,.list,.certs,.facts,.sched,.hl';
     const els=[...document.querySelectorAll('.me,.hero-main>*,.sec-head')];
     document.querySelectorAll('.sec-body').forEach(b=>[...b.children].forEach(c=>{if(c.matches(GROUP))els.push(...c.children);else els.push(c);}));
     rvAdd(els);

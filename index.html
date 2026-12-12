@@ -8,7 +8,8 @@
 <meta name="author" content="Gustavo Rocha">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0B1424">
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(r){r.classList.add('js');try{if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('intro-on')}catch(e){}})(document.documentElement)</script>
+<link rel="canonical" href="https://mynameisgustavo.github.io/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="img/gustavo-rocha.jpg">
 
@@ -16,28 +17,30 @@
 <meta property="og:site_name" content="Gustavo Rocha">
 <meta property="og:title" content="Gustavo Rocha | Analista de TI, Full Stack e ERP TOTVS">
 <meta property="og:description" content="Gustavo Rocha, Analista de TI Pleno e desenvolvedor full stack: ERP TOTVS Protheus, ADVPL, bancos Oracle e SQL Server, Node.js, React e IA aplicada (LLMs, RAG).">
-<meta property="og:image" content="img/gustavo-rocha.jpg">
-<meta property="og:image:width" content="400">
-<meta property="og:image:height" content="400">
-<meta property="og:image:alt" content="Foto de Gustavo Rocha">
+<meta property="og:url" content="https://mynameisgustavo.github.io/">
+<meta property="og:image" content="https://mynameisgustavo.github.io/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gustavo Rocha, Analista de TI Pleno, Full Stack, ERP TOTVS e IA aplicada">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="pt_PT">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="profile:first_name" content="Gustavo">
 <meta property="profile:last_name" content="Rocha">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Gustavo Rocha | Analista de TI, Full Stack e ERP TOTVS">
 <meta name="twitter:description" content="Gustavo Rocha, Analista de TI Pleno e desenvolvedor full stack: ERP TOTVS Protheus, ADVPL, bancos Oracle e SQL Server, Node.js, React e IA aplicada (LLMs, RAG).">
-<meta name="twitter:image" content="img/gustavo-rocha.jpg">
+<meta name="twitter:image" content="https://mynameisgustavo.github.io/img/og.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=20261220">
-<script src="script.js?v=20261220" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261224">
+<script src="script.js?v=20261224" defer></script>
 
 <script type="application/ld+json">
 {
@@ -46,7 +49,8 @@
   "name": "Gustavo Rocha",
   "jobTitle": "Analista de TI Pleno",
   "description": "Gustavo Rocha, Analista de TI Pleno e desenvolvedor full stack: ERP TOTVS Protheus, ADVPL, bancos Oracle e SQL Server, Node.js, React e IA aplicada (LLMs, RAG).",
-  "image": "img/gustavo-rocha.jpg",
+  "image": "https://mynameisgustavo.github.io/img/gustavo-rocha.jpg",
+  "url": "https://mynameisgustavo.github.io/",
   "worksFor": {
     "@type": "Organization",
     "name": "Alberflex"
@@ -83,6 +87,7 @@
 </script>
 </head>
 <body>
+<div class="intro" aria-hidden="true"><div class="intro-in"><p class="intro-name">Gustavo Rocha</p><p class="intro-role" data-i="k3">Analista de TI Pleno · Full Stack · ERP TOTVS &amp; IA aplicada</p></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="f-br" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009C3B"/><path d="M15 2.4 27.6 10 15 17.6 2.4 10z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.3" fill="#002776"/><path d="M10.9 9.2c2.7-.5 5.6.1 8 1.6" stroke="#fff" stroke-width=".7" fill="none"/></symbol>
 <symbol id="f-pt" viewBox="0 0 30 20"><rect width="30" height="20" fill="#DA291C"/><rect width="12" height="20" fill="#046A38"/><circle cx="12" cy="10" r="4.6" fill="none" stroke="#FFE900" stroke-width="1.4"/><path d="M9.8 7.6h4.4v3.6a2.2 2.2 0 0 1-4.4 0z" fill="#fff" stroke="#DA291C" stroke-width=".8"/></symbol>
@@ -107,7 +112,7 @@
     <div class="drawer" id="menu">
       <div class="dhead"><a class="logo" href="#inicio">gustavo<b>.</b>rocha</a></div>
       <div class="links">
-        <a href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h5v-6h4v6h5V9"/></svg><span>Início</span></a><a href="#sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Sobre</span></a><a href="#trajetoria"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Trajetória</span></a><a href="#internacional"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Internacional</span></a><a href="#mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Mapa</span></a><a href="#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Projetos</span></a><a href="#palestras"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg><span>Palestras</span></a><a href="#formacao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9.5V15"/></svg><span>Formação</span></a><a href="#youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg><span>YouTube</span></a><a href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Contato</span></a>
+        <a href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h5v-6h4v6h5V9"/></svg><span>Início</span></a><a href="#sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Sobre</span></a><a href="#grafo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6.5" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="10" cy="18" r="2.5"/><path d="M8.5 6.8l7 .9M6.8 9l2.4 6.6M16.5 10.2l-5 5.8"/></svg><span>Grafo</span></a><a href="#trajetoria"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>Trajetória</span></a><a href="#internacional"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Internacional</span></a><a href="#mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>Mapa</span></a><a href="#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Projetos</span></a><a href="#palestras"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg><span>Palestras</span></a><a href="#formacao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5-10 4.5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9.5V15"/></svg><span>Formação</span></a><a href="#youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg><span>YouTube</span></a><a href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Contato</span></a>
       </div>
       <button class="collapse" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17-5-5 5-5M18 17l-5-5 5-5"/></svg><span>Recolher menu</span></button>
     </div>
@@ -138,6 +143,14 @@
       </ul>
     </div>
   </div>
+  <div class="wrap">
+    <ul class="hl">
+      <li><p class="hl-n">+300<small data-i="hl1">usuários</small></p><p class="hl-d" data-i="hl2">na implantação do TOTVS Protheus, com a TOTVS Brasil</p></li>
+      <li><p class="hl-n">2026<small data-i="hl3">reforma tributária</small></p><p class="hl-d" data-i="hl4">TOTVS Logix adequado às novas regras fiscais</p></li>
+      <li><p class="hl-n"><span data-n="3901" data-hl="yt">3.901</span><small data-i="hl5">visualizações</small></p><p class="hl-d" data-i="hl6">no canal do YouTube, entre vídeos e Shorts</p></li>
+      <li><p class="hl-n">ISEP<small data-i="hl7">Porto</small></p><p class="hl-d" data-i="hl8">IA estudada com pesquisadores do Politécnico do Porto</p></li>
+    </ul>
+  </div>
 </header>
 
 <section class="sec" id="sobre">
@@ -158,6 +171,25 @@
         <div><dt data-i="k16">Full Stack</dt><dd data-i="k17"><strong>Node.js</strong>, <strong>React</strong>, <strong>TypeScript</strong>, Java</dd><span class="fx" aria-hidden="true"><img src="img/tech/nodejs.svg" alt="" width="18" height="18" loading="lazy" decoding="async"><img src="img/tech/react.svg" alt="" width="18" height="18" loading="lazy" decoding="async"><img src="img/tech/typescript.svg" alt="" width="18" height="18" loading="lazy" decoding="async"><img src="img/tech/java.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></span></div>
         <div><dt data-i="k18">IA aplicada</dt><dd data-i="k19">LLMs locais, <strong>tool calling</strong>, <strong>RAG</strong></dd><span class="fx" aria-hidden="true"><img src="img/tech/qwen.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></span></div>
       </dl>
+    </div>
+  </div>
+</section>
+
+<section class="kg" id="grafo" aria-labelledby="kg-title">
+  <div class="kg-track">
+    <div class="kg-sticky">
+      <div class="wrap"><div class="kg-grid">
+        <div class="kg-text">
+          <h2 class="kg-eye" id="kg-title" data-i="kg0">Grafo da carreira</h2>
+          <div class="kg-steps" aria-live="polite">
+            <div class="kg-step on"><h3 data-i="kg1">Tudo começa com um documento.</h3><p data-i="kg2">Este é o meu currículo em texto puro, do jeito que um sistema de <strong>RAG</strong> recebe as informações.</p></div>
+            <div class="kg-step"><h3 data-i="kg3">Primeiro, as entidades.</h3><p data-i="kg4">Empresas, sistemas, tecnologias e escolas são marcadas no texto, como faz um modelo de linguagem antes de montar um grafo.</p></div>
+            <div class="kg-step"><h3 data-i="kg5">Depois, as ligações.</h3><p data-i="kg6">Cada entidade vira um nó e cada frase vira uma relação. O <strong>RAG</strong> aparece duas vezes, no trabalho e na pesquisa, e vira um nó só.</p></div>
+          </div>
+        </div>
+        <div class="kg-stage"><svg class="kg-svg" aria-hidden="true"></svg><ul class="kg-sr"></ul></div>
+        <div class="kg-pills"><button type="button" aria-pressed="true" data-i="kg9">Documento</button><button type="button" aria-pressed="false" data-i="kg10">Entidades</button><button type="button" aria-pressed="false" data-i="kg11">Grafo</button></div>
+      </div></div>
     </div>
   </div>
 </section>
@@ -381,6 +413,13 @@
         <a href="https://www.youtube.com/shorts/yIOqEAgfh_Y" target="_blank" rel="noopener" data-top="shorts" data-id="yIOqEAgfh_Y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span class="t">Pós-Tech na FIAP</span><span class="k">Short · <em data-n="1800">1.800</em></span></a>
         <a href="https://www.youtube.com/watch?v=XT4obC1SGsk" target="_blank" rel="noopener" data-top="videos" data-id="XT4obC1SGsk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span class="t">Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação</span><span class="k"><i data-i="yt8">Vídeo</i> · <em data-n="386">386</em></span></a>
       </div>
+      <div class="ylatest"><p data-i="yt10">Mais recentes</p>
+        <div class="yl-grid" id="ytLatest">
+          <a class="yl" href="https://www.youtube.com/watch?v=L-AumYepjkA" target="_blank" rel="noopener" data-id="L-AumYepjkA"><span class="yl-img"><img src="https://i.ytimg.com/vi/L-AumYepjkA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></span><span class="yl-t">Faculdade de TI ainda vale a pena? Minha opinião</span><span class="yl-k"><time datetime="2026-10-16T22:10:19Z">16 de out. de 2026</time><span class="sep"> · </span><em data-n="49">49</em> <i data-i="yt5">visualizações</i></span></a>
+          <a class="yl" href="https://www.youtube.com/watch?v=IAAMyfLn21Y" target="_blank" rel="noopener" data-id="IAAMyfLn21Y"><span class="yl-img"><img src="https://i.ytimg.com/vi/IAAMyfLn21Y/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></span><span class="yl-t">Vibe coding funciona? Como eu programo com IA</span><span class="yl-k"><time datetime="2026-10-14T22:24:48Z">14 de out. de 2026</time><span class="sep"> · </span><em data-n="69">69</em> <i data-i="yt5">visualizações</i></span></a>
+          <a class="yl" href="https://www.youtube.com/watch?v=9Aobd4aURUk" target="_blank" rel="noopener" data-id="9Aobd4aURUk"><span class="yl-img"><img src="https://i.ytimg.com/vi/9Aobd4aURUk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></span><span class="yl-t">Intercâmbio em Portugal pela FIAP: estudei IA no Porto (ISEP)</span><span class="yl-k"><time datetime="2026-10-13T22:00:08Z">13 de out. de 2026</time><span class="sep"> · </span><em data-n="83">83</em> <i data-i="yt5">visualizações</i></span></a>
+        </div>
+      </div>
       <p class="ynote" data-i="yt9">Números do canal, atualizados automaticamente todos os dias.</p>
       <ul class="sched"><li data-i="k84">Vídeos aos domingos e quartas</li><li data-i="k85">Shorts todos os dias</li></ul>
       <a class="btn solid" href="https://www.youtube.com/@GustavoRochaMaia" target="_blank" rel="me noopener" data-i="k86">Inscrever-se no canal</a>
@@ -406,8 +445,23 @@
     </div>
     </div>
   </div>
+  <div class="wrap visits" id="visits" hidden>
+    <div class="v-head"><h3 data-i="v1">Visitas ao site</h3><p data-i="v12">Contagem anônima, sem cookies, atualizada todos os dias.</p></div>
+    <div class="v-top">
+      <div class="v-big main"><b data-v="total">0</b><span data-i="v2">visitas desde dez/2026</span></div>
+      <div class="v-big"><b data-v="last30">0</b><span data-i="v3">nos últimos 30 dias</span></div>
+      <div class="v-big"><b data-v="countries">0</b><span data-i="v4">países</span></div>
+      <figure class="v-spark"><svg viewBox="0 0 300 64" preserveAspectRatio="none" role="img"></svg><figcaption class="v-tip" aria-hidden="true"></figcaption></figure>
+    </div>
+    <div class="v-cols">
+      <div class="v-col"><p data-i="v5">Países</p><ul data-v="c-list"></ul></div>
+      <div class="v-col"><p data-i="v6">Dispositivos</p><ul data-v="d-list"></ul></div>
+      <div class="v-col"><p data-i="v7">Origem</p><ul data-v="r-list"></ul></div>
+    </div>
+  </div>
   <div class="wrap"><div class="copy"><span data-i="k93">© <span id="yr">2026</span> Gustavo Rocha</span></div></div>
 </footer>
 
+<script data-goatcounter="https://mynameisgustavo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

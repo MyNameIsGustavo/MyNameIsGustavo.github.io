@@ -1,5 +1,6 @@
 // Atualiza data/stats.json com os números públicos do canal no YouTube.
 // Roda todo dia pelo GitHub Actions (.github/workflows/youtube-stats.yml) com a chave em YT_API_KEY.
+// Também guarda os 3 vídeos mais recentes, mostrados no site com miniatura.
 // Vídeos e Shorts são separados pelas listas automáticas do canal: UULF… (vídeos) e UUSH… (Shorts).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
@@ -46,13 +47,26 @@ const summarize = async (playlistId) => {
   return { count: ids.length, views, top };
 };
 
+// Os 3 vídeos longos mais recentes (a lista de uploads já vem do mais novo para o mais antigo).
+const latest = async (playlistId, n = 3) => {
+  const d = await api('playlistItems', { part: 'contentDetails', playlistId, maxResults: n });
+  const ids = (d?.items || []).map((it) => it.contentDetails.videoId);
+  if (!ids.length) return [];
+  const v = await api('videos', { part: 'statistics,snippet', id: ids.join(',') });
+  const byId = new Map((v?.items || []).map((x) => [x.id, x]));
+  return ids.filter((id) => byId.has(id)).map((id) => {
+    const x = byId.get(id);
+    return { id, title: cleanTitle(x.snippet.title), published: x.snippet.publishedAt, views: Number(x.statistics.viewCount || 0) };
+  });
+};
+
 const suffix = CHANNEL.slice(2);
-const [videos, shorts] = await Promise.all([summarize('UULF' + suffix), summarize('UUSH' + suffix)]);
-const next = { total: videos.views + shorts.views, videos, shorts };
+const [videos, shorts, recent] = await Promise.all([summarize('UULF' + suffix), summarize('UUSH' + suffix), latest('UULF' + suffix)]);
+const next = { total: videos.views + shorts.views, videos, shorts, latest: recent };
 
 let prev = null;
 try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
-const same = prev && JSON.stringify({ total: prev.total, videos: prev.videos, shorts: prev.shorts }) === JSON.stringify(next);
+const same = prev && JSON.stringify({ total: prev.total, videos: prev.videos, shorts: prev.shorts, latest: prev.latest }) === JSON.stringify(next);
 if (same) { console.log('Sem mudanças.'); process.exit(0); }
 
 await mkdir(new URL('.', OUT), { recursive: true });
