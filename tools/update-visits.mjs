@@ -14,10 +14,18 @@ console.log(`Token: ${TOKEN.length} caracteres, ${/^[a-z0-9]+$/i.test(TOKEN) ? '
 
 const hour = (d) => { const x = new Date(d); x.setUTCMinutes(0, 0, 0); return x.toISOString().replace('.000Z', 'Z'); };
 const end = hour(Date.now() + 3600e3); // até a próxima hora cheia, para incluir a hora atual
-const api = async (path, params = {}) => {
+const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const api = async (path, params = {}, tries = 5) => {
   const url = new URL(`https://${SITE}.goatcounter.com/api/v0/${path}`);
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
+  await wait(400); // a API aceita no máximo 4 chamadas por segundo
   const r = await fetch(url, { headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' } });
+  if (r.status === 429 && tries > 1) {
+    // limite estourado: espera o tempo que a API pede (ou 1,5 s) e tenta de novo
+    const ms = parseFloat(((await r.text()).match(/in ([\d.]+)ms/) || [])[1]) || 1500;
+    await wait(Math.ceil(ms) + 500);
+    return api(path, params, tries - 1);
+  }
   if (!r.ok) {
     // o GoatCounter explica o erro no corpo (JSON ou HTML): mostra só a mensagem
     const body = await r.text();
