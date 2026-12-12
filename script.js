@@ -17,9 +17,9 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261217';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261220';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};
+  let rvAdd=()=>{};let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
   const TECH={"totvs protheus":"totvs","totvs":"totvs","rm":"totvs","logix":"totvs","advpl":"totvs","oracle":"oracle","sql server":"sqlserver","mssql":"sqlserver","t-sql":"sqlserver","pl/sql":"oracle","node.js":"nodejs","react":"react","typescript":"typescript","java":"java","spring boot":"spring","aws":"aws","qwen3":"qwen",
@@ -47,6 +47,7 @@
     nav.querySelector('.collapse span').textContent=UI[l].collapse;
     lbLabel(l);
     ghRender(l);
+    ytFmt(l);
     techify();
     setNavH();
   };
@@ -152,6 +153,31 @@
     };
     ghRender=draw;
     if(state!=='ok')fetch(`https://github-contributions-api.jogruber.de/v4/${encodeURIComponent(user)}?y=last`).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{if(!d||!Array.isArray(d.contributions)||!d.contributions.length)throw 0;data=d;state='ok';try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d}));}catch(e){}draw(ghL);}).catch(()=>{state='fail';draw(ghL);});
+  }
+
+  /* números do canal no YouTube: valores fixos na página, formatados no idioma e com contagem ao aparecer na tela */
+  const ytBox=document.getElementById('youtube');
+  if(ytBox){
+    const nums=[...ytBox.querySelectorAll('[data-n]')];let ytL='pt-BR',k=1;
+    const put=()=>nums.forEach(el=>{el.textContent=Math.round(+el.dataset.n*k).toLocaleString(ytL);});
+    ytFmt=l=>{ytL=l;put();};
+    const grid=document.getElementById('ytStats');
+    if(grid&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+      k=0;put();
+      const o=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();const t0=performance.now();
+        const step=t=>{const p=Math.min(1,(t-t0)/1400);k=1-Math.pow(1-p,3);put();if(p<1)requestAnimationFrame(step);};requestAnimationFrame(step);},{threshold:.5});
+      o.observe(grid);
+    }
+    /* números atualizados todo dia pelo GitHub Actions em data/stats.json; sem o arquivo, ficam os da página */
+    if(location.protocol!=='file:')fetch('data/stats.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{
+      const set=(el,v)=>{if(el&&Number.isFinite(+v))el.dataset.n=+v;};
+      const q=k=>ytBox.querySelector(`[data-yt="${k}"]`);
+      set(q('total'),d.total);set(q('vc'),d.videos&&d.videos.count);set(q('vv'),d.videos&&d.videos.views);set(q('sc'),d.shorts&&d.shorts.count);set(q('sv'),d.shorts&&d.shorts.views);
+      ytBox.querySelectorAll('.ytop a[data-top]').forEach(a=>{const t=d[a.dataset.top]&&d[a.dataset.top].top;if(!t||!t.id)return;
+        if(a.dataset.id!==t.id){a.dataset.id=t.id;a.href=(a.dataset.top==='shorts'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+encodeURIComponent(t.id);a.querySelector('.t').textContent=t.title;}
+        set(a.querySelector('em[data-n]'),t.views);});
+      put();
+    }).catch(()=>{});
   }
 
   /* rolagem suave: os blocos surgem ao entrar na tela, e uma linha dourada marca o progresso */
