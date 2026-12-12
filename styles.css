@@ -520,3 +520,39 @@ a.badge:hover .vf{text-decoration:underline;text-underline-offset:3px}
 .kg.static .kg-track{height:auto}
 .kg.static .kg-sticky{position:static;height:min(760px,calc(100svh - var(--navh,60px)))}
 @media (prefers-reduced-motion:reduce){.kg-svg *,.kg-step{transition:none!important;animation:none!important}}
+
+/* abertura com o nome, uma vez por visita: entra em sequência e termina com o nome indo para o título da página */
+.intro{display:none}
+.intro-on .intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:center;color:var(--ink);animation:introSafe 0s linear 7s forwards}
+.intro-on:not(.intro-slide) .hero h1{opacity:0;animation:introShow 0s linear 7s forwards}
+@keyframes introSafe{to{visibility:hidden}}
+@keyframes introShow{to{opacity:1}}
+.intro-bg{position:absolute;inset:0;background:var(--bg)}
+.intro-in,.intro-foot{position:relative;width:100%;max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,5vw,48px)}
+.intro-rule{display:block;width:72px;height:2px;margin-bottom:clamp(22px,3vw,34px);background:var(--gold);transform:scaleX(0);transform-origin:left}
+.intro-name{margin:0;overflow:hidden;font:600 clamp(48px,8.4vw,120px)/1 var(--sans);letter-spacing:-.03em;text-wrap:balance;transform-origin:0 0}
+.intro-name span{display:block;transform:translateY(105%)}
+.intro-role{display:flex;flex-wrap:wrap;row-gap:6px;margin:clamp(24px,3vw,36px) 0 0;font:500 clamp(16px,1.6vw,20px)/1.4 var(--sans);color:var(--gold)}
+.intro-role span{opacity:0;transform:translateY(8px)}
+.intro-role span+span{margin-left:18px;padding-left:18px;border-left:1px solid var(--rule-2)}
+@media (max-width:599px){.intro-role{flex-direction:column}.intro-role span+span{margin:0;padding:0;border:0}}
+.intro-foot{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:clamp(24px,4vw,40px);font:400 14px/1.4 var(--sans);color:var(--mute)}
+.intro-foot>span{opacity:0}
+.intro-mark{font:500 15px/1 var(--mono);color:var(--ink);white-space:nowrap}
+.intro-mark b{font-weight:500;color:var(--gold)}
+.intro-hint{text-align:right}
+.intro-bar{position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--gold);opacity:.75;transform:scaleX(0);transform-origin:left}
+.intro-go .intro-rule{animation:inDraw .7s cubic-bezier(.6,0,.2,1) .05s forwards}
+.intro-go .intro-name span{animation:inRise .9s cubic-bezier(.2,.7,.1,1) .25s forwards}
+.intro-go .intro-role span{animation:inFade .6s ease calc(.95s + var(--i)*.12s) forwards}
+.intro-go .intro-foot>span{animation:inFade .6s ease 1.35s forwards}
+.intro-go .intro-bar{animation:inDraw 2.8s linear forwards}
+@keyframes inDraw{to{transform:scaleX(1)}}
+@keyframes inRise{to{transform:none}}
+@keyframes inFade{to{opacity:1;transform:none}}
+.intro-out .intro{pointer-events:none}
+.intro-out .intro-name span{animation:none;transform:none}
+.intro-out .intro-name{transition:transform var(--d) cubic-bezier(.65,0,.15,1)}
+.intro-out .intro:not(.slide) .intro-bg{opacity:0;transition:opacity var(--d) ease}
+.intro-out .intro-rule,.intro-out .intro-role,.intro-out .intro-foot,.intro-out .intro-bar{opacity:0;transition:opacity .25s ease}
+.intro-out .intro.slide{transform:translateY(-100%);transition:transform var(--d) cubic-bezier(.7,0,.2,1)}

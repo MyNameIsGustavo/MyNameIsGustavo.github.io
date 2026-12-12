@@ -1,7 +1,7 @@
 {
   const I18N=window.I18N=window.I18N||{};
   const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "Creator Economy", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
-  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas", "mIn": "Acercar", "mOut": "Alejar", "mEU": "Ver Europa y Marruecos", "mBR": "Ver Brasil", "mHome": "Ver el mapa completo"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation", "mIn": "Zoom in", "mOut": "Zoom out", "mEU": "Show Europe and Morocco", "mBR": "Show Brazil", "mHome": "Show the whole map"}};
+  const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "introSkip": "Clique ou pressione qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "introSkip": "Clique ou prima qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "introSkip": "Haz clic o pulsa cualquier tecla para entrar", "introTap": "Toca para entrar", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas", "mIn": "Acercar", "mOut": "Alejar", "mEU": "Ver Europa y Marruecos", "mBR": "Ver Brasil", "mHome": "Ver el mapa completo"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "introSkip": "Click or press any key to enter", "introTap": "Tap to enter", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation", "mIn": "Zoom in", "mOut": "Zoom out", "mEU": "Show Europe and Morocco", "mBR": "Show Brazil", "mHome": "Show the whole map"}};
   const PROJ_BR=[["Alberflex · TOTVS Protheus","Customizações em ADVPL","Desenvolvimento de customizações em <strong>ADVPL</strong> que estendem o <strong>Protheus</strong> para atender às regras e aos processos da Alberflex, integradas às rotinas padrão do <strong>ERP</strong>.",["ADVPL","TOTVS Protheus"]],["Alberflex · expedição e estoque","Gerenciador de Etiquetas","Conferência de entrada de estoque, montagem de carga e expedição integradas ao <strong>Protheus</strong>. A baixa é feita pela etiqueta de cada item, travando <strong>entregas erradas</strong> de móveis enviadas para todo o Brasil.",["Node.js","SQL Server","TOTVS Protheus"]],["Alberflex · uso interno da TI","Tool calling sobre o Protheus","Aplicação com <strong>LLM local</strong> que escolhe, para cada pergunta, a visão certa do banco do <strong>Protheus</strong> a partir de um catálogo em JSON, dando à equipe de TI respostas rápidas sem escrever SQL.",["Qwen3","LLM local","Tool calling"]],["Alberflex · base de conhecimento da TI","Assistente de IA com RAG","Assistente que roda <strong>localmente</strong> (Qwen3:4B via <strong>Ollama</strong>) e indexa a documentação técnica da TI e as visões de dados do <strong>ERP</strong>, reunindo o conhecimento técnico em consultas por linguagem natural.",["Qwen3","Ollama","RAG"]],["Alberflex · automação","Chamados automáticos","Rotina que identifica itens de pedido sem cadastro e abre automaticamente um chamado no <strong>helpdesk</strong>, tirando do fluxo manual um gargalo recorrente.",["Oracle","Automação","Helpdesk"]],["Alberflex · estrutura de produtos","BOM Explorer","Aplicação full stack que explode a estrutura de produtos com <strong>CTE recursiva</strong> e exibe a árvore hierárquica de componentes em uma interface navegável.",["React","TypeScript","Node.js","mssql"]],["Alberflex · dados","Integração Oracle ↔ SQL Server","Integração e <strong>migração de dados</strong> entre o <strong>ERP</strong> legado em <strong>Oracle</strong> e o <strong>Protheus</strong> em <strong>SQL Server</strong>, incluindo correções de dados em larga escala.",["Oracle","SQL Server","ETL"]],["Unicamp · pesquisa","When Documents Lie","Pesquisa em grupo no IC/Unicamp sobre envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos, com um auditor forense para atribuir respostas comprometidas.",["RAG","Segurança de LLMs","Pesquisa"]]];
   /* títulos dos grupos do menu (não são links) */
   const GROUPS={"pt-BR":{"intro":"Apresentação","career":"Carreira","study":"Pesquisa e estudos","community":"Comunidade","wrap":"Resumo e contato","social":"Redes"},"pt-PT":{"intro":"Apresentação","career":"Carreira","study":"Investigação e estudos","community":"Comunidade","wrap":"Resumo e contacto","social":"Redes"},"es":{"intro":"Presentación","career":"Carrera","study":"Investigación y estudios","community":"Comunidad","wrap":"Resumen y contacto","social":"Redes"},"en":{"intro":"Introduction","career":"Career","study":"Research and education","community":"Community","wrap":"Summary and contact","social":"Profiles"}};
@@ -19,9 +19,9 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261237';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261239';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};
+  let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
   const SV=d=>'<svg class="ai" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
@@ -59,7 +59,7 @@
     langBox.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-checked',b.dataset.lang===l));
     burger.setAttribute('aria-label',nav.classList.contains('open')?UI[l].close:UI[l].open);
     nav.querySelector('.collapse span').textContent=UI[l].collapse;
-    lbLabel(l);gLabel(l);
+    lbLabel(l);gLabel(l);introSync(l);
     ghRender(l);
     ytFmt(l);
     kgRender(l);
@@ -366,6 +366,38 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(kl)build();});
   }
 
+
+  /* abertura com o nome: entra em sequência, espera ~2,8 s e leva o nome até o título da página; clique, tecla ou rolagem pulam */
+  const intro=document.querySelector('.intro');
+  if(intro&&root.classList.contains('intro-on')){
+    try{sessionStorage.setItem('intro','1');}catch(e){}
+    const nameP=intro.querySelector('.intro-name'),roleP=intro.querySelector('.intro-role'),hint=intro.querySelector('.intro-hint');
+    const coarse=matchMedia('(pointer:coarse)').matches,evs=['pointerdown','keydown','wheel','touchstart'];
+    let started=false,leaving=false,timer;
+    const textBox=el=>{const r=document.createRange();r.selectNodeContents(el);return r.getBoundingClientRect();};
+    const finish=()=>{root.classList.remove('intro-on','intro-go','intro-out','intro-slide');intro.remove();evs.forEach(t=>removeEventListener(t,skip));};
+    const leave=fast=>{
+      if(leaving)return;leaving=true;clearTimeout(timer);
+      const d=fast?520:900;intro.style.setProperty('--d',d+'ms');
+      root.classList.add('intro-out');
+      const h1=document.querySelector('.hero h1'),p=nameP.getBoundingClientRect(),a=textBox(nameP.firstElementChild),b=h1&&textBox(h1),s=b?b.height/a.height:0;
+      if(b&&b.top>=0&&b.bottom<=innerHeight&&Math.abs(b.width/a.width-s)<s*.06){
+        nameP.style.transform=`translate(${b.left-p.left-s*(a.left-p.left)}px,${b.top-p.top-s*(a.top-p.top)}px) scale(${s})`;
+      }else{root.classList.add('intro-slide');intro.classList.add('slide');}
+      setTimeout(finish,d+40);
+    };
+    const skip=()=>leave(true);
+    evs.forEach(t=>addEventListener(t,skip,{passive:true}));
+    introSync=l=>{
+      if(!intro.isConnected)return;
+      const t=(document.querySelector('.hero .role')||{}).textContent||'';
+      const parts=t.split(/,\s*|\s+(?:&|e|y|and)\s+/).map(x=>x.trim()).filter(Boolean);
+      if(parts.length)roleP.innerHTML=parts.map((x,i)=>`<span style="--i:${i}">${esc(x.charAt(0).toUpperCase()+x.slice(1))}</span>`).join('');
+      hint.textContent=UI[l][coarse?'introTap':'introSkip'];
+      if(!started){started=true;requestAnimationFrame(()=>root.classList.add('intro-go'));timer=setTimeout(()=>leave(false),2800);}
+    };
+    setTimeout(()=>{if(!started)introSync(lang);},700);
+  }
 
   apply(lang);
   if(document.fonts)document.fonts.ready.then(setNavH);
