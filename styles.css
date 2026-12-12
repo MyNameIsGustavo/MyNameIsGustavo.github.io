@@ -437,11 +437,7 @@ a.badge:hover .vf{text-decoration:underline;text-underline-offset:3px}
 
 /* visitas do site (rodapé) */
 .visits{margin-top:56px}
-.v-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding-top:32px;border-top:1px solid var(--rule)}
-.v-more{display:inline-flex;align-items:center;gap:6px;font:500 13px/1.4 var(--mono);color:var(--gold);text-decoration:none}
-.v-more svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.v-more:hover{color:var(--gold-2)}
-.v-more:hover svg{transform:translateX(3px)}
+.v-head{padding-top:32px;border-top:1px solid var(--rule)}
 .v-head h3{margin:0;font:600 18px/1.3 var(--sans);color:var(--ink)}
 .v-top{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
 .v-big{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--rule-2);border-radius:8px;background:var(--bg-2)}

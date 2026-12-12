@@ -31,11 +31,6 @@ jobs:
         continue-on-error: true
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
-      - name: Buscar atividade no GitHub
-        run: node tools/update-github.mjs
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
       - name: Salvar se mudou
         run: |
           if [ -z "$(git status --porcelain -- data/)" ]; then
