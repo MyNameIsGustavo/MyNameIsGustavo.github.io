@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mynameisgustavo.github.io/</loc>
     <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/gustavo-rocha.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/gustavo-rocha-wide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/isep/gecad-robotica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/isep/isep-campus.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/isep/utp-porto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/barcelona-rua.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/barcelona-sagrada-familia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/casablanca-chegada.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/casablanca-esplanada.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/casablanca-mesquita.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/casablanca-minarete.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/madri-bernabeu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/madri-palacio-real.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/madri-por-do-sol.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/porto-ponte-luis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mynameisgustavo.github.io/img/viagem/porto-ribeira.jpg</image:loc></image:image>
   </url>
 </urlset>

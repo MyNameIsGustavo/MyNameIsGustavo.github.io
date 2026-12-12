@@ -9,7 +9,7 @@
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const base={};document.querySelectorAll('[data-i]').forEach(el=>{base[el.dataset.i]=el.innerHTML;});
   let lang='pt-BR';
-  try{const sv=localStorage.getItem('lang');if(LANGS.includes(sv))lang=sv;else{const n=(navigator.language||'').toLowerCase();if(n==='pt-pt')lang='pt-PT';else if(n.startsWith('es'))lang='es';else if(n.startsWith('en'))lang='en';}}catch(e){}
+  try{const sv=localStorage.getItem('lang');if(LANGS.includes(sv))lang=sv;else if(!/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|preview/i.test(navigator.userAgent)){const n=(navigator.language||'').toLowerCase();if(n==='pt-pt')lang='pt-PT';else if(n.startsWith('es'))lang='es';else if(n.startsWith('en'))lang='en';}}catch(e){}
   const root=document.documentElement;
   const nav=document.querySelector('.nav');
   const links=[...document.querySelectorAll('.links .grp:not(.social)>a')];
@@ -19,13 +19,23 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261234';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261237';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let lbLabel=()=>{};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};
+  let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
+  const SV=d=>'<svg class="ai" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
+  const ETL=SV('<ellipse cx="9" cy="5.5" rx="6" ry="2.5"/><path d="M3 5.5v11c0 1.4 2.7 2.5 6 2.5M15 5.5V10M3 11c0 1.4 2.7 2.5 6 2.5M14 17h7m-3-3 3 3-3 3"/>'),
+    SEC=SV('<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/>'),
+    LAB=SV('<path d="M9 3h6M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3M7.5 15h9"/>'),
+    AUT=SV('<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'),
+    HLP=SV('<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M20 20c0 1-1.5 2-4 2h-2"/>'),
+    MIC=SV('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>'),
+    JOB=SV('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2M3 13h18"/>'),
+    CPU=SV('<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5zM9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/>'),
+    ATOM=SV('<circle cx="12" cy="12" r="1.3"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(-60 12 12)"/>');
   const TECH={"totvs protheus":"totvs","totvs":"totvs","rm":"totvs","logix":"totvs","advpl":"totvs","oracle":"oracle","sql server":"sqlserver","mssql":"sqlserver","t-sql":"sqlserver","pl/sql":"oracle","node.js":"nodejs","react":"react","typescript":"typescript","java":"java","spring boot":"spring","aws":"aws","qwen3":"qwen",
-    "llms & rag":"qwen","llms locais":"qwen","llm local":"qwen","local llm":"qwen","llms locales":"qwen","rag":"qwen","tool calling":"qwen","infraestrutura":SRV,"infrastructure":SRV,"infraestructura":SRV};
+    "llms & rag":"qwen","llms locais":"qwen","llm local":"qwen","local llm":"qwen","llms locales":"qwen","rag":"qwen","tool calling":"qwen","infraestrutura":SRV,"infrastructure":SRV,"infraestructura":SRV,"ollama":"ollama","etl":ETL,"segurança de llms":SEC,"seguridad de llms":SEC,"llm security":SEC,"pesquisa":LAB,"investigação":LAB,"investigación":LAB,"research":LAB,"automação":AUT,"automatización":AUT,"automation":AUT,"helpdesk":HLP,"palestra":MIC,"charla":MIC,"talk":MIC,"carreira":JOB,"carrera":JOB,"career":JOB,"ia":CPU,"ai":CPU,"ciência e tecnologia":ATOM,"ciencia y tecnología":ATOM,"science and technology":ATOM};
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
   const ORG={Alberflex:["img/logos/alberflex.png",22,32],Unicamp:["img/logos/unicamp.png",94,96]};
@@ -49,7 +59,7 @@
     langBox.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-checked',b.dataset.lang===l));
     burger.setAttribute('aria-label',nav.classList.contains('open')?UI[l].close:UI[l].open);
     nav.querySelector('.collapse span').textContent=UI[l].collapse;
-    lbLabel(l);
+    lbLabel(l);gLabel(l);
     ghRender(l);
     ytFmt(l);
     kgRender(l);
@@ -119,7 +129,16 @@
 
   /* fotos da viagem: os botões de país mostram só as fotos daquele país */
   const pf=[...document.querySelectorAll('.places button')];
-  pf.forEach(b=>b.addEventListener('click',()=>{pf.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.gallery .ph').forEach(ph=>{ph.hidden=ph.dataset.c!==b.dataset.c;});}));
+  /* as fotos ficam numa linha só: desliza no toque ou anda uma foto por vez pelas setas */
+  const gal=document.querySelector('.gallery'),gp=document.querySelector('.gnav .gp'),gn=document.querySelector('.gnav .gn');
+  const gUpd=()=>{if(!gal||!gp)return;const max=gal.scrollWidth-gal.clientWidth;gp.disabled=gal.scrollLeft<=2;gn.disabled=gal.scrollLeft>=max-2;gp.parentElement.hidden=max<=2;};
+  if(gal&&gp){
+    const step=()=>{const it=[...gal.querySelectorAll('.ph:not([hidden])')];return it.length>1?it[1].offsetLeft-it[0].offsetLeft:gal.clientWidth;};
+    const go=d=>gal.scrollBy({left:d*step(),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+    gp.addEventListener('click',()=>go(-1));gn.addEventListener('click',()=>go(1));
+    gal.addEventListener('scroll',gUpd,{passive:true});addEventListener('resize',gUpd);gUpd();
+  }
+  pf.forEach(b=>b.addEventListener('click',()=>{pf.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.gallery .ph').forEach(ph=>{ph.hidden=ph.dataset.c!==b.dataset.c;});if(gal)gal.scrollLeft=0;gUpd();}));
 
   /* fotos: miniaturas que abrem em tela cheia, com anterior/próxima e Esc para fechar */
   const phs=[...document.querySelectorAll('.ph')];

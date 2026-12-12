@@ -276,7 +276,19 @@ strong{font-weight:500;color:var(--ink)}
 .gh-legend i{width:10px;height:10px;border-radius:2px}
 .gh-legend span{margin:0 4px}
 @media (max-width:599px){.ghcal{padding:18px 16px 14px}.gh-head a{margin-left:0}}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:460px;margin-top:30px}
+.gallery{display:flex;gap:10px;margin-top:30px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gallery::-webkit-scrollbar{display:none}
+.gallery .ph{flex:0 0 calc((100% - 20px)/2.4);scroll-snap-align:start}
+@media (min-width:600px){.gallery .ph{flex-basis:calc((100% - 30px)/3.4)}}
+.gallery .ph[hidden]{display:none}
+.gfoot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px}
+.gfoot .ghint{margin-top:0}
+.gnav{display:flex;gap:8px;flex:none}
+.gnav[hidden]{display:none}
+.gnav button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--rule-2);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;transition:border-color .15s,opacity .15s}
+.gnav button:hover:not(:disabled),.gnav button:focus-visible{border-color:var(--gold)}
+.gnav button:disabled{opacity:.35;cursor:default}
+.gnav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ph{position:relative;display:block;padding:0;overflow:hidden;border:1px solid var(--rule-2);border-radius:6px;background:var(--bg-2);cursor:zoom-in;transition:border-color .2s}
 .ph img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
 .ph[hidden]{display:none}
