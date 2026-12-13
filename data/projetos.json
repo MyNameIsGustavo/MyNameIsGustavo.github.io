@@ -1,0 +1,2689 @@
+{
+  "_leia": [
+    "Conteúdo da seção Projetos, nos quatro idiomas do site. É a única fonte: o build escreve o português no index.html e gera os textos dos outros idiomas e das cenas.",
+    "Depois de editar, rode 'npm run build' dentro de tools/3d. O README de tools/3d explica como adicionar um projeto.",
+    "Campos de texto aceitam <strong>. Um campo vazio ('') não aparece no site. 'cena' é o nome do arquivo em tools/3d/cenas/; sem o arquivo, o projeto fica sem a aba Animação 3D.",
+    "Itens em 'todo' dependem de você. Nomes internos ficam em 'nomes' e entram nos textos como {{chave}}."
+  ],
+  "nomes": {
+    "_leia": "Nomes internos da empresa usados nos textos e nas cenas como {{chave}}. Para trocar por um nome genérico, mude o valor aqui e rode o build. O repositório é público: um nome só some de verdade se não ficar em nenhum arquivo versionado.",
+    "tabelaChamados": "alb_chamados_helpdesk",
+    "filial": "0101",
+    "tabelaCanal": "CLI_CANAL_VENDA",
+    "esquemaPreparo": "SIS_EXT",
+    "tabelaPreparo": "stg_vendedor_cliente",
+    "bancoProtheus": "TOTVS_PRD",
+    "tabelaClientes": "SA1010",
+    "tabelaOrdens": "SC2010",
+    "tabelaEstrutura": "SG1010",
+    "tabelaProdutos": "SB1010"
+  },
+  "secao": {
+    "pt-BR": {
+      "titulo": "Projetos",
+      "lede": "Escolha um projeto para ver o problema, a solução e a animação de como os dados circulam."
+    },
+    "pt-PT": {
+      "titulo": "Projetos",
+      "lede": "Escolha um projeto para ver o problema, a solução e a animação de como os dados circulam."
+    },
+    "es": {
+      "titulo": "Proyectos",
+      "lede": "Elige un proyecto para ver el problema, la solución y la animación de cómo circulan los datos."
+    },
+    "en": {
+      "titulo": "Projects",
+      "lede": "Pick a project to see the problem, the solution and an animation of how the data flows."
+    }
+  },
+  "ui": {
+    "pt-BR": {
+      "abas": {
+        "visao-geral": "Visão geral",
+        "3d": "Animação 3D",
+        "detalhes": "Detalhes técnicos"
+      },
+      "abasAria": "Seções do projeto {nome}",
+      "campos": {
+        "problema": "Problema",
+        "solucao": "O que eu fiz",
+        "resultado": "Resultado",
+        "papel": "Meu papel",
+        "status": "Status",
+        "periodo": "Período",
+        "onde": "Onde",
+        "arquitetura": "Arquitetura",
+        "tecnologias": "Tecnologias",
+        "integracoes": "Tabelas e integrações"
+      },
+      "selos": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Pesquisa"
+      },
+      "onde": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Instituto de Computação da Unicamp"
+      },
+      "carregando": "Carregando animação…",
+      "semWebgl": "Seu navegador não abriu a animação 3D. Ela mostra o seguinte:",
+      "capitulos": "Capítulos da animação",
+      "reproduzir": "Reproduzir",
+      "pausar": "Pausar",
+      "reproduzirAria": "Reproduzir a animação",
+      "pausarAria": "Pausar a animação"
+    },
+    "pt-PT": {
+      "abas": {
+        "visao-geral": "Visão geral",
+        "3d": "Animação 3D",
+        "detalhes": "Detalhes técnicos"
+      },
+      "abasAria": "Secções do projeto {nome}",
+      "campos": {
+        "problema": "Problema",
+        "solucao": "O que fiz",
+        "resultado": "Resultado",
+        "papel": "O meu papel",
+        "status": "Estado",
+        "periodo": "Período",
+        "onde": "Onde",
+        "arquitetura": "Arquitetura",
+        "tecnologias": "Tecnologias",
+        "integracoes": "Tabelas e integrações"
+      },
+      "selos": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Investigação"
+      },
+      "onde": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Instituto de Computação da Unicamp"
+      },
+      "carregando": "A carregar a animação…",
+      "semWebgl": "O seu navegador não abriu a animação 3D. Ela mostra o seguinte:",
+      "capitulos": "Capítulos da animação",
+      "reproduzir": "Reproduzir",
+      "pausar": "Pausar",
+      "reproduzirAria": "Reproduzir a animação",
+      "pausarAria": "Pausar a animação"
+    },
+    "es": {
+      "abas": {
+        "visao-geral": "Visión general",
+        "3d": "Animación 3D",
+        "detalhes": "Detalles técnicos"
+      },
+      "abasAria": "Secciones del proyecto {nome}",
+      "campos": {
+        "problema": "Problema",
+        "solucao": "Lo que hice",
+        "resultado": "Resultado",
+        "papel": "Mi rol",
+        "status": "Estado",
+        "periodo": "Período",
+        "onde": "Dónde",
+        "arquitetura": "Arquitectura",
+        "tecnologias": "Tecnologías",
+        "integracoes": "Tablas e integraciones"
+      },
+      "selos": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Investigación"
+      },
+      "onde": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Instituto de Computación de la Unicamp"
+      },
+      "carregando": "Cargando animación…",
+      "semWebgl": "Tu navegador no abrió la animación 3D. Esto es lo que muestra:",
+      "capitulos": "Capítulos de la animación",
+      "reproduzir": "Reproducir",
+      "pausar": "Pausar",
+      "reproduzirAria": "Reproducir la animación",
+      "pausarAria": "Pausar la animación"
+    },
+    "en": {
+      "abas": {
+        "visao-geral": "Overview",
+        "3d": "3D animation",
+        "detalhes": "Technical details"
+      },
+      "abasAria": "{nome} project sections",
+      "campos": {
+        "problema": "Problem",
+        "solucao": "What I did",
+        "resultado": "Result",
+        "papel": "My role",
+        "status": "Status",
+        "periodo": "Period",
+        "onde": "Where",
+        "arquitetura": "Architecture",
+        "tecnologias": "Technologies",
+        "integracoes": "Tables and integrations"
+      },
+      "selos": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Research"
+      },
+      "onde": {
+        "Alberflex": "Alberflex",
+        "Unicamp": "Institute of Computing, Unicamp"
+      },
+      "carregando": "Loading animation…",
+      "semWebgl": "Your browser couldn't open the 3D animation. Here is what it shows:",
+      "capitulos": "Animation chapters",
+      "reproduzir": "Play",
+      "pausar": "Pause",
+      "reproduzirAria": "Play the animation",
+      "pausarAria": "Pause the animation"
+    }
+  },
+  "projetos": [
+    {
+      "id": "gerenciador-etiquetas",
+      "onde": "Alberflex",
+      "cena": "gerenciador-etiquetas",
+      "todo": [
+        "resultado: número de impacto (por exemplo, quantas entregas erradas deixaram de sair por mês).",
+        "periodo: confirmar; veio do cargo de Analista de TI Pleno na Trajetória.",
+        "papel: confirmar se o desenvolvimento foi só seu ou em equipe.",
+        "cena: a extensão com o fluxo completo (etiqueta gerada no Protheus, três tipos de etiqueta, fábrica e entrada de estoque) depende da sua aprovação e das medidas e campos reais de cada etiqueta."
+      ],
+      "pt-BR": {
+        "nome": "Gerenciador de Etiquetas",
+        "status": "Em validação na fábrica",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "Os móveis saem da fábrica em vários volumes e seguem para clientes em todo o Brasil. Um volume de outro pedido que entra na carga vira uma entrega errada.",
+        "solucao": "Criei um sistema web em <strong>React</strong>, <strong>Node.js</strong> e <strong>SQL Server</strong> integrado ao <strong>Protheus</strong>. Cada volume tem uma etiqueta com código de barras, lida item a item na entrada de estoque, na montagem de carga e na expedição, e cada leitura é comparada com o pedido de venda.",
+        "resultado": "A expedição só libera a carga quando todos os volumes lidos batem com o pedido. Se aparece um volume que não pertence ao pedido, ela fica bloqueada, e o móvel errado não sai para o cliente.",
+        "papel": "Criei o sistema: a interface em React, a API em Node.js, os dados no SQL Server e a integração com o pedido de venda do Protheus.",
+        "tecnologias": [
+          "React",
+          "Node.js",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Aplicação web em React com API em Node.js e banco no SQL Server. A API busca o pedido de venda no Protheus, registra cada leitura de etiqueta e compara o volume com os itens do pedido; diante de uma divergência, a expedição fica bloqueada até ser resolvida.",
+          "integracoes": [
+            "Protheus: pedido de venda e itens do pedido",
+            "Entrada de estoque, montagem de carga e expedição",
+            "Leitores de código de barras"
+          ]
+        },
+        "cena": {
+          "titulo": "O volume errado não sai da fábrica",
+          "alt": "Animação: uma etiquetadora imprime uma etiqueta com código de barras para cada um dos três volumes do pedido 4521, enquanto um operário acompanha. Os volumes seguem por uma esteira de roletes e passam um a um pelo leitor, que acende uma cortina de luz dourada; cada leitura vai por um tubo até a tela do Gerenciador de Etiquetas. O banco do TOTVS Protheus confirma os três volumes, que entram no caminhão. Em seguida, um volume do pedido 4533 é lido: o leitor fica vermelho, a tela mostra o volume fora do pedido e a cancela desce, bloqueando a expedição.",
+          "capitulos": [
+            {
+              "nome": "Etiqueta",
+              "legenda": "Cada móvel sai com uma etiqueta."
+            },
+            {
+              "nome": "Leitura",
+              "legenda": "A etiqueta é lida item a item."
+            },
+            {
+              "nome": "Protheus",
+              "legenda": "O Protheus diz o que a carga deveria ter."
+            },
+            {
+              "nome": "Bloqueio",
+              "legenda": "Divergência trava a expedição."
+            }
+          ],
+          "rotulos": {
+            "etiqueta": "Etiqueta com código de barras",
+            "leitor": "Leitor de etiquetas",
+            "protheus": "TOTVS Protheus",
+            "pedidoVenda": "Pedido de venda",
+            "gerenciador": "Gerenciador de Etiquetas",
+            "conferidos": "Conferidos: {n} de 3",
+            "cargaOk": "Carga conferida",
+            "outroPedido": "Volume de outro pedido",
+            "bloqueada": "Expedição bloqueada",
+            "caminhao": "Caminhão da carga",
+            "volume": "Volume",
+            "produto": "Sofá 3 lugares",
+            "pedido": "Pedido",
+            "pendente": "Pendente",
+            "lido": "Lido",
+            "conferido": "Conferido",
+            "foraDoPedido": "Fora do pedido"
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "Gestor de Etiquetas",
+        "status": "Em validação na fábrica",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "O mobiliário sai da fábrica em vários volumes e segue para clientes em todo o Brasil. Um volume de outra encomenda que entra na carga transforma-se numa entrega errada.",
+        "solucao": "Criei um sistema web em <strong>React</strong>, <strong>Node.js</strong> e <strong>SQL Server</strong> integrado no <strong>Protheus</strong>. Cada volume tem uma etiqueta com código de barras, lida artigo a artigo na entrada de stock, na montagem de carga e na expedição, e cada leitura é comparada com a encomenda.",
+        "resultado": "A expedição só liberta a carga quando todos os volumes lidos correspondem à encomenda. Se aparecer um volume que não pertence à encomenda, fica bloqueada, e o móvel errado não segue para o cliente.",
+        "papel": "Criei o sistema: a interface em React, a API em Node.js, os dados no SQL Server e a integração com a encomenda do Protheus.",
+        "tecnologias": [
+          "React",
+          "Node.js",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Aplicação web em React com API em Node.js e base de dados em SQL Server. A API obtém a encomenda no Protheus, regista cada leitura de etiqueta e compara o volume com os artigos da encomenda; perante uma divergência, a expedição fica bloqueada até ser resolvida.",
+          "integracoes": [
+            "Protheus: encomenda e artigos da encomenda",
+            "Entrada de stock, montagem de carga e expedição",
+            "Leitores de código de barras"
+          ]
+        },
+        "cena": {
+          "titulo": "O volume errado não sai da fábrica",
+          "alt": "Animação: uma etiquetadora imprime uma etiqueta com código de barras para cada um dos três volumes da encomenda 4521, enquanto um operário acompanha. Os volumes seguem por um tapete de rolos e passam um a um pelo leitor, que acende uma cortina de luz dourada; cada leitura segue por um tubo até ao ecrã do Gestor de Etiquetas. A base de dados do TOTVS Protheus confirma os três volumes, que entram no camião. A seguir, é lido um volume da encomenda 4533: o leitor fica vermelho, o ecrã mostra o volume fora da encomenda e a cancela desce, bloqueando a expedição.",
+          "capitulos": [
+            {
+              "nome": "Etiqueta",
+              "legenda": "Cada móvel sai com uma etiqueta."
+            },
+            {
+              "nome": "Leitura",
+              "legenda": "A etiqueta é lida item a item."
+            },
+            {
+              "nome": "Protheus",
+              "legenda": "O Protheus sabe o que a carga deveria ter."
+            },
+            {
+              "nome": "Bloqueio",
+              "legenda": "Uma divergência trava a expedição."
+            }
+          ],
+          "rotulos": {
+            "etiqueta": "Etiqueta com código de barras",
+            "leitor": "Leitor de etiquetas",
+            "protheus": "TOTVS Protheus",
+            "pedidoVenda": "Encomenda",
+            "gerenciador": "Gestor de Etiquetas",
+            "conferidos": "Conferidos: {n} de 3",
+            "cargaOk": "Carga conferida",
+            "outroPedido": "Volume de outra encomenda",
+            "bloqueada": "Expedição bloqueada",
+            "caminhao": "Camião da carga",
+            "volume": "Volume",
+            "produto": "Sofá de 3 lugares",
+            "pedido": "Encomenda",
+            "pendente": "Pendente",
+            "lido": "Lido",
+            "conferido": "Conferido",
+            "foraDoPedido": "Fora da encomenda"
+          }
+        }
+      },
+      "es": {
+        "nome": "Gestor de Etiquetas",
+        "status": "En validación en la fábrica",
+        "periodo": "oct 2026 – dic 2026",
+        "problema": "Los muebles salen de la fábrica en varios bultos y van a clientes de todo Brasil. Un bulto de otro pedido que entra en la carga se convierte en una entrega equivocada.",
+        "solucao": "Creé un sistema web en <strong>React</strong>, <strong>Node.js</strong> y <strong>SQL Server</strong> integrado con <strong>Protheus</strong>. Cada bulto lleva una etiqueta con código de barras que se lee ítem por ítem en la entrada de stock, el armado de carga y la expedición, y cada lectura se compara con el pedido de venta.",
+        "resultado": "La expedición solo libera la carga cuando todos los bultos leídos coinciden con el pedido. Si aparece un bulto que no pertenece al pedido, queda bloqueada, y el mueble equivocado no sale hacia el cliente.",
+        "papel": "Creé el sistema: la interfaz en React, la API en Node.js, los datos en SQL Server y la integración con el pedido de venta de Protheus.",
+        "tecnologias": [
+          "React",
+          "Node.js",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Aplicación web en React con API en Node.js y base de datos en SQL Server. La API obtiene el pedido de venta en Protheus, registra cada lectura de etiqueta y compara el bulto con los ítems del pedido; ante una diferencia, la expedición queda bloqueada hasta resolverla.",
+          "integracoes": [
+            "Protheus: pedido de venta y sus ítems",
+            "Entrada de stock, armado de carga y expedición",
+            "Lectores de código de barras"
+          ]
+        },
+        "cena": {
+          "titulo": "El bulto equivocado no sale de la fábrica",
+          "alt": "Animación: una etiquetadora imprime una etiqueta con código de barras para cada uno de los tres bultos del pedido 4521, mientras un operario observa. Los bultos avanzan por una cinta de rodillos y pasan uno a uno por el lector, que enciende una cortina de luz dorada; cada lectura viaja por un tubo hasta la pantalla del Gestor de Etiquetas. La base de datos de TOTVS Protheus confirma los tres bultos, que entran al camión. Después se lee un bulto del pedido 4533: el lector se pone rojo, la pantalla muestra el bulto fuera del pedido y la barrera baja, bloqueando la expedición.",
+          "capitulos": [
+            {
+              "nome": "Etiqueta",
+              "legenda": "Cada mueble sale con una etiqueta."
+            },
+            {
+              "nome": "Lectura",
+              "legenda": "La etiqueta se lee ítem por ítem."
+            },
+            {
+              "nome": "Protheus",
+              "legenda": "Protheus sabe lo que debería llevar la carga."
+            },
+            {
+              "nome": "Bloqueo",
+              "legenda": "Una diferencia detiene la expedición."
+            }
+          ],
+          "rotulos": {
+            "etiqueta": "Etiqueta con código de barras",
+            "leitor": "Lector de etiquetas",
+            "protheus": "TOTVS Protheus",
+            "pedidoVenda": "Pedido de venta",
+            "gerenciador": "Gestor de Etiquetas",
+            "conferidos": "Verificados: {n} de 3",
+            "cargaOk": "Carga verificada",
+            "outroPedido": "Bulto de otro pedido",
+            "bloqueada": "Expedición bloqueada",
+            "caminhao": "Camión de la carga",
+            "volume": "Bulto",
+            "produto": "Sofá de 3 plazas",
+            "pedido": "Pedido",
+            "pendente": "Pendiente",
+            "lido": "Leído",
+            "conferido": "Verificado",
+            "foraDoPedido": "Fuera del pedido"
+          }
+        }
+      },
+      "en": {
+        "nome": "Label Manager",
+        "status": "Being validated at the factory",
+        "periodo": "Oct 2026 – Dec 2026",
+        "problema": "Furniture leaves the factory in several packages and ships to customers all over Brazil. A package from another order that ends up on the load becomes a wrong delivery.",
+        "solucao": "I built a web system in <strong>React</strong>, <strong>Node.js</strong> and <strong>SQL Server</strong> integrated with <strong>Protheus</strong>. Every package carries a barcode label that is scanned item by item at stock intake, load assembly and shipping, and each scan is checked against the sales order.",
+        "resultado": "Shipping only releases the load when every scanned package matches the order. If a package from another order shows up, shipping is blocked, and the wrong furniture never leaves for the customer.",
+        "papel": "I built the system: the React interface, the Node.js API, the data in SQL Server and the integration with the Protheus sales order.",
+        "tecnologias": [
+          "React",
+          "Node.js",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "A React web app with a Node.js API and a SQL Server database. The API reads the sales order from Protheus, records every label scan and checks the package against the order lines; on a mismatch, shipping stays blocked until it is resolved.",
+          "integracoes": [
+            "Protheus: sales order and order lines",
+            "Stock intake, load assembly and shipping",
+            "Barcode scanners"
+          ]
+        },
+        "cena": {
+          "titulo": "The wrong package never leaves the factory",
+          "alt": "Animation: a label printer prints a barcode label for each of the three packages of order 4521 while a worker looks on. The packages move along a roller conveyor and pass the scanner one by one, which lights up a gold light curtain; each scan travels through a tube to the Label Manager screen. The TOTVS Protheus database confirms all three packages, which go onto the truck. Then a package from order 4533 is scanned: the scanner turns red, the screen shows the package is not on the order and the barrier comes down, blocking the shipment.",
+          "capitulos": [
+            {
+              "nome": "Label",
+              "legenda": "Every piece of furniture ships with a label."
+            },
+            {
+              "nome": "Scan",
+              "legenda": "Each label is scanned, item by item."
+            },
+            {
+              "nome": "Protheus",
+              "legenda": "Protheus knows what the load should hold."
+            },
+            {
+              "nome": "Block",
+              "legenda": "A mismatch stops the shipment."
+            }
+          ],
+          "rotulos": {
+            "etiqueta": "Barcode label",
+            "leitor": "Label scanner",
+            "protheus": "TOTVS Protheus",
+            "pedidoVenda": "Sales order",
+            "gerenciador": "Label Manager",
+            "conferidos": "Checked: {n} of 3",
+            "cargaOk": "Load checked",
+            "outroPedido": "Package from another order",
+            "bloqueada": "Shipping blocked",
+            "caminhao": "Delivery truck",
+            "volume": "Package",
+            "produto": "3-seat sofa",
+            "pedido": "Order",
+            "pendente": "Pending",
+            "lido": "Scanned",
+            "conferido": "Checked",
+            "foraDoPedido": "Not on the order"
+          }
+        }
+      }
+    },
+    {
+      "id": "assistente-ia",
+      "onde": "Alberflex",
+      "cena": "assistente-ia",
+      "todo": [
+        "resultado: número de impacto (por exemplo, perguntas por semana ou tempo economizado).",
+        "periodo: confirmar; veio do cargo de Analista de TI Pleno na Trajetória.",
+        "papel: confirmar."
+      ],
+      "pt-BR": {
+        "nome": "Assistente de IA da TI",
+        "status": "Em uso por toda a equipe de TI",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "Os procedimentos da TI e a documentação das visões de dados do ERP estavam espalhados. Achar o passo certo dependia de saber onde procurar ou de perguntar a um colega.",
+        "solucao": "Montei um assistente com <strong>RAG</strong> que roda localmente, com o <strong>Qwen3:4B</strong> no <strong>Ollama</strong>, em CPU, sem nuvem e sem custo. Ele indexa a documentação técnica da TI e as visões de dados do ERP e responde em linguagem natural, citando as fontes.",
+        "resultado": "Toda a equipe de TI passou a consultar os procedimentos internos pelo assistente.",
+        "papel": "Desenvolvi a aplicação: a indexação dos documentos, a busca dos trechos, a integração com o modelo local e o chat em React.",
+        "tecnologias": [
+          "RAG",
+          "Qwen3",
+          "Ollama",
+          "Node.js",
+          "React",
+          "TypeScript"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Os documentos são divididos em trechos e indexados. A pergunta busca os trechos mais próximos, que seguem com ela para o Qwen3:4B no Ollama, em CPU num servidor local, e a resposta volta ao chat com as fontes.",
+          "integracoes": [
+            "Procedimentos internos da TI",
+            "Documentação das visões de dados do ERP",
+            "Ollama com Qwen3:4B, em CPU"
+          ]
+        },
+        "cena": {
+          "titulo": "A TI pergunta, o assistente responde com os procedimentos da casa",
+          "alt": "Animação: um documento sai da estante de procedimentos, passa pela máquina de indexação e vira cristais de conhecimento guardados num cofre de vidro. Um analista pergunta no chat como reiniciar o serviço do Protheus em homologação. A pergunta desce até o servidor local, um feixe de busca ilumina três cristais no cofre, eles se juntam à pergunta e a resposta sobe ao chat em três passos, com duas fontes citadas.",
+          "rotulos": {
+            "estante": "Procedimentos da TI",
+            "lombadas": [
+              "Procedimentos Protheus",
+              "Rede e AD",
+              "Banco de Dados",
+              "Homologação",
+              "Suporte"
+            ],
+            "indexacao": "Indexação",
+            "cofre": "Base de conhecimento",
+            "trechos": "3 trechos encontrados",
+            "modelo": "Modelo local – roda em CPU",
+            "semNuvem": "Sem nuvem, sem custo",
+            "busca": "Busca em arquivos e banco",
+            "backend": "Back-end Node.js",
+            "chat": "Assistente de IA",
+            "stack": "React + TypeScript",
+            "campo": "Pergunte sobre um procedimento",
+            "pergunta": "Como reinicio o serviço do Protheus em homologação?",
+            "passos": [
+              "Acesse o servidor de homologação",
+              "Pare o serviço do AppServer",
+              "Inicie de novo e confira o log"
+            ],
+            "fontes": [
+              "Procedimento – Homologação.pdf",
+              "Runbook – Serviços Protheus"
+            ],
+            "resposta": "Resposta com 2 fontes",
+            "perguntas": [
+              "Acesso à VPN?",
+              "Backup do banco?",
+              "Log do job?",
+              "Senha do AD?",
+              "Patch no Protheus?"
+            ]
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "Assistente de IA da equipa de TI",
+        "status": "Em uso por toda a equipa de TI",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "Os procedimentos da TI e a documentação das vistas de dados do ERP estavam dispersos. Encontrar o passo certo dependia de saber onde procurar ou de perguntar a um colega.",
+        "solucao": "Montei um assistente com <strong>RAG</strong> que corre localmente, com o <strong>Qwen3:4B</strong> no <strong>Ollama</strong>, em CPU, sem nuvem e sem custos. Indexa a documentação técnica da TI e as vistas de dados do ERP e responde em linguagem natural, citando as fontes.",
+        "resultado": "Toda a equipa de TI passou a consultar os procedimentos internos através do assistente.",
+        "papel": "Desenvolvi a aplicação: a indexação dos documentos, a pesquisa dos excertos, a integração com o modelo local e o chat em React.",
+        "tecnologias": [
+          "RAG",
+          "Qwen3",
+          "Ollama",
+          "Node.js",
+          "React",
+          "TypeScript"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Os documentos são divididos em excertos e indexados. A pergunta procura os excertos mais próximos, que seguem com ela para o Qwen3:4B no Ollama, em CPU num servidor local, e a resposta volta ao chat com as fontes.",
+          "integracoes": [
+            "Procedimentos internos da TI",
+            "Documentação das vistas de dados do ERP",
+            "Ollama com Qwen3:4B, em CPU"
+          ]
+        },
+        "cena": {
+          "titulo": "A equipa de TI pergunta e o assistente responde com os procedimentos da casa",
+          "alt": "Animação: um documento sai da estante de procedimentos, passa pela máquina de indexação e transforma-se em cristais de conhecimento guardados num cofre de vidro. Um analista pergunta no chat como reiniciar o serviço do Protheus em homologação. A pergunta desce até ao servidor local, um feixe de pesquisa ilumina três cristais no cofre, que se juntam à pergunta, e a resposta sobe ao chat em três passos, com duas fontes citadas.",
+          "rotulos": {
+            "estante": "Procedimentos de TI",
+            "lombadas": [
+              "Procedimentos Protheus",
+              "Rede e AD",
+              "Base de Dados",
+              "Homologação",
+              "Suporte"
+            ],
+            "indexacao": "Indexação",
+            "cofre": "Base de conhecimento",
+            "trechos": "3 excertos encontrados",
+            "modelo": "Modelo local – corre em CPU",
+            "semNuvem": "Sem nuvem, sem custo",
+            "busca": "Pesquisa em ficheiros e base de dados",
+            "backend": "Back-end Node.js",
+            "chat": "Assistente de IA",
+            "stack": "React + TypeScript",
+            "campo": "Pergunte sobre um procedimento",
+            "pergunta": "Como reinicio o serviço do Protheus em homologação?",
+            "passos": [
+              "Aceda ao servidor de homologação",
+              "Pare o serviço do AppServer",
+              "Volte a iniciá-lo e veja o log"
+            ],
+            "fontes": [
+              "Procedimento – Homologação.pdf",
+              "Runbook – Serviços Protheus"
+            ],
+            "resposta": "Resposta com 2 fontes",
+            "perguntas": [
+              "Acesso à VPN?",
+              "Cópia da base?",
+              "Log do job?",
+              "Palavra-passe do AD?",
+              "Patch no Protheus?"
+            ]
+          }
+        }
+      },
+      "es": {
+        "nome": "Asistente de IA de TI",
+        "status": "En uso por todo el equipo de TI",
+        "periodo": "oct 2026 – dic 2026",
+        "problema": "Los procedimientos de TI y la documentación de las vistas de datos del ERP estaban dispersos. Encontrar el paso correcto dependía de saber dónde buscar o de preguntar a un compañero.",
+        "solucao": "Armé un asistente con <strong>RAG</strong> que corre localmente, con <strong>Qwen3:4B</strong> en <strong>Ollama</strong>, en CPU, sin nube y sin costo. Indexa la documentación técnica de TI y las vistas de datos del ERP y responde en lenguaje natural, citando las fuentes.",
+        "resultado": "Todo el equipo de TI pasó a consultar los procedimientos internos con el asistente.",
+        "papel": "Desarrollé la aplicación: la indexación de los documentos, la búsqueda de fragmentos, la integración con el modelo local y el chat en React.",
+        "tecnologias": [
+          "RAG",
+          "Qwen3",
+          "Ollama",
+          "Node.js",
+          "React",
+          "TypeScript"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Los documentos se dividen en fragmentos y se indexan. La pregunta busca los fragmentos más cercanos, que van con ella al Qwen3:4B en Ollama, en CPU en un servidor local, y la respuesta vuelve al chat con las fuentes.",
+          "integracoes": [
+            "Procedimientos internos de TI",
+            "Documentación de las vistas de datos del ERP",
+            "Ollama con Qwen3:4B, en CPU"
+          ]
+        },
+        "cena": {
+          "titulo": "TI pregunta y el asistente responde con los procedimientos de la casa",
+          "alt": "Animación: un documento sale del estante de procedimientos, pasa por la máquina de indexación y se convierte en cristales de conocimiento guardados en una caja fuerte de vidrio. Un analista pregunta en el chat cómo reiniciar el servicio de Protheus en homologación. La pregunta baja hasta el servidor local, un haz de búsqueda ilumina tres cristales en la caja fuerte, se unen a la pregunta y la respuesta sube al chat en tres pasos, con dos fuentes citadas.",
+          "rotulos": {
+            "estante": "Procedimientos de TI",
+            "lombadas": [
+              "Procedimientos Protheus",
+              "Red y AD",
+              "Base de Datos",
+              "Homologación",
+              "Soporte"
+            ],
+            "indexacao": "Indexación",
+            "cofre": "Base de conocimiento",
+            "trechos": "3 fragmentos encontrados",
+            "modelo": "Modelo local – corre en CPU",
+            "semNuvem": "Sin nube, sin costo",
+            "busca": "Búsqueda en archivos y base de datos",
+            "backend": "Back-end Node.js",
+            "chat": "Asistente de IA",
+            "stack": "React + TypeScript",
+            "campo": "Pregunta sobre un procedimiento",
+            "pergunta": "¿Cómo reinicio el servicio de Protheus en homologación?",
+            "passos": [
+              "Accede al servidor de homologación",
+              "Detén el servicio del AppServer",
+              "Inícialo de nuevo y revisa el log"
+            ],
+            "fontes": [
+              "Procedimiento – Homologación.pdf",
+              "Runbook – Servicios Protheus"
+            ],
+            "resposta": "Respuesta con 2 fuentes",
+            "perguntas": [
+              "¿Acceso a la VPN?",
+              "¿Respaldo de la base?",
+              "¿Log del job?",
+              "¿Contraseña de AD?",
+              "¿Parche en Protheus?"
+            ]
+          }
+        }
+      },
+      "en": {
+        "nome": "IT team AI assistant",
+        "status": "Used by the whole IT team",
+        "periodo": "Oct 2026 – Dec 2026",
+        "problema": "The IT team's procedures and the documentation of the ERP data views were scattered. Finding the right step meant knowing where to look or asking a colleague.",
+        "solucao": "I built a <strong>RAG</strong> assistant that runs locally, with <strong>Qwen3:4B</strong> on <strong>Ollama</strong>, on CPU, with no cloud and no cost. It indexes the IT technical documentation and the ERP data views and answers in plain language, citing its sources.",
+        "resultado": "The whole IT team now looks up internal procedures through the assistant.",
+        "papel": "I built the application: document indexing, passage retrieval, the integration with the local model and the React chat.",
+        "tecnologias": [
+          "RAG",
+          "Qwen3",
+          "Ollama",
+          "Node.js",
+          "React",
+          "TypeScript"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Documents are split into passages and indexed. A question retrieves the closest passages, which go with it to Qwen3:4B on Ollama, running on CPU on a local server, and the answer returns to the chat with its sources.",
+          "integracoes": [
+            "Internal IT procedures",
+            "Documentation of the ERP data views",
+            "Ollama with Qwen3:4B, on CPU"
+          ]
+        },
+        "cena": {
+          "titulo": "IT asks, and the assistant answers from the in-house procedures",
+          "alt": "Animation: a document leaves the procedures shelf, goes through the indexing machine and turns into knowledge crystals stored in a glass vault. An analyst asks in the chat how to restart the Protheus service in the staging environment. The question travels down to the local server, a search beam lights up three crystals in the vault, they merge with the question, and the answer rises to the chat in three steps, with two cited sources.",
+          "rotulos": {
+            "estante": "IT procedures",
+            "lombadas": [
+              "Protheus procedures",
+              "Network and AD",
+              "Databases",
+              "Staging",
+              "Support"
+            ],
+            "indexacao": "Indexing",
+            "cofre": "Knowledge base",
+            "trechos": "3 passages found",
+            "modelo": "Local model – runs on CPU",
+            "semNuvem": "No cloud, no cost",
+            "busca": "File and database search",
+            "backend": "Node.js back end",
+            "chat": "AI assistant",
+            "stack": "React + TypeScript",
+            "campo": "Ask about a procedure",
+            "pergunta": "How do I restart the Protheus service in staging?",
+            "passos": [
+              "Log in to the staging server",
+              "Stop the AppServer service",
+              "Start it again and check the log"
+            ],
+            "fontes": [
+              "Procedure – Staging.pdf",
+              "Runbook – Protheus services"
+            ],
+            "resposta": "Answer with 2 sources",
+            "perguntas": [
+              "VPN access?",
+              "Database backup?",
+              "Job log?",
+              "AD password?",
+              "Protheus patch?"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "tool-calling",
+      "onde": "Alberflex",
+      "cena": "tool-calling",
+      "todo": [
+        "resultado: número de impacto (por exemplo, consultas por semana).",
+        "periodo: confirmar; veio do cargo de Analista de TI Pleno na Trajetória.",
+        "papel: confirmar.",
+        "cena: o número 12 na resposta da animação (rotulos.resposta, nos quatro idiomas) é ilustrativo; troque pelo número real ou mantenha como exemplo."
+      ],
+      "pt-BR": {
+        "nome": "Tool calling no Protheus",
+        "status": "Uso interno pela equipe de TI",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "Para tirar uma informação do Protheus, era preciso saber qual visão do banco consultar e escrever o SQL.",
+        "solucao": "Criei uma aplicação com <strong>LLM local</strong> que recebe a pergunta em português, consulta um catálogo em JSON que descreve as visões do banco do <strong>Protheus</strong>, escolhe a visão certa e executa a consulta.",
+        "resultado": "A equipe de TI consulta o ERP em linguagem natural, sem escrever SQL.",
+        "papel": "Desenvolvi a aplicação e o catálogo de visões que o modelo usa como ferramenta.",
+        "tecnologias": [
+          "Tool calling",
+          "Qwen3:4B",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "O Qwen3:4B recebe a pergunta e o catálogo de visões como ferramentas. Ele escolhe a visão e os parâmetros, e a aplicação executa a consulta no SQL Server do Protheus e devolve a tabela com a resposta.",
+          "integracoes": [
+            "Catálogo JSON das visões do Protheus",
+            "SQL Server do Protheus"
+          ]
+        },
+        "cena": {
+          "titulo": "Pergunta em português, consulta certa no ERP",
+          "alt": "Animação: um analista digita no terminal: Quais pedidos da fábrica estão em aberto? A pergunta vira uma esfera de luz e vai até o núcleo do modelo local Qwen3:4B, que folheia o catálogo de visões. Dois cartões candidatos são descartados e Pedidos em aberto por filial acende em verde, com filial {{filial}} e status aberto. Um braço mecânico encaixa o cartão no banco do Protheus em SQL Server, que acende camada por camada e devolve uma tabela ao terminal com a resposta.",
+          "rotulos": {
+            "terminal": "Consulta ao Protheus",
+            "pergunta": "Quais pedidos da fábrica estão em aberto?",
+            "consultando": "Consultando o catálogo",
+            "modelo": "LLM local – Qwen3:4B",
+            "catalogo": "Catálogo de visões (JSON)",
+            "cartoes": [
+              {
+                "titulo": "Pedidos em aberto por filial",
+                "descricao": "Pedidos de venda ainda não faturados, por filial"
+              },
+              {
+                "titulo": "Estoque por produto",
+                "descricao": "Saldo atual de cada produto por armazém"
+              },
+              {
+                "titulo": "Ordens de produção",
+                "descricao": "Ordens abertas e apontamentos da fábrica"
+              },
+              {
+                "titulo": "Faturamento do mês",
+                "descricao": "Notas fiscais emitidas no mês corrente"
+              }
+            ],
+            "filtros": [
+              "filial = {{filial}} (Fábrica)",
+              "status = aberto"
+            ],
+            "ferramenta": "Ferramenta",
+            "banco": "TOTVS Protheus",
+            "colunas": [
+              "Pedido",
+              "Cliente",
+              "Data",
+              "Status"
+            ],
+            "aberto": "aberto",
+            "resposta": "Há 12 pedidos em aberto na Fábrica",
+            "usoInterno": "Uso interno – equipe de TI",
+            "bancoSub": "SQL Server"
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "Tool calling no Protheus",
+        "status": "Uso interno pela equipa de TI",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "Para obter uma informação do Protheus, era preciso saber que vista da base de dados consultar e escrever o SQL.",
+        "solucao": "Criei uma aplicação com um <strong>LLM local</strong> que recebe a pergunta em português, consulta um catálogo em JSON que descreve as vistas da base de dados do <strong>Protheus</strong>, escolhe a vista certa e executa a consulta.",
+        "resultado": "A equipa de TI consulta o ERP em linguagem natural, sem escrever SQL.",
+        "papel": "Desenvolvi a aplicação e o catálogo de vistas que o modelo usa como ferramenta.",
+        "tecnologias": [
+          "Tool calling",
+          "Qwen3:4B",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "O Qwen3:4B recebe a pergunta e o catálogo de vistas como ferramentas. Escolhe a vista e os parâmetros, e a aplicação executa a consulta no SQL Server do Protheus e devolve a tabela com a resposta.",
+          "integracoes": [
+            "Catálogo JSON das vistas do Protheus",
+            "SQL Server do Protheus"
+          ]
+        },
+        "cena": {
+          "titulo": "Pergunta em português, consulta certa no ERP",
+          "alt": "Animação: um analista escreve no terminal: Quais encomendas da fábrica estão em aberto? A pergunta transforma-se numa esfera de luz e vai até ao núcleo do modelo local Qwen3:4B, que folheia o catálogo de vistas. Dois cartões candidatos são descartados e Encomendas em aberto por filial acende a verde, com filial {{filial}} e estado aberto. Um braço mecânico encaixa o cartão na base de dados do Protheus em SQL Server, que acende camada a camada e devolve uma tabela ao terminal com a resposta.",
+          "rotulos": {
+            "terminal": "Consulta ao Protheus",
+            "pergunta": "Quais encomendas da fábrica estão em aberto?",
+            "consultando": "A consultar o catálogo",
+            "modelo": "LLM local – Qwen3:4B",
+            "catalogo": "Catálogo de vistas (JSON)",
+            "cartoes": [
+              {
+                "titulo": "Encomendas em aberto por filial",
+                "descricao": "Encomendas de venda ainda não faturadas, por filial"
+              },
+              {
+                "titulo": "Stock por produto",
+                "descricao": "Saldo atual de cada produto por armazém"
+              },
+              {
+                "titulo": "Ordens de produção",
+                "descricao": "Ordens abertas e registos da fábrica"
+              },
+              {
+                "titulo": "Faturação do mês",
+                "descricao": "Faturas emitidas no mês corrente"
+              }
+            ],
+            "filtros": [
+              "filial = {{filial}} (Fábrica)",
+              "estado = aberto"
+            ],
+            "ferramenta": "Ferramenta",
+            "banco": "TOTVS Protheus",
+            "colunas": [
+              "Encomenda",
+              "Cliente",
+              "Data",
+              "Estado"
+            ],
+            "aberto": "aberto",
+            "resposta": "Há 12 encomendas em aberto na Fábrica",
+            "usoInterno": "Uso interno – equipa de TI",
+            "bancoSub": "SQL Server"
+          }
+        }
+      },
+      "es": {
+        "nome": "Tool calling en Protheus",
+        "status": "Uso interno del equipo de TI",
+        "periodo": "oct 2026 – dic 2026",
+        "problema": "Para sacar un dato de Protheus había que saber qué vista de la base consultar y escribir el SQL.",
+        "solucao": "Creé una aplicación con un <strong>LLM local</strong> que recibe la pregunta en portugués, consulta un catálogo en JSON que describe las vistas de la base de <strong>Protheus</strong>, elige la vista correcta y ejecuta la consulta.",
+        "resultado": "El equipo de TI consulta el ERP en lenguaje natural, sin escribir SQL.",
+        "papel": "Desarrollé la aplicación y el catálogo de vistas que el modelo usa como herramienta.",
+        "tecnologias": [
+          "Tool calling",
+          "Qwen3:4B",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Qwen3:4B recibe la pregunta y el catálogo de vistas como herramientas. Elige la vista y los parámetros, y la aplicación ejecuta la consulta en el SQL Server de Protheus y devuelve la tabla con la respuesta.",
+          "integracoes": [
+            "Catálogo JSON de las vistas de Protheus",
+            "SQL Server de Protheus"
+          ]
+        },
+        "cena": {
+          "titulo": "Una pregunta en lenguaje natural, la consulta correcta en el ERP",
+          "alt": "Animación: un analista escribe en la terminal: ¿Qué pedidos de la fábrica están abiertos? La pregunta se convierte en una esfera de luz y llega al núcleo del modelo local Qwen3:4B, que hojea el catálogo de vistas. Se descartan dos tarjetas candidatas y Pedidos abiertos por filial se enciende en verde, con filial {{filial}} y estado abierto. Un brazo mecánico encaja la tarjeta en la base de datos de Protheus en SQL Server, que se enciende capa por capa y devuelve una tabla a la terminal con la respuesta.",
+          "rotulos": {
+            "terminal": "Consulta a Protheus",
+            "pergunta": "¿Qué pedidos de la fábrica están abiertos?",
+            "consultando": "Consultando el catálogo",
+            "modelo": "LLM local – Qwen3:4B",
+            "catalogo": "Catálogo de vistas (JSON)",
+            "cartoes": [
+              {
+                "titulo": "Pedidos abiertos por filial",
+                "descricao": "Pedidos de venta aún sin facturar, por filial"
+              },
+              {
+                "titulo": "Inventario por producto",
+                "descricao": "Saldo actual de cada producto por almacén"
+              },
+              {
+                "titulo": "Órdenes de producción",
+                "descricao": "Órdenes abiertas y registros de la fábrica"
+              },
+              {
+                "titulo": "Facturación del mes",
+                "descricao": "Facturas emitidas en el mes en curso"
+              }
+            ],
+            "filtros": [
+              "filial = {{filial}} (Fábrica)",
+              "estado = abierto"
+            ],
+            "ferramenta": "Herramienta",
+            "banco": "TOTVS Protheus",
+            "colunas": [
+              "Pedido",
+              "Cliente",
+              "Fecha",
+              "Estado"
+            ],
+            "aberto": "abierto",
+            "resposta": "Hay 12 pedidos abiertos en la Fábrica",
+            "usoInterno": "Uso interno – equipo de TI",
+            "bancoSub": "SQL Server"
+          }
+        }
+      },
+      "en": {
+        "nome": "Tool calling on Protheus",
+        "status": "Used internally by the IT team",
+        "periodo": "Oct 2026 – Dec 2026",
+        "problema": "Getting information out of Protheus meant knowing which database view to query and writing the SQL.",
+        "solucao": "I built an application with a <strong>local LLM</strong> that takes a question in Portuguese, looks up a JSON catalog describing the <strong>Protheus</strong> database views, picks the right view and runs the query.",
+        "resultado": "The IT team queries the ERP in plain language, without writing SQL.",
+        "papel": "I built the application and the catalog of views the model uses as a tool.",
+        "tecnologias": [
+          "Tool calling",
+          "Qwen3:4B",
+          "SQL Server",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Qwen3:4B receives the question and the catalog of views as tools. It picks the view and the parameters, and the application runs the query on the Protheus SQL Server and returns the table with the answer.",
+          "integracoes": [
+            "JSON catalog of the Protheus views",
+            "Protheus SQL Server"
+          ]
+        },
+        "cena": {
+          "titulo": "A question in plain language, the right query on the ERP",
+          "alt": "Animation: an analyst types into the terminal: Which factory orders are still open? The question becomes a sphere of light and travels to the core of the local Qwen3:4B model, which leafs through the view catalog. Two candidate cards are dropped and Open orders by branch lights up green, with branch {{filial}} and status open. A mechanical arm slots the card into the Protheus database on SQL Server, which lights up layer by layer and sends a table back to the terminal with the answer.",
+          "rotulos": {
+            "terminal": "Protheus query",
+            "pergunta": "Which factory orders are still open?",
+            "consultando": "Checking the view catalog",
+            "modelo": "Local LLM – Qwen3:4B",
+            "catalogo": "View catalog (JSON)",
+            "cartoes": [
+              {
+                "titulo": "Open orders by branch",
+                "descricao": "Sales orders not yet invoiced, by branch"
+              },
+              {
+                "titulo": "Stock by product",
+                "descricao": "Current balance of each product per warehouse"
+              },
+              {
+                "titulo": "Production orders",
+                "descricao": "Open orders and shop-floor entries"
+              },
+              {
+                "titulo": "Monthly billing",
+                "descricao": "Invoices issued in the current month"
+              }
+            ],
+            "filtros": [
+              "branch = {{filial}} (Factory)",
+              "status = open"
+            ],
+            "ferramenta": "Tool",
+            "banco": "TOTVS Protheus",
+            "colunas": [
+              "Order",
+              "Customer",
+              "Date",
+              "Status"
+            ],
+            "aberto": "open",
+            "resposta": "There are 12 open orders at the Factory",
+            "usoInterno": "Internal use – IT team",
+            "bancoSub": "SQL Server"
+          }
+        }
+      }
+    },
+    {
+      "id": "chamados-automaticos",
+      "onde": "Alberflex",
+      "cena": "chamados-automaticos",
+      "todo": [
+        "status: informar (por exemplo, Em produção).",
+        "periodo: informar.",
+        "resultado: número de impacto (por exemplo, chamados abertos automaticamente por mês).",
+        "problema e papel: revisar."
+      ],
+      "pt-BR": {
+        "nome": "Chamados automáticos",
+        "status": "",
+        "periodo": "",
+        "problema": "Um item sem cadastro num pedido de venda precisa ser corrigido pela TI, mas o chamado dependia de alguém perceber o problema e abri-lo.",
+        "solucao": "Criei uma aplicação que verifica sozinha, a cada intervalo, os itens dos pedidos de venda. Quando encontra um item sem cadastro, abre automaticamente um chamado no <strong>helpdesk</strong>, que fica registrado em <strong>Oracle</strong>.",
+        "resultado": "Cada item sem cadastro vira um chamado aberto automaticamente, no topo da fila do helpdesk.",
+        "papel": "Desenvolvi a verificação dos itens e a abertura automática dos chamados.",
+        "tecnologias": [
+          "Oracle",
+          "TOTVS Protheus",
+          "Automação"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Um processo agendado lê os itens dos pedidos de venda no Protheus e confere cada um com o cadastro de produtos. Para o item sem cadastro, grava um chamado na tabela do helpdesk, no Oracle, com o status aberto automaticamente.",
+          "integracoes": [
+            "Protheus: pedidos de venda e cadastro de produtos",
+            "Oracle: tabela de chamados do helpdesk ({{tabelaChamados}})"
+          ]
+        },
+        "cena": {
+          "titulo": "Item sem cadastro vira chamado sozinho",
+          "alt": "Animação: caixas de pedidos de venda chegam por uma esteira e liberam fichas de itens, que entram no banco do TOTVS Protheus. Um robô inspetor confere cada item com uma lupa. Três itens têm cadastro, acendem uma gaveta verde e passam pelo portal Cadastro OK. O quarto não tem cadastro e fica âmbar. O robô imprime um chamado automático, que segue por um tubo até o banco Oracle e entra no topo da fila do helpdesk como aberto automaticamente.",
+          "rotulos": {
+            "pedidos": "Pedidos de venda",
+            "pedido": "Pedido",
+            "protheus": "TOTVS Protheus",
+            "cadastro": "Cadastro de produtos",
+            "ok": "Cadastro OK",
+            "semCadastro": "Item sem cadastro",
+            "chamado": "Chamado automático",
+            "oracle": "Oracle",
+            "tabela": "{{tabelaChamados}}",
+            "helpdesk": "Helpdesk",
+            "relogio": "Roda sozinha, a cada intervalo",
+            "item": "Item",
+            "itens": [
+              "Sofá 3 lugares",
+              "Poltrona",
+              "Módulo de canto",
+              "Pufe redondo"
+            ],
+            "fila": [
+              "Impressora da expedição",
+              "Acesso ao Protheus",
+              "Troca de senha"
+            ],
+            "emAtendimento": "Em atendimento",
+            "resolvido": "Resolvido",
+            "aberto": "Aberto automaticamente"
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "Pedidos de suporte automáticos",
+        "status": "",
+        "periodo": "",
+        "problema": "Um artigo sem registo numa encomenda tem de ser corrigido pela TI, mas o pedido de suporte dependia de alguém reparar no problema e abri-lo.",
+        "solucao": "Criei uma aplicação que verifica sozinha, a cada intervalo, os artigos das encomendas. Quando encontra um artigo sem registo, abre automaticamente um pedido de suporte no <strong>helpdesk</strong>, que fica registado em <strong>Oracle</strong>.",
+        "resultado": "Cada artigo sem registo transforma-se num pedido de suporte aberto automaticamente, no topo da fila do helpdesk.",
+        "papel": "Desenvolvi a verificação dos artigos e a abertura automática dos pedidos de suporte.",
+        "tecnologias": [
+          "Oracle",
+          "TOTVS Protheus",
+          "Automação"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Um processo agendado lê os artigos das encomendas no Protheus e confere cada um com o registo de produtos. Para o artigo sem registo, grava um pedido de suporte na tabela do helpdesk, no Oracle, com o estado aberto automaticamente.",
+          "integracoes": [
+            "Protheus: encomendas e registo de produtos",
+            "Oracle: tabela de pedidos de suporte do helpdesk ({{tabelaChamados}})"
+          ]
+        },
+        "cena": {
+          "titulo": "Artigo sem registo abre um pedido de suporte sozinho",
+          "alt": "Animação: caixas de encomendas de venda chegam por um tapete rolante e libertam fichas de artigos, que entram na base de dados do TOTVS Protheus. Um robô inspetor confere cada artigo com uma lupa. Três artigos têm registo, acendem uma gaveta verde e passam pelo portal Registo OK. O quarto não tem registo e fica âmbar. O robô imprime um pedido de suporte automático, que segue por um tubo até à base de dados Oracle e entra no topo da fila do helpdesk como aberto automaticamente.",
+          "rotulos": {
+            "pedidos": "Encomendas de venda",
+            "pedido": "Encomenda",
+            "protheus": "TOTVS Protheus",
+            "cadastro": "Registo de produtos",
+            "ok": "Registo OK",
+            "semCadastro": "Artigo sem registo",
+            "chamado": "Pedido de suporte automático",
+            "oracle": "Oracle",
+            "tabela": "{{tabelaChamados}}",
+            "helpdesk": "Helpdesk",
+            "relogio": "Corre sozinha, a cada intervalo",
+            "item": "Artigo",
+            "itens": [
+              "Sofá de 3 lugares",
+              "Poltrona",
+              "Módulo de canto",
+              "Pufe redondo"
+            ],
+            "fila": [
+              "Impressora da expedição",
+              "Acesso ao Protheus",
+              "Alteração de palavra-passe"
+            ],
+            "emAtendimento": "Em tratamento",
+            "resolvido": "Resolvido",
+            "aberto": "Aberto automaticamente"
+          }
+        }
+      },
+      "es": {
+        "nome": "Tickets automáticos",
+        "status": "",
+        "periodo": "",
+        "problema": "Un artículo sin registro en un pedido de venta tiene que corregirlo TI, pero el ticket dependía de que alguien notara el problema y lo abriera.",
+        "solucao": "Creé una aplicación que revisa sola, a cada intervalo, los artículos de los pedidos de venta. Cuando encuentra uno sin registro, abre automáticamente un ticket en el <strong>helpdesk</strong>, que queda guardado en <strong>Oracle</strong>.",
+        "resultado": "Cada artículo sin registro se convierte en un ticket abierto automáticamente, al principio de la cola del helpdesk.",
+        "papel": "Desarrollé la revisión de los artículos y la apertura automática de los tickets.",
+        "tecnologias": [
+          "Oracle",
+          "TOTVS Protheus",
+          "Automatización"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Un proceso programado lee los artículos de los pedidos de venta en Protheus y verifica cada uno contra el registro de productos. Para el artículo sin registro, graba un ticket en la tabla del helpdesk, en Oracle, con el estado abierto automáticamente.",
+          "integracoes": [
+            "Protheus: pedidos de venta y registro de productos",
+            "Oracle: tabla de tickets del helpdesk ({{tabelaChamados}})"
+          ]
+        },
+        "cena": {
+          "titulo": "Un artículo sin registro abre su propio ticket",
+          "alt": "Animación: cajas de pedidos de venta llegan por una cinta transportadora y liberan fichas de artículos, que entran en la base de datos de TOTVS Protheus. Un robot inspector revisa cada artículo con una lupa. Tres artículos están registrados, encienden un cajón verde y pasan por el portal Registro OK. El cuarto no tiene registro y se pone ámbar. El robot imprime un ticket automático, que viaja por un tubo hasta la base de datos Oracle y entra al principio de la cola del helpdesk como abierto automáticamente.",
+          "rotulos": {
+            "pedidos": "Pedidos de venta",
+            "pedido": "Pedido",
+            "protheus": "TOTVS Protheus",
+            "cadastro": "Registro de productos",
+            "ok": "Registro OK",
+            "semCadastro": "Artículo sin registro",
+            "chamado": "Ticket automático",
+            "oracle": "Oracle",
+            "tabela": "{{tabelaChamados}}",
+            "helpdesk": "Helpdesk",
+            "relogio": "Se ejecuta sola, a cada intervalo",
+            "item": "Artículo",
+            "itens": [
+              "Sofá de 3 plazas",
+              "Sillón",
+              "Módulo esquinero",
+              "Puf redondo"
+            ],
+            "fila": [
+              "Impresora de expedición",
+              "Acceso a Protheus",
+              "Cambio de contraseña"
+            ],
+            "emAtendimento": "En atención",
+            "resolvido": "Resuelto",
+            "aberto": "Abierto automáticamente"
+          }
+        }
+      },
+      "en": {
+        "nome": "Automatic helpdesk tickets",
+        "status": "",
+        "periodo": "",
+        "problema": "An item with no product record on a sales order has to be fixed by IT, but the ticket depended on someone noticing the problem and opening it.",
+        "solucao": "I built an application that checks the items on sales orders by itself at every interval. When it finds an item with no record, it automatically opens a <strong>helpdesk</strong> ticket, stored in <strong>Oracle</strong>.",
+        "resultado": "Every item with no record becomes a ticket opened automatically, at the top of the helpdesk queue.",
+        "papel": "I built the item check and the automatic ticket creation.",
+        "tecnologias": [
+          "Oracle",
+          "TOTVS Protheus",
+          "Automation"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "A scheduled job reads the sales order items in Protheus and checks each one against the product catalog. For an item with no record, it writes a ticket to the helpdesk table in Oracle with the status opened automatically.",
+          "integracoes": [
+            "Protheus: sales orders and product catalog",
+            "Oracle: helpdesk ticket table ({{tabelaChamados}})"
+          ]
+        },
+        "cena": {
+          "titulo": "An unregistered item opens its own ticket",
+          "alt": "Animation: sales order boxes arrive on a conveyor and release item cards, which go into the TOTVS Protheus database. An inspector robot checks each item with a magnifying glass. Three items have a product record, light up a green drawer and pass through the Record found gate. The fourth has no record and turns amber. The robot prints an automatic ticket, which travels through a tube to the Oracle database and lands at the top of the helpdesk queue as opened automatically.",
+          "rotulos": {
+            "pedidos": "Sales orders",
+            "pedido": "Order",
+            "protheus": "TOTVS Protheus",
+            "cadastro": "Product records",
+            "ok": "Record found",
+            "semCadastro": "Item not registered",
+            "chamado": "Automatic ticket",
+            "oracle": "Oracle",
+            "tabela": "{{tabelaChamados}}",
+            "helpdesk": "Helpdesk",
+            "relogio": "Runs on its own, on a schedule",
+            "item": "Item",
+            "itens": [
+              "3-seat sofa",
+              "Armchair",
+              "Corner module",
+              "Round pouf"
+            ],
+            "fila": [
+              "Shipping printer",
+              "Protheus access",
+              "Password reset"
+            ],
+            "emAtendimento": "In progress",
+            "resolvido": "Resolved",
+            "aberto": "Opened automatically"
+          }
+        }
+      }
+    },
+    {
+      "id": "bom-explorer",
+      "onde": "Alberflex",
+      "cena": "bom-explorer",
+      "todo": [
+        "status: informar.",
+        "periodo: informar.",
+        "resultado: número de impacto (por exemplo, quantos produtos ou níveis a árvore cobre).",
+        "problema e papel: revisar.",
+        "cena: produto de exemplo é um sofá de três lugares; troque pelo produto real, se preferir (rotulos.produto).",
+        "cena: as quantidades da árvore, do cartão de receita e das plaquinhas (rotulos.itens e rotulos.medidas, nos quatro idiomas) são ilustrativas; troque pelas reais ou mantenha como exemplo."
+      ],
+      "pt-BR": {
+        "nome": "BOM Explorer",
+        "status": "",
+        "periodo": "",
+        "problema": "A estrutura de produto (BOM) do Protheus tem vários níveis, do produto acabado até a última ferragem, e ver a composição completa de um móvel não era simples.",
+        "solucao": "Criei uma aplicação full stack que explode a BOM do <strong>Protheus</strong> com uma <strong>consulta recursiva</strong> e mostra tudo numa árvore hierárquica.",
+        "resultado": "A composição inteira de um produto aparece numa árvore só, como a lista de ingredientes de uma receita.",
+        "papel": "Desenvolvi a consulta recursiva, a API em Node.js e a interface em React.",
+        "tecnologias": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "SQL Server",
+          "CTE recursiva"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma CTE recursiva no SQL Server percorre a estrutura de produto do Protheus a partir do produto acabado. A API em Node.js devolve a árvore, e a interface em React mostra cada nível com as quantidades.",
+          "integracoes": [
+            "Protheus: estrutura de produto (BOM), no SQL Server"
+          ]
+        },
+        "cena": {
+          "titulo": "Toda receita começa pela lista de ingredientes",
+          "alt": "Animação em espelho: à esquerda, um bolo de três camadas se desmonta em cobertura, recheio e massa, com os ingredientes e as medidas. À direita, um sofá se desmonta em revestimento, espuma, estrutura e ferragens, com as quantidades. Linhas ligam cada camada do bolo à equivalente do sofá, e o livro de receitas no centro mostra a árvore do BOM Explorer se abrindo nível por nível, no ritmo da consulta recursiva ao fundo.",
+          "rotulos": {
+            "produto": "Sofá 3 lugares",
+            "pares": [
+              [
+                "Bolo pronto",
+                "Produto acabado (PA)",
+                "Produto acabado"
+              ],
+              [
+                "Massa, recheio, cobertura",
+                "Produtos intermediários (PI)",
+                "Intermediários"
+              ],
+              [
+                "Farinha, ovos, açúcar",
+                "Matéria-prima (MP)",
+                "Matéria-prima"
+              ],
+              [
+                "Medidas da receita",
+                "Quantidade por unidade",
+                "Qtd. por unidade"
+              ]
+            ],
+            "medidas": {
+              "farinha": "3 xícaras",
+              "ovos": "4 unidades",
+              "chocolate": "200 g",
+              "tecido": "4,5 m",
+              "espuma": "2 placas",
+              "grampos": "120 un",
+              "pes": "1 kit"
+            },
+            "receita": "Receita",
+            "rende": "Rende: 1 unidade",
+            "ingredientes": "Ingredientes",
+            "stack": "React + TypeScript",
+            "colunas": [
+              "Código",
+              "Descrição",
+              "Qtd",
+              "Nível"
+            ],
+            "raizQtd": "1 un",
+            "itens": [
+              [
+                "Estrutura",
+                "1 un"
+              ],
+              [
+                "Ripa de pinus",
+                "8 un"
+              ],
+              [
+                "Chapa de compensado",
+                "2 un"
+              ],
+              [
+                "Grampo",
+                "120 un"
+              ],
+              [
+                "Cola",
+                "0,3 kg"
+              ],
+              [
+                "Espuma e almofadas",
+                "1 un"
+              ],
+              [
+                "Espuma D28",
+                "2 placas"
+              ],
+              [
+                "Manta acrílica",
+                "3 m"
+              ],
+              [
+                "Revestimento",
+                "1 un"
+              ],
+              [
+                "Tecido",
+                "4,5 m"
+              ],
+              [
+                "Linha",
+                "1 cone"
+              ],
+              [
+                "Zíper",
+                "2 un"
+              ],
+              [
+                "Pés e ferragens",
+                "1 un"
+              ],
+              [
+                "Kit de pés",
+                "1 kit"
+              ],
+              [
+                "Parafuso",
+                "16 un"
+              ]
+            ],
+            "banco": "{{tabelaEstrutura}} (estrutura)",
+            "bancoSub": "SQL Server",
+            "produtos": "{{tabelaProdutos}} (produtos)",
+            "nivel": "Nível",
+            "consulta": "Consulta recursiva: abre cada sub-receita até chegar nos ingredientes"
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "BOM Explorer",
+        "status": "",
+        "periodo": "",
+        "problema": "A estrutura de produto (BOM) do Protheus tem vários níveis, do produto acabado até à última ferragem, e ver a composição completa de um móvel não era simples.",
+        "solucao": "Criei uma aplicação full stack que explode a BOM do <strong>Protheus</strong> com uma <strong>consulta recursiva</strong> e mostra tudo numa árvore hierárquica.",
+        "resultado": "A composição inteira de um produto aparece numa só árvore, como a lista de ingredientes de uma receita.",
+        "papel": "Desenvolvi a consulta recursiva, a API em Node.js e a interface em React.",
+        "tecnologias": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "SQL Server",
+          "CTE recursiva"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma CTE recursiva no SQL Server percorre a estrutura de produto do Protheus a partir do produto acabado. A API em Node.js devolve a árvore, e a interface em React mostra cada nível com as quantidades.",
+          "integracoes": [
+            "Protheus: estrutura de produto (BOM), no SQL Server"
+          ]
+        },
+        "cena": {
+          "titulo": "Todas as receitas começam pela lista de ingredientes",
+          "alt": "Animação em espelho: à esquerda, um bolo de três camadas desmonta-se em cobertura, recheio e massa, com os ingredientes e as medidas. À direita, um sofá desmonta-se em revestimento, espuma, estrutura e ferragens, com as quantidades. Linhas ligam cada camada do bolo à equivalente do sofá, e o livro de receitas ao centro mostra a árvore do BOM Explorer a abrir-se nível a nível, ao ritmo da consulta recursiva ao fundo.",
+          "rotulos": {
+            "produto": "Sofá de 3 lugares",
+            "pares": [
+              [
+                "Bolo pronto",
+                "Produto acabado (PA)",
+                "Produto acabado"
+              ],
+              [
+                "Massa, recheio, cobertura",
+                "Produtos intermédios (PI)",
+                "Intermédios"
+              ],
+              [
+                "Farinha, ovos, açúcar",
+                "Matéria-prima (MP)",
+                "Matéria-prima"
+              ],
+              [
+                "Medidas da receita",
+                "Quantidade por unidade",
+                "Qtd. por unidade"
+              ]
+            ],
+            "medidas": {
+              "farinha": "3 chávenas",
+              "ovos": "4 unidades",
+              "chocolate": "200 g",
+              "tecido": "4,5 m",
+              "espuma": "2 placas",
+              "grampos": "120 un",
+              "pes": "1 kit"
+            },
+            "receita": "Receita",
+            "rende": "Rende: 1 unidade",
+            "ingredientes": "Ingredientes",
+            "stack": "React + TypeScript",
+            "colunas": [
+              "Código",
+              "Descrição",
+              "Qtd.",
+              "Nível"
+            ],
+            "raizQtd": "1 un",
+            "itens": [
+              [
+                "Estrutura",
+                "1 un"
+              ],
+              [
+                "Ripa de pinho",
+                "8 un"
+              ],
+              [
+                "Placa de contraplacado",
+                "2 un"
+              ],
+              [
+                "Agrafo",
+                "120 un"
+              ],
+              [
+                "Cola",
+                "0,3 kg"
+              ],
+              [
+                "Espuma e almofadas",
+                "1 un"
+              ],
+              [
+                "Espuma D28",
+                "2 placas"
+              ],
+              [
+                "Manta acrílica",
+                "3 m"
+              ],
+              [
+                "Revestimento",
+                "1 un"
+              ],
+              [
+                "Tecido",
+                "4,5 m"
+              ],
+              [
+                "Linha",
+                "1 cone"
+              ],
+              [
+                "Fecho",
+                "2 un"
+              ],
+              [
+                "Pés e ferragens",
+                "1 un"
+              ],
+              [
+                "Kit de pés",
+                "1 kit"
+              ],
+              [
+                "Parafuso",
+                "16 un"
+              ]
+            ],
+            "banco": "{{tabelaEstrutura}} (estrutura)",
+            "bancoSub": "SQL Server",
+            "produtos": "{{tabelaProdutos}} (produtos)",
+            "nivel": "Nível",
+            "consulta": "Consulta recursiva: abre cada sub-receita até chegar aos ingredientes"
+          }
+        }
+      },
+      "es": {
+        "nome": "BOM Explorer",
+        "status": "",
+        "periodo": "",
+        "problema": "La estructura de producto (BOM) de Protheus tiene varios niveles, del producto terminado al último herraje, y ver la composición completa de un mueble no era sencillo.",
+        "solucao": "Creé una aplicación full stack que despliega la BOM de <strong>Protheus</strong> con una <strong>consulta recursiva</strong> y la muestra en un árbol jerárquico.",
+        "resultado": "La composición entera de un producto aparece en un solo árbol, como la lista de ingredientes de una receta.",
+        "papel": "Desarrollé la consulta recursiva, la API en Node.js y la interfaz en React.",
+        "tecnologias": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "SQL Server",
+          "CTE recursiva"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Una CTE recursiva en SQL Server recorre la estructura de producto de Protheus desde el producto terminado. La API en Node.js devuelve el árbol, y la interfaz en React muestra cada nivel con las cantidades.",
+          "integracoes": [
+            "Protheus: estructura de producto (BOM), en SQL Server"
+          ]
+        },
+        "cena": {
+          "titulo": "Toda receta empieza por la lista de ingredientes",
+          "alt": "Animación en espejo: a la izquierda, un pastel de tres capas se desarma en cobertura, relleno y masa, con los ingredientes y las medidas. A la derecha, un sofá se desarma en tapizado, espuma, estructura y herrajes, con las cantidades. Unas líneas unen cada capa del pastel con su equivalente del sofá, y el libro de recetas del centro muestra el árbol del BOM Explorer abriéndose nivel por nivel, al ritmo de la consulta recursiva del fondo.",
+          "rotulos": {
+            "produto": "Sofá de 3 plazas",
+            "pares": [
+              [
+                "Pastel terminado",
+                "Producto terminado",
+                "Producto terminado"
+              ],
+              [
+                "Bizcocho, relleno, cobertura",
+                "Productos intermedios",
+                "Intermedios"
+              ],
+              [
+                "Harina, huevos, azúcar",
+                "Materia prima",
+                "Materia prima"
+              ],
+              [
+                "Medidas de la receta",
+                "Cantidad por unidad",
+                "Cant. por unidad"
+              ]
+            ],
+            "medidas": {
+              "farinha": "3 tazas",
+              "ovos": "4 unidades",
+              "chocolate": "200 g",
+              "tecido": "4,5 m",
+              "espuma": "2 planchas",
+              "grampos": "120 ud",
+              "pes": "1 kit"
+            },
+            "receita": "Receta",
+            "rende": "Rinde: 1 unidad",
+            "ingredientes": "Ingredientes",
+            "stack": "React + TypeScript",
+            "colunas": [
+              "Código",
+              "Descripción",
+              "Cant.",
+              "Nivel"
+            ],
+            "raizQtd": "1 ud",
+            "itens": [
+              [
+                "Estructura",
+                "1 ud"
+              ],
+              [
+                "Listón de pino",
+                "8 ud"
+              ],
+              [
+                "Tablero contrachapado",
+                "2 ud"
+              ],
+              [
+                "Grapa",
+                "120 ud"
+              ],
+              [
+                "Cola",
+                "0,3 kg"
+              ],
+              [
+                "Espuma y cojines",
+                "1 ud"
+              ],
+              [
+                "Espuma D28",
+                "2 planchas"
+              ],
+              [
+                "Guata acrílica",
+                "3 m"
+              ],
+              [
+                "Tapizado",
+                "1 ud"
+              ],
+              [
+                "Tela",
+                "4,5 m"
+              ],
+              [
+                "Hilo",
+                "1 cono"
+              ],
+              [
+                "Cremallera",
+                "2 ud"
+              ],
+              [
+                "Patas y herrajes",
+                "1 ud"
+              ],
+              [
+                "Kit de patas",
+                "1 kit"
+              ],
+              [
+                "Tornillo",
+                "16 ud"
+              ]
+            ],
+            "banco": "{{tabelaEstrutura}} (estructura)",
+            "bancoSub": "SQL Server",
+            "produtos": "{{tabelaProdutos}} (productos)",
+            "nivel": "Nivel",
+            "consulta": "Consulta recursiva: abre cada subreceta hasta llegar a los ingredientes"
+          }
+        }
+      },
+      "en": {
+        "nome": "BOM Explorer",
+        "status": "",
+        "periodo": "",
+        "problema": "The Protheus bill of materials (BOM) has several levels, from the finished product down to the last piece of hardware, and seeing the full makeup of a piece of furniture was not simple.",
+        "solucao": "I built a full stack application that explodes the <strong>Protheus</strong> BOM with a <strong>recursive query</strong> and shows it all as a tree.",
+        "resultado": "A product's whole makeup appears in a single tree, like the ingredient list of a recipe.",
+        "papel": "I built the recursive query, the Node.js API and the React interface.",
+        "tecnologias": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "SQL Server",
+          "Recursive CTE"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "A recursive CTE in SQL Server walks the Protheus product structure from the finished product down. The Node.js API returns the tree, and the React interface shows each level with its quantities.",
+          "integracoes": [
+            "Protheus: product structure (BOM), on SQL Server"
+          ]
+        },
+        "cena": {
+          "titulo": "Every recipe starts with the list of ingredients",
+          "alt": "Mirrored animation: on the left, a three-layer cake comes apart into frosting, filling and sponge, with the ingredients and measures. On the right, a sofa comes apart into upholstery, foam, frame and hardware, with the quantities. Lines link each cake layer to its sofa counterpart, and the recipe book in the middle shows the BOM Explorer tree opening level by level, in step with the recursive query in the background.",
+          "rotulos": {
+            "produto": "3-seat sofa",
+            "pares": [
+              [
+                "Finished cake",
+                "Finished product",
+                "Finished product"
+              ],
+              [
+                "Sponge, filling, frosting",
+                "Intermediate products",
+                "Intermediates"
+              ],
+              [
+                "Flour, eggs, sugar",
+                "Raw materials",
+                "Raw materials"
+              ],
+              [
+                "Recipe measures",
+                "Quantity per unit",
+                "Qty per unit"
+              ]
+            ],
+            "medidas": {
+              "farinha": "3 cups",
+              "ovos": "4 eggs",
+              "chocolate": "200 g",
+              "tecido": "4.5 m",
+              "espuma": "2 sheets",
+              "grampos": "120 pcs",
+              "pes": "1 kit"
+            },
+            "receita": "Recipe",
+            "rende": "Yield: 1 unit",
+            "ingredientes": "Ingredients",
+            "stack": "React + TypeScript",
+            "colunas": [
+              "Code",
+              "Description",
+              "Qty",
+              "Level"
+            ],
+            "raizQtd": "1 pc",
+            "itens": [
+              [
+                "Frame",
+                "1 pc"
+              ],
+              [
+                "Pine slat",
+                "8 pcs"
+              ],
+              [
+                "Plywood sheet",
+                "2 pcs"
+              ],
+              [
+                "Staple",
+                "120 pcs"
+              ],
+              [
+                "Glue",
+                "0.3 kg"
+              ],
+              [
+                "Foam and cushions",
+                "1 pc"
+              ],
+              [
+                "D28 foam",
+                "2 sheets"
+              ],
+              [
+                "Acrylic batting",
+                "3 m"
+              ],
+              [
+                "Upholstery",
+                "1 pc"
+              ],
+              [
+                "Fabric",
+                "4.5 m"
+              ],
+              [
+                "Thread",
+                "1 cone"
+              ],
+              [
+                "Zipper",
+                "2 pcs"
+              ],
+              [
+                "Legs and hardware",
+                "1 pc"
+              ],
+              [
+                "Leg kit",
+                "1 kit"
+              ],
+              [
+                "Screw",
+                "16 pcs"
+              ]
+            ],
+            "banco": "{{tabelaEstrutura}} (structure)",
+            "bancoSub": "SQL Server",
+            "produtos": "{{tabelaProdutos}} (products)",
+            "nivel": "Level",
+            "consulta": "Recursive query: opens each sub-recipe down to the ingredients"
+          }
+        }
+      }
+    },
+    {
+      "id": "relatorio-op",
+      "onde": "Alberflex",
+      "cena": "relatorio-op",
+      "todo": [
+        "status: informar.",
+        "periodo: informar.",
+        "resultado: número de impacto (por exemplo, quantos departamentos usam o relatório).",
+        "problema, papel e arquitetura: revisar.",
+        "cena: confirmar os nomes reais dos departamentos (rotulos.departamentos).",
+        "cena: o número da OP, a data e as quantidades (rotulos.op, rotulos.tela.dataValor, rotulos.itens e rotulos.relatorio.itens, nos quatro idiomas) são ilustrativos, assim como os passos de cada setor (rotulos.passos); troque pelos reais ou mantenha como exemplo."
+      ],
+      "pt-BR": {
+        "nome": "Relatório da ordem de produção",
+        "status": "",
+        "periodo": "",
+        "problema": "Cada departamento de montagem precisa saber quais itens de uma ordem de produção passam por ele e o que fazer com cada um.",
+        "solucao": "Desenvolvi o relatório da ordem de produção que vai para cada departamento de montagem da fábrica, com os itens e os passos daquele setor.",
+        "resultado": "Os operários seguem o relatório como quem segue o <strong>modo de preparo</strong> de uma receita, até o produto ficar pronto.",
+        "papel": "Desenvolvi a consulta e o layout do relatório.",
+        "tecnologias": [
+          "TOTVS Protheus",
+          "SQL",
+          "Chão de fábrica"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma consulta em SQL junta a ordem de produção do Protheus com a estrutura do produto e separa os itens por departamento; cada setor recebe a sua folha.",
+          "integracoes": [
+            "Protheus: ordens de produção (PCP)"
+          ]
+        },
+        "cena": {
+          "titulo": "Cada setor segue a receita. No final, o produto sai certo",
+          "alt": "Animação vista do alto: o PCP abre no Protheus a ordem de produção 000123, de dez sofás, e a impressora distribui uma folha para cada departamento. A receita passa de render 1 para render 10. Um carrinho sai do almoxarifado e percorre um caminho em S por corte, costura, marcenaria, espumação, montagem e embalagem. Em cada setor, o operário segue a folha, executa o passo e marca o check verde. No fim, o sofá embalado e etiquetado entra pela porta da entrada de estoque.",
+          "rotulos": {
+            "departamentos": [
+              "Almoxarifado",
+              "Corte",
+              "Costura",
+              "Marcenaria",
+              "Espumação",
+              "Montagem/Tapeçaria",
+              "Embalagem"
+            ],
+            "passos": [
+              "Separar os ingredientes",
+              "Cortar os moldes",
+              "Costurar as capas",
+              "Grampear a estrutura",
+              "Colar a espuma",
+              "Revestir o sofá",
+              "Embalar e etiquetar"
+            ],
+            "pcp": "PCP",
+            "pcpSub": "Planejamento da produção",
+            "banco": "Protheus",
+            "bancoSub": "{{tabelaOrdens}} (ordens) + {{tabelaEstrutura}} (estrutura)",
+            "produto": "Sofá 3 lugares",
+            "op": "000123",
+            "tela": {
+              "titulo": "Ordem de produção",
+              "produto": "Produto",
+              "quantidade": "Quantidade",
+              "data": "Data prevista",
+              "dataValor": "18/12",
+              "setores": "Setores concluídos"
+            },
+            "receita": "Receita",
+            "rende1": "Rende 1",
+            "rende10": "Rende 10",
+            "ingredientes": "Ingredientes",
+            "itens": [
+              [
+                "Tecido",
+                "4,5 m",
+                "45 m"
+              ],
+              [
+                "Espuma D28",
+                "2 placas",
+                "20 placas"
+              ],
+              [
+                "Ripa de pinus",
+                "8 un",
+                "80 un"
+              ],
+              [
+                "Grampo",
+                "120 un",
+                "1.200 un"
+              ],
+              [
+                "Kit de pés",
+                "1 kit",
+                "10 kits"
+              ]
+            ],
+            "multiplica": "A OP multiplica a receita pela quantidade a produzir",
+            "folhas": "Uma folha para cada setor",
+            "relatorio": {
+              "titulo": "Ordem de produção",
+              "quantidade": "Quantidade",
+              "departamento": "Departamento",
+              "data": "Data",
+              "separar": "Ingredientes (separar)",
+              "colunas": [
+                "Código",
+                "Descrição",
+                "Qtd. total"
+              ],
+              "itens": [
+                [
+                  "PI0101",
+                  "Estrutura",
+                  "10 un"
+                ],
+                [
+                  "PI0102",
+                  "Espuma e almofadas",
+                  "10 un"
+                ],
+                [
+                  "PI0103",
+                  "Revestimento",
+                  "10 un"
+                ],
+                [
+                  "PI0104",
+                  "Pés e ferragens",
+                  "10 un"
+                ]
+              ],
+              "preparo": "Modo de preparo",
+              "passos": [
+                "Conferir peças recebidas",
+                "Montar estrutura",
+                "Aplicar espuma",
+                "Revestir",
+                "Encaminhar para o próximo setor"
+              ]
+            },
+            "porta": "Entrada de Estoque"
+          }
+        }
+      },
+      "pt-PT": {
+        "nome": "Relatório da ordem de produção",
+        "status": "",
+        "periodo": "",
+        "problema": "Cada departamento de montagem precisa de saber que artigos de uma ordem de produção passam por ele e o que fazer com cada um.",
+        "solucao": "Desenvolvi o relatório da ordem de produção que segue para cada departamento de montagem da fábrica, com os artigos e os passos desse setor.",
+        "resultado": "Os operários seguem o relatório como quem segue o <strong>modo de preparação</strong> de uma receita, até o produto ficar pronto.",
+        "papel": "Desenvolvi a consulta e o layout do relatório.",
+        "tecnologias": [
+          "TOTVS Protheus",
+          "SQL",
+          "Chão de fábrica"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma consulta em SQL junta a ordem de produção do Protheus com a estrutura do produto e separa os artigos por departamento; cada setor recebe a sua folha.",
+          "integracoes": [
+            "Protheus: ordens de produção (PCP)"
+          ]
+        },
+        "cena": {
+          "titulo": "Cada setor segue a receita. No fim, o produto sai certo",
+          "alt": "Animação vista de cima: o planeamento abre no Protheus a ordem de produção 000123, de dez sofás, e a impressora distribui uma folha por departamento. A receita passa de rende 1 para rende 10. Um carrinho sai do armazém e percorre um caminho em S por corte, costura, carpintaria, espumação, montagem e embalagem. Em cada setor, o operário segue a folha, executa o passo e marca o visto verde. No fim, o sofá embalado e etiquetado entra pela porta da entrada em stock.",
+          "rotulos": {
+            "departamentos": [
+              "Armazém",
+              "Corte",
+              "Costura",
+              "Carpintaria",
+              "Espumação",
+              "Montagem/Estofagem",
+              "Embalagem"
+            ],
+            "passos": [
+              "Separar os ingredientes",
+              "Cortar os moldes",
+              "Coser as capas",
+              "Agrafar a estrutura",
+              "Colar a espuma",
+              "Revestir o sofá",
+              "Embalar e etiquetar"
+            ],
+            "pcp": "PCP",
+            "pcpSub": "Planeamento da produção",
+            "banco": "Protheus",
+            "bancoSub": "{{tabelaOrdens}} (ordens) + {{tabelaEstrutura}} (estrutura)",
+            "produto": "Sofá de 3 lugares",
+            "op": "000123",
+            "tela": {
+              "titulo": "Ordem de produção",
+              "produto": "Produto",
+              "quantidade": "Quantidade",
+              "data": "Data prevista",
+              "dataValor": "18/12",
+              "setores": "Setores concluídos"
+            },
+            "receita": "Receita",
+            "rende1": "Rende 1",
+            "rende10": "Rende 10",
+            "ingredientes": "Ingredientes",
+            "itens": [
+              [
+                "Tecido",
+                "4,5 m",
+                "45 m"
+              ],
+              [
+                "Espuma D28",
+                "2 placas",
+                "20 placas"
+              ],
+              [
+                "Ripa de pinho",
+                "8 un",
+                "80 un"
+              ],
+              [
+                "Agrafo",
+                "120 un",
+                "1200 un"
+              ],
+              [
+                "Kit de pés",
+                "1 kit",
+                "10 kits"
+              ]
+            ],
+            "multiplica": "A OP multiplica a receita pela quantidade a produzir",
+            "folhas": "Uma folha para cada setor",
+            "relatorio": {
+              "titulo": "Ordem de produção",
+              "quantidade": "Quantidade",
+              "departamento": "Departamento",
+              "data": "Data",
+              "separar": "Ingredientes (separar)",
+              "colunas": [
+                "Código",
+                "Descrição",
+                "Qtd. total"
+              ],
+              "itens": [
+                [
+                  "PI0101",
+                  "Estrutura",
+                  "10 un"
+                ],
+                [
+                  "PI0102",
+                  "Espuma e almofadas",
+                  "10 un"
+                ],
+                [
+                  "PI0103",
+                  "Revestimento",
+                  "10 un"
+                ],
+                [
+                  "PI0104",
+                  "Pés e ferragens",
+                  "10 un"
+                ]
+              ],
+              "preparo": "Modo de preparação",
+              "passos": [
+                "Conferir as peças recebidas",
+                "Montar a estrutura",
+                "Aplicar a espuma",
+                "Revestir",
+                "Encaminhar para o setor seguinte"
+              ]
+            },
+            "porta": "Entrada em Stock"
+          }
+        }
+      },
+      "es": {
+        "nome": "Informe de la orden de producción",
+        "status": "",
+        "periodo": "",
+        "problema": "Cada departamento de montaje necesita saber qué ítems de una orden de producción pasan por él y qué hacer con cada uno.",
+        "solucao": "Desarrollé el informe de la orden de producción que llega a cada departamento de montaje de la fábrica, con los ítems y los pasos de ese sector.",
+        "resultado": "Los operarios siguen el informe como quien sigue los <strong>pasos de una receta</strong>, hasta que el producto queda listo.",
+        "papel": "Desarrollé la consulta y el diseño del informe.",
+        "tecnologias": [
+          "TOTVS Protheus",
+          "SQL",
+          "Planta de producción"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Una consulta en SQL une la orden de producción de Protheus con la estructura del producto y separa los ítems por departamento; cada sector recibe su hoja.",
+          "integracoes": [
+            "Protheus: órdenes de producción (PCP)"
+          ]
+        },
+        "cena": {
+          "titulo": "Cada sector sigue la receta. Al final, el producto sale bien",
+          "alt": "Animación vista desde arriba: planificación abre en Protheus la orden de producción 000123, de diez sofás, y la impresora reparte una hoja a cada departamento. La receta pasa de rinde 1 a rinde 10. Un carrito sale del almacén y recorre un camino en S por corte, costura, carpintería, espumado, montaje y embalaje. En cada sector, el operario sigue la hoja, hace el paso y marca el check verde. Al final, el sofá embalado y etiquetado entra por la puerta de entrada de stock.",
+          "rotulos": {
+            "departamentos": [
+              "Almacén",
+              "Corte",
+              "Costura",
+              "Carpintería",
+              "Espumado",
+              "Montaje/Tapicería",
+              "Embalaje"
+            ],
+            "passos": [
+              "Separar los ingredientes",
+              "Cortar los patrones",
+              "Coser las fundas",
+              "Grapar la estructura",
+              "Pegar la espuma",
+              "Tapizar el sofá",
+              "Embalar y etiquetar"
+            ],
+            "pcp": "PCP",
+            "pcpSub": "Planificación de la producción",
+            "banco": "Protheus",
+            "bancoSub": "{{tabelaOrdens}} (órdenes) + {{tabelaEstrutura}} (estructura)",
+            "produto": "Sofá de 3 plazas",
+            "op": "000123",
+            "tela": {
+              "titulo": "Orden de producción",
+              "produto": "Producto",
+              "quantidade": "Cantidad",
+              "data": "Fecha prevista",
+              "dataValor": "18/12",
+              "setores": "Sectores terminados"
+            },
+            "receita": "Receta",
+            "rende1": "Rinde 1",
+            "rende10": "Rinde 10",
+            "ingredientes": "Ingredientes",
+            "itens": [
+              [
+                "Tela",
+                "4,5 m",
+                "45 m"
+              ],
+              [
+                "Espuma D28",
+                "2 planchas",
+                "20 planchas"
+              ],
+              [
+                "Listón de pino",
+                "8 ud",
+                "80 ud"
+              ],
+              [
+                "Grapa",
+                "120 ud",
+                "1200 ud"
+              ],
+              [
+                "Kit de patas",
+                "1 kit",
+                "10 kits"
+              ]
+            ],
+            "multiplica": "La OP multiplica la receta por la cantidad a producir",
+            "folhas": "Una hoja para cada sector",
+            "relatorio": {
+              "titulo": "Orden de producción",
+              "quantidade": "Cantidad",
+              "departamento": "Departamento",
+              "data": "Fecha",
+              "separar": "Ingredientes (separar)",
+              "colunas": [
+                "Código",
+                "Descripción",
+                "Cant. total"
+              ],
+              "itens": [
+                [
+                  "PI0101",
+                  "Estructura",
+                  "10 ud"
+                ],
+                [
+                  "PI0102",
+                  "Espuma y cojines",
+                  "10 ud"
+                ],
+                [
+                  "PI0103",
+                  "Tapizado",
+                  "10 ud"
+                ],
+                [
+                  "PI0104",
+                  "Patas y herrajes",
+                  "10 ud"
+                ]
+              ],
+              "preparo": "Preparación",
+              "passos": [
+                "Revisar las piezas recibidas",
+                "Montar la estructura",
+                "Aplicar la espuma",
+                "Tapizar",
+                "Enviar al siguiente sector"
+              ]
+            },
+            "porta": "Entrada de stock"
+          }
+        }
+      },
+      "en": {
+        "nome": "Production order report",
+        "status": "",
+        "periodo": "",
+        "problema": "Each assembly department needs to know which items of a production order pass through it and what to do with each one.",
+        "solucao": "I built the production order report that goes to each assembly department in the factory, with the items and steps for that department.",
+        "resultado": "Workers follow the report the way you follow the <strong>method of a recipe</strong>, until the product is finished.",
+        "papel": "I built the query and the report layout.",
+        "tecnologias": [
+          "TOTVS Protheus",
+          "SQL",
+          "Shop floor"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "A SQL query joins the Protheus production order with the product structure and splits the items by department; each department gets its own sheet.",
+          "integracoes": [
+            "Protheus: production orders (PCP)"
+          ]
+        },
+        "cena": {
+          "titulo": "Each department follows the recipe, so the product comes out right",
+          "alt": "Animation seen from above: production planning opens production order 000123, for ten sofas, in Protheus, and the printer hands one sheet to each department. The recipe goes from makes 1 to makes 10. A cart leaves the warehouse and follows an S-shaped path through cutting, sewing, woodwork, foaming, assembly and packing. In each department, the worker follows the sheet, does the step and ticks the green check. At the end, the packed and labeled sofa goes through the stock intake door.",
+          "rotulos": {
+            "departamentos": [
+              "Warehouse",
+              "Cutting",
+              "Sewing",
+              "Woodwork",
+              "Foaming",
+              "Assembly/Upholstery",
+              "Packing"
+            ],
+            "passos": [
+              "Pick the ingredients",
+              "Cut the patterns",
+              "Sew the covers",
+              "Staple the frame",
+              "Glue the foam",
+              "Upholster the sofa",
+              "Pack and label"
+            ],
+            "pcp": "Planning",
+            "pcpSub": "Production planning and control",
+            "banco": "Protheus",
+            "bancoSub": "{{tabelaOrdens}} (orders) + {{tabelaEstrutura}} (structure)",
+            "produto": "3-seat sofa",
+            "op": "000123",
+            "tela": {
+              "titulo": "Production order",
+              "produto": "Product",
+              "quantidade": "Quantity",
+              "data": "Due date",
+              "dataValor": "Dec 18",
+              "setores": "Departments done"
+            },
+            "receita": "Recipe",
+            "rende1": "Makes 1",
+            "rende10": "Makes 10",
+            "ingredientes": "Ingredients",
+            "itens": [
+              [
+                "Fabric",
+                "4.5 m",
+                "45 m"
+              ],
+              [
+                "D28 foam",
+                "2 sheets",
+                "20 sheets"
+              ],
+              [
+                "Pine slat",
+                "8 pcs",
+                "80 pcs"
+              ],
+              [
+                "Staple",
+                "120 pcs",
+                "1,200 pcs"
+              ],
+              [
+                "Leg kit",
+                "1 kit",
+                "10 kits"
+              ]
+            ],
+            "multiplica": "The production order multiplies the recipe by the quantity to make",
+            "folhas": "One sheet for each department",
+            "relatorio": {
+              "titulo": "Production order",
+              "quantidade": "Quantity",
+              "departamento": "Department",
+              "data": "Date",
+              "separar": "Ingredients (pick)",
+              "colunas": [
+                "Code",
+                "Description",
+                "Total qty"
+              ],
+              "itens": [
+                [
+                  "PI0101",
+                  "Frame",
+                  "10 pcs"
+                ],
+                [
+                  "PI0102",
+                  "Foam and cushions",
+                  "10 pcs"
+                ],
+                [
+                  "PI0103",
+                  "Upholstery",
+                  "10 pcs"
+                ],
+                [
+                  "PI0104",
+                  "Legs and hardware",
+                  "10 pcs"
+                ]
+              ],
+              "preparo": "Method",
+              "passos": [
+                "Check the parts received",
+                "Build the frame",
+                "Apply the foam",
+                "Upholster",
+                "Send to the next department"
+              ]
+            },
+            "porta": "Stock intake"
+          }
+        }
+      }
+    },
+    {
+      "id": "oracle-sql-server",
+      "onde": "Alberflex",
+      "cena": "oracle-sql-server",
+      "todo": [
+        "status: informar (por exemplo, Concluído).",
+        "periodo: confirmar; veio do cargo de Analista de TI Júnior na Trajetória.",
+        "resultado: número de impacto (por exemplo, quantos clientes migrados).",
+        "papel: confirmar.",
+        "confidencialidade: a cena 6 vai mostrar {{tabelaCanal}}, {{esquemaPreparo}}, {{tabelaPreparo}}, {{bancoProtheus}} e {{tabelaClientes}}; decida se mantém os nomes reais (veja \"nomes\")."
+      ],
+      "pt-BR": {
+        "nome": "Integração Oracle → SQL Server",
+        "status": "",
+        "periodo": "ago 2025 – out 2026",
+        "problema": "Na troca do ERP legado (Logix, em Oracle) pelo Protheus (SQL Server), o vendedor de cada cliente precisava chegar ao Protheus, mas nem todo cliente tinha o vendedor no mesmo nível do canal de venda.",
+        "solucao": "Migrei os vendedores dos clientes do <strong>Logix</strong> para o <strong>Protheus</strong>. Os dados passaram por uma área de preparo e por uma regra de fallback por níveis de canal de venda até preencher o vendedor de cada cliente.",
+        "resultado": "Todo cliente chegou ao Protheus com o vendedor preenchido.",
+        "papel": "Escrevi as cargas com BULK INSERT e sqlcmd e a regra de fallback em SQL.",
+        "tecnologias": [
+          "Oracle",
+          "SQL Server",
+          "BULK INSERT",
+          "sqlcmd",
+          "Migração de dados"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Extração do Logix no Oracle, carga com BULK INSERT pelo sqlcmd numa área de preparo do SQL Server e atualização do vendedor no cadastro de clientes do Protheus, buscando do nível mais específico do canal de venda ao mais geral.",
+          "integracoes": [
+            "Oracle (Logix): canais de venda dos clientes ({{tabelaCanal}})",
+            "SQL Server: área de preparo ({{esquemaPreparo}}.{{tabelaPreparo}})",
+            "Protheus: cadastro de clientes ({{tabelaClientes}}), campo de vendedor"
+          ]
+        },
+        "cena": {
+          "titulo": "Dados do legado migrados com regra de fallback",
+          "alt": "Animação: a comporta do banco legado Oracle Logix solta um palete de clientes marcado BULK INSERT e sqlcmd, que viaja por um tubo até a área de preparo. Na escada de três níveis, um cliente encontra o vendedor no nível 3, outro desce até o nível 2 e um terceiro só encontra no nível 1. Os clientes com vendedor seguem até o Protheus em SQL Server, e o campo A1_VEND da ficha passa de vazio a preenchido enquanto o contador do terminal sobe.",
+          "rotulos": {}
+        }
+      },
+      "pt-PT": {
+        "nome": "Integração Oracle → SQL Server",
+        "status": "",
+        "periodo": "ago 2025 – out 2026",
+        "problema": "Na troca do ERP legado (Logix, em Oracle) pelo Protheus (SQL Server), o vendedor de cada cliente tinha de chegar ao Protheus, mas nem todos os clientes tinham o vendedor no mesmo nível do canal de venda.",
+        "solucao": "Migrei os vendedores dos clientes do <strong>Logix</strong> para o <strong>Protheus</strong>. Os dados passaram por uma área de preparação e por uma regra de fallback por níveis de canal de venda até preencher o vendedor de cada cliente.",
+        "resultado": "Todos os clientes chegaram ao Protheus com o vendedor preenchido.",
+        "papel": "Escrevi as cargas com BULK INSERT e sqlcmd e a regra de fallback em SQL.",
+        "tecnologias": [
+          "Oracle",
+          "SQL Server",
+          "BULK INSERT",
+          "sqlcmd",
+          "Migração de dados"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Extração do Logix no Oracle, carga com BULK INSERT através do sqlcmd numa área de preparação do SQL Server e atualização do vendedor no registo de clientes do Protheus, procurando do nível mais específico do canal de venda ao mais geral.",
+          "integracoes": [
+            "Oracle (Logix): canais de venda dos clientes ({{tabelaCanal}})",
+            "SQL Server: área de preparação ({{esquemaPreparo}}.{{tabelaPreparo}})",
+            "Protheus: registo de clientes ({{tabelaClientes}}), campo de vendedor"
+          ]
+        },
+        "cena": {
+          "titulo": "Dados do sistema legado migrados com regra de fallback",
+          "alt": "Animação: a comporta da base de dados legada Oracle Logix solta uma palete de clientes marcada BULK INSERT e sqlcmd, que viaja por um tubo até à área de preparação. Na escada de três níveis, um cliente encontra o vendedor no nível 3, outro desce até ao nível 2 e um terceiro só encontra no nível 1. Os clientes com vendedor seguem até ao Protheus em SQL Server, e o campo A1_VEND da ficha passa de vazio a preenchido enquanto o contador do terminal sobe.",
+          "rotulos": {}
+        }
+      },
+      "es": {
+        "nome": "Integración Oracle → SQL Server",
+        "status": "",
+        "periodo": "ago 2025 – oct 2026",
+        "problema": "Al reemplazar el ERP heredado (Logix, en Oracle) por Protheus (SQL Server), el vendedor de cada cliente tenía que llegar a Protheus, pero no todos los clientes tenían el vendedor en el mismo nivel del canal de venta.",
+        "solucao": "Migré los vendedores de los clientes de <strong>Logix</strong> a <strong>Protheus</strong>. Los datos pasaron por un área de preparación y por una regla de fallback por niveles de canal de venta hasta completar el vendedor de cada cliente.",
+        "resultado": "Todos los clientes llegaron a Protheus con el vendedor completo.",
+        "papel": "Escribí las cargas con BULK INSERT y sqlcmd y la regla de fallback en SQL.",
+        "tecnologias": [
+          "Oracle",
+          "SQL Server",
+          "BULK INSERT",
+          "sqlcmd",
+          "Migración de datos"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Extracción de Logix en Oracle, carga con BULK INSERT mediante sqlcmd en un área de preparación de SQL Server y actualización del vendedor en el registro de clientes de Protheus, buscando del nivel más específico del canal de venta al más general.",
+          "integracoes": [
+            "Oracle (Logix): canales de venta de los clientes ({{tabelaCanal}})",
+            "SQL Server: área de preparación ({{esquemaPreparo}}.{{tabelaPreparo}})",
+            "Protheus: registro de clientes ({{tabelaClientes}}), campo de vendedor"
+          ]
+        },
+        "cena": {
+          "titulo": "Datos heredados migrados con una regla de fallback",
+          "alt": "Animación: la compuerta de la base de datos heredada Oracle Logix suelta un palé de clientes marcado BULK INSERT y sqlcmd, que viaja por un tubo hasta el área de preparación. En la escalera de tres niveles, un cliente encuentra a su vendedor en el nivel 3, otro baja hasta el nivel 2 y un tercero solo lo encuentra en el nivel 1. Los clientes con vendedor siguen hasta Protheus en SQL Server, y el campo A1_VEND de la ficha pasa de vacío a completo mientras sube el contador de la terminal.",
+          "rotulos": {}
+        }
+      },
+      "en": {
+        "nome": "Oracle → SQL Server integration",
+        "status": "",
+        "periodo": "Aug 2025 – Oct 2026",
+        "problema": "When the legacy ERP (Logix, on Oracle) was replaced by Protheus (SQL Server), every customer's sales rep had to reach Protheus, but not every customer had a sales rep at the same sales channel level.",
+        "solucao": "I migrated the customer sales reps from <strong>Logix</strong> to <strong>Protheus</strong>. The data went through a staging area and a fallback rule across sales channel levels until every customer had a sales rep.",
+        "resultado": "Every customer reached Protheus with a sales rep assigned.",
+        "papel": "I wrote the loads with BULK INSERT and sqlcmd and the fallback rule in SQL.",
+        "tecnologias": [
+          "Oracle",
+          "SQL Server",
+          "BULK INSERT",
+          "sqlcmd",
+          "Data migration"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Extraction from Logix on Oracle, a BULK INSERT load through sqlcmd into a SQL Server staging area, and an update of the sales rep in the Protheus customer master, searching from the most specific sales channel level to the most general.",
+          "integracoes": [
+            "Oracle (Logix): customer sales channels ({{tabelaCanal}})",
+            "SQL Server: staging area ({{esquemaPreparo}}.{{tabelaPreparo}})",
+            "Protheus: customer master ({{tabelaClientes}}), sales rep field"
+          ]
+        },
+        "cena": {
+          "titulo": "Legacy data migrated with a fallback rule",
+          "alt": "Animation: the gate of the legacy Oracle Logix database releases a pallet of customers tagged BULK INSERT and sqlcmd, which travels through a tube to the staging area. On the three-level ladder, one customer finds its sales rep on level 3, another steps down to level 2 and a third only finds one on level 1. Customers with a sales rep move on to Protheus on SQL Server, and the A1_VEND field on the record goes from empty to filled while the terminal counter climbs.",
+          "rotulos": {}
+        }
+      }
+    },
+    {
+      "id": "advpl",
+      "onde": "Alberflex",
+      "cena": "advpl",
+      "todo": [
+        "status: informar.",
+        "periodo: confirmar; veio do cargo de Analista de TI Pleno na Trajetória.",
+        "resultado: número de impacto.",
+        "cena: confirmar quais customizações mostrar e se os nomes podem aparecer."
+      ],
+      "pt-BR": {
+        "nome": "Customizações em ADVPL",
+        "status": "",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "O padrão do Protheus não cobre todas as regras de produção e de logística de uma fábrica de móveis.",
+        "solucao": "Desenvolvi customizações em <strong>ADVPL</strong> para as ordens de produção e para o módulo OMS (gestão de etiquetas), integradas às rotinas padrão do <strong>ERP</strong>.",
+        "resultado": "O Protheus passou a seguir os processos produtivos e logísticos da fábrica, sem mudar o código padrão do ERP.",
+        "papel": "Desenvolvi as customizações e as liguei às rotinas padrão por pontos de entrada.",
+        "tecnologias": [
+          "ADVPL",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "As regras da fábrica entram por pontos de entrada e rotinas próprias em ADVPL, chamadas pelas rotinas padrão de ordens de produção e do OMS.",
+          "integracoes": [
+            "Protheus: PCP (ordens de produção)",
+            "Protheus: OMS (gestão de etiquetas)",
+            "Gerenciador de Etiquetas"
+          ]
+        },
+        "cena": {
+          "titulo": "O Protheus no jeito da fábrica",
+          "alt": "Animação: no centro, o Protheus é uma máquina feita de blocos encaixados, com as plaquinhas Faturamento, Compras, PCP – Ordens de Produção e OMS. Um editor rotulado ADVPL digita linhas de código, e dele sai uma peça dourada, Customização – Ordem de Produção, que se encaixa no ponto de entrada do bloco PCP. O bloco acende e imprime uma ordem de produção com um campo extra destacado. Uma segunda peça, Customização – Etiquetas (OMS), encaixa no bloco OMS, que solta uma etiqueta com código de barras rumo à placa Gerenciador de Etiquetas. No fim, a placa: o padrão do ERP continua intacto, a regra da fábrica entra por fora.",
+          "rotulos": {}
+        }
+      },
+      "pt-PT": {
+        "nome": "Personalizações em ADVPL",
+        "status": "",
+        "periodo": "out 2026 – dez 2026",
+        "problema": "O padrão do Protheus não cobre todas as regras de produção e de logística de uma fábrica de mobiliário.",
+        "solucao": "Desenvolvi personalizações em <strong>ADVPL</strong> para as ordens de produção e para o módulo OMS (gestão de etiquetas), integradas nas rotinas padrão do <strong>ERP</strong>.",
+        "resultado": "O Protheus passou a seguir os processos produtivos e logísticos da fábrica, sem mudar o código padrão do ERP.",
+        "papel": "Desenvolvi as personalizações e liguei-as às rotinas padrão através de pontos de entrada.",
+        "tecnologias": [
+          "ADVPL",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "As regras da fábrica entram por pontos de entrada e rotinas próprias em ADVPL, chamadas pelas rotinas padrão de ordens de produção e do OMS.",
+          "integracoes": [
+            "Protheus: PCP (ordens de produção)",
+            "Protheus: OMS (gestão de etiquetas)",
+            "Gestor de Etiquetas"
+          ]
+        },
+        "cena": {
+          "titulo": "O Protheus à medida da fábrica",
+          "alt": "Animação: no centro, o Protheus é uma máquina feita de blocos encaixados, com as placas Faturação, Compras, PCP – Ordens de Produção e OMS. Um editor com o rótulo ADVPL escreve linhas de código, e dele sai uma peça dourada, Personalização – Ordem de Produção, que encaixa no ponto de entrada do bloco PCP. O bloco acende e imprime uma ordem de produção com um campo extra em destaque. Uma segunda peça, Personalização – Etiquetas (OMS), encaixa no bloco OMS, que solta uma etiqueta com código de barras rumo à placa Gestor de Etiquetas. No fim, a placa: o padrão do ERP continua intacto, a regra da fábrica entra por fora.",
+          "rotulos": {}
+        }
+      },
+      "es": {
+        "nome": "Personalizaciones en ADVPL",
+        "status": "",
+        "periodo": "oct 2026 – dic 2026",
+        "problema": "El estándar de Protheus no cubre todas las reglas de producción y logística de una fábrica de muebles.",
+        "solucao": "Desarrollé personalizaciones en <strong>ADVPL</strong> para las órdenes de producción y para el módulo OMS (gestión de etiquetas), integradas en las rutinas estándar del <strong>ERP</strong>.",
+        "resultado": "Protheus pasó a seguir los procesos productivos y logísticos de la fábrica, sin cambiar el código estándar del ERP.",
+        "papel": "Desarrollé las personalizaciones y las conecté a las rutinas estándar mediante puntos de entrada.",
+        "tecnologias": [
+          "ADVPL",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Las reglas de la fábrica entran por puntos de entrada y rutinas propias en ADVPL, llamadas por las rutinas estándar de órdenes de producción y del OMS.",
+          "integracoes": [
+            "Protheus: PCP (órdenes de producción)",
+            "Protheus: OMS (gestión de etiquetas)",
+            "Gestor de Etiquetas"
+          ]
+        },
+        "cena": {
+          "titulo": "Protheus a la medida de la fábrica",
+          "alt": "Animación: en el centro, Protheus es una máquina hecha de bloques encajados, con las placas Facturación, Compras, PCP – Órdenes de Producción y OMS. Un editor rotulado ADVPL escribe líneas de código, y de él sale una pieza dorada, Personalización – Orden de Producción, que encaja en el punto de entrada del bloque PCP. El bloque se enciende e imprime una orden de producción con un campo extra destacado. Una segunda pieza, Personalización – Etiquetas (OMS), encaja en el bloque OMS, que suelta una etiqueta con código de barras hacia la placa Gestor de Etiquetas. Al final, la placa: el estándar del ERP sigue intacto, la regla de la fábrica entra por fuera.",
+          "rotulos": {}
+        }
+      },
+      "en": {
+        "nome": "ADVPL customizations",
+        "status": "",
+        "periodo": "Oct 2026 – Dec 2026",
+        "problema": "Standard Protheus doesn't cover every production and logistics rule of a furniture factory.",
+        "solucao": "I developed <strong>ADVPL</strong> customizations for production orders and for the OMS module (label management), integrated with the standard <strong>ERP</strong> routines.",
+        "resultado": "Protheus now follows the factory's production and logistics processes, without changing the ERP's standard code.",
+        "papel": "I developed the customizations and connected them to the standard routines through entry points.",
+        "tecnologias": [
+          "ADVPL",
+          "TOTVS Protheus"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "The factory's rules come in through entry points and custom ADVPL routines, called by the standard production order and OMS routines.",
+          "integracoes": [
+            "Protheus: PCP (production orders)",
+            "Protheus: OMS (label management)",
+            "Label Manager"
+          ]
+        },
+        "cena": {
+          "titulo": "Protheus, the factory way",
+          "alt": "Animation: at the center, Protheus is a machine made of interlocking blocks, with the plates Invoicing, Purchasing, PCP – Production Orders and OMS. An editor labeled ADVPL types lines of code, and a gold part comes out of it, Customization – Production Order, which docks into the entry point on the PCP block. The block lights up and prints a production order with an extra field highlighted. A second part, Customization – Labels (OMS), docks into the OMS block, which sends a barcode label toward the Label Manager plate. At the end, the plate reads: the ERP standard stays intact, the factory rule comes in from outside.",
+          "rotulos": {}
+        }
+      }
+    },
+    {
+      "id": "when-documents-lie",
+      "onde": "Unicamp",
+      "cena": "when-documents-lie",
+      "todo": [
+        "papel: descrever a sua parte no grupo.",
+        "resultado e arquitetura: revisar a fidelidade ao método do trabalho.",
+        "cena: revisar a fidelidade ao método do trabalho."
+      ],
+      "pt-BR": {
+        "nome": "When Documents Lie",
+        "status": "Pesquisa",
+        "periodo": "2026",
+        "problema": "Sistemas RAG jurídicos respondem com base nos documentos que recuperam. Se um documento envenenado entra na base, a resposta sai comprometida, e é difícil saber qual fonte causou o erro.",
+        "solucao": "Em grupo, no IC/Unicamp, pesquisamos o envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos e construímos um auditor forense que atribui cada resposta comprometida ao documento de origem.",
+        "resultado": "O auditor liga a resposta comprometida ao trecho recuperado e ao documento envenenado que a causou.",
+        "papel": "Integrante do grupo de pesquisa.",
+        "tecnologias": [
+          "RAG",
+          "Segurança de LLMs",
+          "Pesquisa"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma base jurídica, com leis, jurisprudência e contratos, é indexada num banco de vetores. Documentos envenenados entram na base; quando uma resposta sai comprometida, o auditor faz o caminho de volta, do LLM aos trechos recuperados, até o documento de origem.",
+          "integracoes": []
+        },
+        "cena": {
+          "titulo": "Quando o documento mente, a auditoria encontra a fonte",
+          "alt": "Animação: à esquerda, uma biblioteca jurídica com estantes de leis, jurisprudência e contratos; os documentos são indexados e viram cristais num cofre de vetores. Um documento envenenado, igual aos outros mas com um brilho vermelho sutil, entra na estante e também vira cristal. Um usuário faz uma pergunta jurídica, a busca ilumina três cristais, um deles o envenenado, e a resposta do LLM chega com um trecho marcado em vermelho: resposta comprometida. Um robô auditor segue o fio da resposta de volta pelo LLM e pelo cofre até o documento de origem e coloca nele a etiqueta Origem identificada, enquanto o quadro de investigação liga a resposta, o trecho recuperado e o documento.",
+          "rotulos": {}
+        }
+      },
+      "pt-PT": {
+        "nome": "When Documents Lie",
+        "status": "Investigação",
+        "periodo": "2026",
+        "problema": "Os sistemas RAG jurídicos respondem com base nos documentos que recuperam. Se um documento envenenado entra na base, a resposta sai comprometida, e é difícil saber que fonte causou o erro.",
+        "solucao": "Em grupo, no IC/Unicamp, investigámos o envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos e construímos um auditor forense que atribui cada resposta comprometida ao documento de origem.",
+        "resultado": "O auditor liga a resposta comprometida ao excerto recuperado e ao documento envenenado que a causou.",
+        "papel": "Membro do grupo de investigação.",
+        "tecnologias": [
+          "RAG",
+          "Segurança de LLMs",
+          "Investigação"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Uma base jurídica, com leis, jurisprudência e contratos, é indexada numa base de vetores. Documentos envenenados entram na base; quando uma resposta sai comprometida, o auditor faz o caminho inverso, do LLM aos excertos recuperados, até ao documento de origem.",
+          "integracoes": []
+        },
+        "cena": {
+          "titulo": "Quando o documento mente, a auditoria encontra a fonte",
+          "alt": "Animação: à esquerda, uma biblioteca jurídica com estantes de leis, jurisprudência e contratos; os documentos são indexados e transformam-se em cristais num cofre de vetores. Um documento envenenado, igual aos outros mas com um brilho vermelho subtil, entra na estante e também se transforma em cristal. Um utilizador faz uma pergunta jurídica, a pesquisa ilumina três cristais, um deles o envenenado, e a resposta do LLM chega com um excerto marcado a vermelho: resposta comprometida. Um robô auditor segue o fio da resposta de volta pelo LLM e pelo cofre até ao documento de origem e coloca nele a etiqueta Origem identificada, enquanto o quadro de investigação liga a resposta, o excerto recuperado e o documento.",
+          "rotulos": {}
+        }
+      },
+      "es": {
+        "nome": "When Documents Lie",
+        "status": "Investigación",
+        "periodo": "2026",
+        "problema": "Los sistemas RAG jurídicos responden a partir de los documentos que recuperan. Si un documento envenenado entra en la base, la respuesta sale comprometida, y es difícil saber qué fuente causó el error.",
+        "solucao": "En grupo, en el IC/Unicamp, investigamos el envenenamiento de conocimiento en sistemas <strong>RAG</strong> jurídicos y construimos un auditor forense que atribuye cada respuesta comprometida a su documento de origen.",
+        "resultado": "El auditor vincula la respuesta comprometida con el fragmento recuperado y con el documento envenenado que la causó.",
+        "papel": "Integrante del grupo de investigación.",
+        "tecnologias": [
+          "RAG",
+          "Seguridad de LLMs",
+          "Investigación"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "Una base jurídica, con leyes, jurisprudencia y contratos, se indexa en una base de vectores. Los documentos envenenados entran en la base; cuando una respuesta sale comprometida, el auditor recorre el camino de vuelta, del LLM a los fragmentos recuperados, hasta el documento de origen.",
+          "integracoes": []
+        },
+        "cena": {
+          "titulo": "Cuando el documento miente, la auditoría encuentra la fuente",
+          "alt": "Animación: a la izquierda, una biblioteca jurídica con estantes de leyes, jurisprudencia y contratos; los documentos se indexan y se convierten en cristales en una bóveda de vectores. Un documento envenenado, igual a los demás pero con un sutil brillo rojo, entra en el estante y también se convierte en cristal. Un usuario hace una pregunta jurídica, la búsqueda ilumina tres cristales, uno de ellos el envenenado, y la respuesta del LLM llega con un fragmento marcado en rojo: respuesta comprometida. Un robot auditor sigue el hilo de la respuesta de vuelta por el LLM y la bóveda hasta el documento de origen y le pone la etiqueta Origen identificado, mientras el tablero de investigación une la respuesta, el fragmento recuperado y el documento.",
+          "rotulos": {}
+        }
+      },
+      "en": {
+        "nome": "When Documents Lie",
+        "status": "Research",
+        "periodo": "2026",
+        "problema": "Legal RAG systems answer from the documents they retrieve. If a poisoned document gets into the knowledge base, the answer comes out compromised, and it is hard to tell which source caused the error.",
+        "solucao": "As a group at IC/Unicamp, we studied knowledge poisoning in legal <strong>RAG</strong> systems and built a forensic auditor that traces each compromised answer back to its source document.",
+        "resultado": "The auditor links the compromised answer to the retrieved passage and to the poisoned document that caused it.",
+        "papel": "Member of the research group.",
+        "tecnologias": [
+          "RAG",
+          "LLM security",
+          "Research"
+        ],
+        "detalhesTecnicos": {
+          "arquitetura": "A legal knowledge base of laws, case law and contracts is indexed in a vector store. Poisoned documents are added to the base; when an answer comes out compromised, the auditor walks back from the LLM to the retrieved passages and on to the source document.",
+          "integracoes": []
+        },
+        "cena": {
+          "titulo": "When the document lies, the audit finds the source",
+          "alt": "Animation: on the left, a legal library with shelves of laws, case law and contracts; the documents are indexed and become crystals in a vector vault. A poisoned document, identical to the others but with a faint red glow, slips onto the shelf and also becomes a crystal. A user asks a legal question, the search lights up three crystals, one of them the poisoned one, and the LLM answer arrives with a passage marked in red: compromised answer. An auditor robot follows the thread of the answer back through the LLM and the vault to the source document and tags it Source identified, while the investigation board links the answer, the retrieved passage and the document.",
+          "rotulos": {}
+        }
+      }
+    }
+  ]
+}

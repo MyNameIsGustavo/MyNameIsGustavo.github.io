@@ -1,8 +1,7 @@
 {
   const I18N=window.I18N=window.I18N||{};
-  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "Creator Economy", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "Creator Economy", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
+  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
   const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "introSkip": "Clique ou pressione qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "introSkip": "Clique ou prima qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "introSkip": "Haz clic o pulsa cualquier tecla para entrar", "introTap": "Toca para entrar", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas", "mIn": "Acercar", "mOut": "Alejar", "mEU": "Ver Europa y Marruecos", "mBR": "Ver Brasil", "mHome": "Ver el mapa completo"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "introSkip": "Click or press any key to enter", "introTap": "Tap to enter", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation", "mIn": "Zoom in", "mOut": "Zoom out", "mEU": "Show Europe and Morocco", "mBR": "Show Brazil", "mHome": "Show the whole map"}};
-  const PROJ_BR=[["Alberflex · TOTVS Protheus","Customizações em ADVPL","Desenvolvimento de customizações em <strong>ADVPL</strong> que estendem o <strong>Protheus</strong> para atender às regras e aos processos da Alberflex, integradas às rotinas padrão do <strong>ERP</strong>.",["ADVPL","TOTVS Protheus"]],["Alberflex · expedição e estoque","Gerenciador de Etiquetas","Conferência de entrada de estoque, montagem de carga e expedição integradas ao <strong>Protheus</strong>. A baixa é feita pela etiqueta de cada item, travando <strong>entregas erradas</strong> de móveis enviadas para todo o Brasil.",["Node.js","SQL Server","TOTVS Protheus"]],["Alberflex · uso interno da TI","Tool calling sobre o Protheus","Aplicação com <strong>LLM local</strong> que escolhe, para cada pergunta, a visão certa do banco do <strong>Protheus</strong> a partir de um catálogo em JSON, dando à equipe de TI respostas rápidas sem escrever SQL.",["Qwen3","LLM local","Tool calling"]],["Alberflex · base de conhecimento da TI","Assistente de IA com RAG","Assistente que roda <strong>localmente</strong> (Qwen3:4B via <strong>Ollama</strong>) e indexa a documentação técnica da TI e as visões de dados do <strong>ERP</strong>, reunindo o conhecimento técnico em consultas por linguagem natural.",["Qwen3","Ollama","RAG"]],["Alberflex · automação","Chamados automáticos","Rotina que identifica itens de pedido sem cadastro e abre automaticamente um chamado no <strong>helpdesk</strong>, tirando do fluxo manual um gargalo recorrente.",["Oracle","Automação","Helpdesk"]],["Alberflex · estrutura de produtos","BOM Explorer","Aplicação full stack que explode a estrutura de produtos com <strong>CTE recursiva</strong> e exibe a árvore hierárquica de componentes em uma interface navegável.",["React","TypeScript","Node.js","mssql"]],["Alberflex · dados","Integração Oracle ↔ SQL Server","Integração e <strong>migração de dados</strong> entre o <strong>ERP</strong> legado em <strong>Oracle</strong> e o <strong>Protheus</strong> em <strong>SQL Server</strong>, incluindo correções de dados em larga escala.",["Oracle","SQL Server","ETL"]],["Unicamp · pesquisa","When Documents Lie","Pesquisa em grupo no IC/Unicamp sobre envenenamento de conhecimento em sistemas <strong>RAG</strong> jurídicos, com um auditor forense para atribuir respostas comprometidas.",["RAG","Segurança de LLMs","Pesquisa"]]];
   /* títulos dos grupos do menu (não são links) */
   const GROUPS={"pt-BR":{"intro":"Apresentação","career":"Carreira","study":"Pesquisa e estudos","community":"Comunidade","wrap":"Resumo e contato","social":"Redes"},"pt-PT":{"intro":"Apresentação","career":"Carreira","study":"Investigação e estudos","community":"Comunidade","wrap":"Resumo e contacto","social":"Redes"},"es":{"intro":"Presentación","career":"Carrera","study":"Investigación y estudios","community":"Comunidad","wrap":"Resumen y contacto","social":"Redes"},"en":{"intro":"Introduction","career":"Career","study":"Research and education","community":"Community","wrap":"Summary and contact","social":"Profiles"}};
   const LANGS=['pt-BR','pt-PT','es','en'];
@@ -19,9 +18,9 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261240';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261244';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
-  let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};
+  let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};let kgUi=()=>{};let pjRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
   const SRV='<svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>';
   const SV=d=>'<svg class="ai" viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
@@ -38,17 +37,12 @@
     "llms & rag":"qwen","llms locais":"qwen","llm local":"qwen","local llm":"qwen","llms locales":"qwen","rag":"qwen","tool calling":"qwen","infraestrutura":SRV,"infrastructure":SRV,"infraestructura":SRV,"ollama":"ollama","etl":ETL,"segurança de llms":SEC,"seguridad de llms":SEC,"llm security":SEC,"pesquisa":LAB,"investigação":LAB,"investigación":LAB,"research":LAB,"automação":AUT,"automatización":AUT,"automation":AUT,"helpdesk":HLP,"palestra":MIC,"charla":MIC,"talk":MIC,"carreira":JOB,"carrera":JOB,"career":JOB,"ia":CPU,"ai":CPU,"ciência e tecnologia":ATOM,"ciencia y tecnología":ATOM,"science and technology":ATOM};
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
-  const ORG={Alberflex:["img/logos/alberflex.png",22,32],Unicamp:["img/logos/unicamp.png",94,96]};
-  const orgLogo=c=>{const k=Object.keys(ORG).find(k=>c.startsWith(k));if(!k)return "";const [f,w,h]=ORG[k];return `<img src="${f}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async">`;};
-  const projHTML=([c,t,d,g])=>{const [o,...r]=c.split(' · ');return `<article class="card"><p class="ctx">${orgLogo(c)}<b>${esc(o)}</b>${r.length?`<span>${esc(r.join(', '))}</span>`:''}</p><h3>${esc(t)}</h3><p>${d}</p><div class="tags">${g.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`;};
-  let cardsLang=null;
   const render=l=>{
     lang=l;try{localStorage.setItem('lang',l)}catch(e){}
     root.lang=l;
     const dict=(I18N[l]&&I18N[l].T)||{};
     document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;el.innerHTML=(l!=='pt-BR'&&dict[k]!==undefined)?dict[k]:base[k];});
     const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
-    if(cardsLang!==l){cardsLang=l;document.getElementById('cards').innerHTML=(l==='pt-BR'?PROJ_BR:I18N[l].P).map(projHTML).join('');}
     const N=NAMES[l];
     links.forEach(a=>{a.querySelector('span').textContent=N[a.getAttribute('href').slice(1)];});
     nav.querySelectorAll('.gl[data-g]').forEach(p=>{p.textContent=GROUPS[l][p.dataset.g];});
@@ -59,10 +53,11 @@
     langBox.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-checked',b.dataset.lang===l));
     burger.setAttribute('aria-label',nav.classList.contains('open')?UI[l].close:UI[l].open);
     nav.querySelector('.collapse span').textContent=UI[l].collapse;
-    lbLabel(l);gLabel(l);introSync(l);
+    lbLabel(l);gLabel(l);introSync(l);kgUi(l);
     ghRender(l);
     ytFmt(l);
     kgRender(l);
+    pjRender(l);
     techify();
     setNavH();
   };
@@ -222,7 +217,7 @@
 Na {alb|Alberflex} (2025–2026), participei da implantação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 usuários.
 Adequei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
-Criei o {etq|Gerenciador de Etiquetas} em {react|React e Node.js} e um assistente com {rag|RAG} local usando {qwen|Qwen3}.
+Criei o {etq|Gerenciador de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local usando {qwen|Qwen3}.
 ## Formação
 Pós em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, pesquisando {rag|RAG} e LLMs.
@@ -234,7 +229,7 @@ Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
 Na {alb|Alberflex} (2025–2026), participei na implementação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 utilizadores.
 Adaptei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
-Criei o {etq|Gestor de Etiquetas} em {react|React e Node.js} e um assistente com {rag|RAG} local a usar o {qwen|Qwen3}.
+Criei o {etq|Gestor de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local a usar o {qwen|Qwen3}.
 ## Formação
 Pós-graduação em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, a investigar {rag|RAG} e LLMs.
@@ -246,7 +241,7 @@ Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
 At {alb|Alberflex} (2025–2026), I helped deploy {prot|TOTVS Protheus} with {totvs|TOTVS Brasil} for more than 300 users.
 I adapted {logix|TOTVS Logix} to the {rt|2026 tax reform}.
 I migrated data from {ora|Oracle} to {sql|SQL Server}.
-I built the {etq|Label Manager} with {react|React and Node.js} and an assistant using local {rag|RAG} with {qwen|Qwen3}.
+I built the {etq|Label Manager} with {react|React and Node.js} and an {ia|AI assistant} using local {rag|RAG} with {qwen|Qwen3}.
 ## Education
 Postgrad in Full Stack at {fiap|FIAP} and AI at {isep|ISEP}, in Porto.
 Special student at {uni|Unicamp}, researching {rag|RAG} and LLMs.
@@ -258,7 +253,7 @@ Videos on IT, careers and AI on {yt|YouTube}.`,
 En {alb|Alberflex} (2025–2026), participé en la implantación de {prot|TOTVS Protheus} con {totvs|TOTVS Brasil}, para más de 300 usuarios.
 Adecué {logix|TOTVS Logix} a la {rt|reforma tributaria de 2026}.
 Migré datos de {ora|Oracle} a {sql|SQL Server}.
-Creé el {etq|Gestor de Etiquetas} en {react|React y Node.js} y un asistente con {rag|RAG} local usando {qwen|Qwen3}.
+Creé el {etq|Gestor de Etiquetas} en {react|React y Node.js} y un {ia|Asistente de IA} con {rag|RAG} local usando {qwen|Qwen3}.
 ## Formación
 Posgrado en Full Stack en {fiap|FIAP} e IA en el {isep|ISEP}, en Oporto.
 Alumno especial en la {uni|Unicamp}, investigando {rag|RAG} y LLMs.
@@ -267,17 +262,19 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
         e:{worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
     };
     const EDGES=[['me','alb','worked'],['alb','prot','impl'],['prot','totvs','with'],['alb','logix','uses'],['logix','rt','adapt'],['ora','sql','migr'],['prot','sql','runs'],
-      ['me','etq','built'],['etq','react','stack'],['me','rag','built'],['rag','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts']];
+      ['me','etq','built'],['etq','react','stack'],['me','ia','built'],['ia','rag','uses'],['ia','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts']];
     /* posição de cada nó: largo (desktop) e alto (celular); o rótulo fica à direita do ponto */
     const LAY={
-      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],rag:[160,372],qwen:[70,440],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450]}},
+      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],ia:[108,408],rag:[90,354],qwen:[60,438],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450]}},
       tall:{w:320,h:500,fs:12,lh:21,tx:22,el:10.5,
         /* onde fica o rótulo de cada ligação, de 0 (origem) a 1 (destino), na ordem de EDGES; ajustado para nenhum texto encostar em outro */
-        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.42,.5,.74,.5,.59,.53,.46],
-        pos:{me:[122,267],alb:[159,174],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],rag:[48,412],qwen:[20,466],uni:[13,332],isep:[10,190],fiap:[24,140],yt:[96,488]}}
+        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.5,.5,.62,.74,.5,.59,.53,.46],
+        pos:{me:[122,267],alb:[158,176],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],ia:[82,440],rag:[38,404],qwen:[22,476],uni:[13,332],isep:[10,190],fiap:[30,132],yt:[240,312]}}
     };
     const svg=kgSec.querySelector('.kg-svg'),sr=kgSec.querySelector('.kg-sr'),track=kgSec.querySelector('.kg-track'),sticky=kgSec.querySelector('.kg-sticky');
     const steps=[...kgSec.querySelectorAll('.kg-step')],pills=[...kgSec.querySelectorAll('.kg-pills button')];
+    const stage=kgSec.querySelector('.kg-stage'),ctl=kgSec.querySelector('.kg-ctl'),kgText=kgSec.querySelector('.kg-text'),kgHint=kgSec.querySelector('.kg-hint');
+    let LW=640,LH=480,EREF=[];
     const NS='http://www.w3.org/2000/svg',mk=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
     const mq=matchMedia('(max-width: 899px)');
     const still=matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window);
@@ -297,8 +294,8 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
 
     const build=()=>{
       const L=LAY[mq.matches?'tall':'wide'],D=KG[kl]||KG['pt-BR'],P=L.pos;
-      svg.setAttribute('viewBox',`0 0 ${L.w} ${L.h}`);svg.innerHTML='';nodes={};ghosts=[];
-      const gHl=mk('g',{class:'kg-hl'},svg),gDoc=mk('g',{class:'kg-doc'},svg),gEdges=mk('g',{class:'kg-edges'},svg),gNodes=mk('g',{class:'kg-nodes'},svg);
+      liveReset();svg.setAttribute('viewBox',`0 0 ${L.w} ${L.h}`);svg.innerHTML='';nodes={};ghosts=[];LW=L.w;LH=L.h;EREF=[];
+      const gHl=mk('g',{class:'kg-hl'},svg),gDoc=mk('g',{class:'kg-doc'},svg),gView=mk('g',{class:'kg-view'},svg),gEdges=mk('g',{class:'kg-edges'},gView),gNodes=mk('g',{class:'kg-nodes'},gView);
       /* documento: linhas numeradas, entidades marcadas */
       const cw=L.fs*.6,max=Math.floor((L.w-L.tx-4)/cw),rows=[];
       D.doc.split('\n').forEach((line,i)=>{const head=line.startsWith('#');wrapLine(line,max).forEach((w,j)=>rows.push({t:w,head,n:j?'':String(i+1)}));});
@@ -319,7 +316,7 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
       /* ligações */
       EDGES.forEach(([a,b,k],i)=>{const [x1,y1]=P[a],[x2,y2]=P[b],g=mk('g',{'data-a':a,'data-b':b},gEdges);
         const len=Math.hypot(x2-x1,y2-y1);const ln=mk('line',{x1,y1,x2,y2},g);ln.style.setProperty('--len',len.toFixed(1));g.style.setProperty('--d',(.35+i*.04).toFixed(2)+'s');
-        const t=(L.lt&&L.lt[i])||.5,tx=mk('text',{x:x1+(x2-x1)*t,y:y1+(y2-y1)*t+3,'text-anchor':'middle','font-size':L.el||9},g);tx.textContent=D.e[k];});
+        const t=(L.lt&&L.lt[i])||.5,tx=mk('text',{x:x1+(x2-x1)*t,y:y1+(y2-y1)*t+3,'text-anchor':'middle','font-size':L.el||9},g);tx.textContent=D.e[k];EREF.push({a,b,ln,tx,t,h:[x1,y1,x2,y2]});});
       /* nós: começam sobre o texto da entidade e viajam até a posição no grafo */
       const seen={};
       occ.forEach(o=>{const first=!seen[o.id];seen[o.id]=1;
@@ -347,9 +344,133 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
       ghosts.forEach(g=>place(g,...(g2?g._graph:g._doc)));
       steps.forEach((s,i)=>s.classList.toggle('on',i===step));
       pills.forEach((b,i)=>b.setAttribute('aria-pressed',i===step));
+      stage.classList.toggle('on',step>=2);kgText.classList.toggle('on',step>=2);
+      if(step>=2)liveSoon(instant);
       if(instant){svg.getBoundingClientRect();requestAnimationFrame(()=>svg.classList.remove('instant'));}
     };
-    const go=s=>{s=Math.max(0,Math.min(2,s));if(s===step)return;step=s;apply(false);};
+    const go=s=>{s=Math.max(0,Math.min(2,s));if(s===step)return;if(s<2)liveExit();step=s;apply(false);};
+
+    /* grafo vivo, como no Obsidian: os nós são presos por molas às ligações e à posição original;
+       arrastar um nó puxa os vizinhos e, ao soltar, tudo se acomoda. O fundo move, gira e dá zoom. */
+    const V={k:1,tx:0,ty:0,th:0};let S={},E=[],pairs=[],live=false,raf=0,liveT=0,tw=0,drag=null;const ptrs=new Map();
+    const rot=(x,y,a)=>{const c=Math.cos(a),s=Math.sin(a),cx=LW/2,cy=LH/2,dx=x-cx,dy=y-cy;return [cx+dx*c-dy*s,cy+dx*s+dy*c];};
+    const draw=()=>{
+      const gv=svg.querySelector('.kg-view');if(!gv)return;
+      gv.style.transform=`translate(${V.tx}px,${V.ty}px) scale(${V.k})`;
+      if(!live)return;
+      const R={};for(const id in S){R[id]=rot(S[id].x,S[id].y,V.th);place(nodes[id],...R[id]);}
+      E.forEach(e=>{const [x1,y1]=R[e.a],[x2,y2]=R[e.b];e.ln.setAttribute('x1',x1);e.ln.setAttribute('y1',y1);e.ln.setAttribute('x2',x2);e.ln.setAttribute('y2',y2);
+        e.tx.setAttribute('x',x1+(x2-x1)*e.t);e.tx.setAttribute('y',y1+(y2-y1)*e.t+3);});
+    };
+    const tick=()=>{
+      let en=0;
+      E.forEach(({a,b,l0})=>{const A=S[a],B=S[b];let dx=B.x-A.x,dy=B.y-A.y;const d=Math.hypot(dx,dy)||.01,f=(d-l0)*.05/d;dx*=f;dy*=f;
+        if(!A.fix){A.vx+=dx;A.vy+=dy;}if(!B.fix){B.vx-=dx;B.vy-=dy;}});
+      pairs.forEach(([A,B,r])=>{let dx=B.x-A.x,dy=B.y-A.y;const d=Math.hypot(dx,dy)||.01;if(d>=r)return;const f=(r-d)*.05/d;dx*=f;dy*=f;
+        if(!A.fix){A.vx-=dx;A.vy-=dy;}if(!B.fix){B.vx+=dx;B.vy+=dy;}});
+      for(const id in S){const n=S[id];if(n.fix){n.vx=n.vy=0;continue;}
+        n.vx=(n.vx+(n.hx-n.x)*.01)*.84;n.vy=(n.vy+(n.hy-n.y)*.01)*.84;n.x+=n.vx;n.y+=n.vy;en+=n.vx*n.vx+n.vy*n.vy;}
+      draw();
+      raf=(en>.001||(drag&&drag.type==='node'))?requestAnimationFrame(tick):0;
+    };
+    const kick=()=>{if(live&&!raf)raf=requestAnimationFrame(tick);};
+    const liveReset=()=>{cancelAnimationFrame(raf);cancelAnimationFrame(tw);clearTimeout(liveT);raf=0;live=false;drag=null;ptrs.clear();
+      Object.assign(V,{k:1,tx:0,ty:0,th:0});svg.classList.remove('live');stage.classList.remove('live','grab');};
+    const enterLive=()=>{
+      if(live||step<2||!Object.keys(nodes).length)return;clearTimeout(liveT);live=true;
+      S={};for(const id in nodes){const [x,y]=nodes[id]._graph;S[id]={x,y,hx:x,hy:y,vx:0,vy:0,fix:false};}
+      E=EREF.map(e=>({...e,l0:Math.hypot(e.h[2]-e.h[0],e.h[3]-e.h[1])}));
+      const ids=Object.keys(S);pairs=[];
+      for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){const A=S[ids[i]],B=S[ids[j]];pairs.push([A,B,Math.min(56,Math.hypot(B.hx-A.hx,B.hy-A.hy))]);}
+      svg.classList.add('live');stage.classList.add('live');draw();
+    };
+    const liveSoon=now=>{clearTimeout(liveT);if(now)enterLive();else liveT=setTimeout(enterLive,1700);};
+    const liveExit=()=>{
+      if(stage.classList.contains('full'))setFull(false);
+      const was=live;liveReset();
+      if(was){EREF.forEach(e=>{const [x1,y1,x2,y2]=e.h;e.ln.setAttribute('x1',x1);e.ln.setAttribute('y1',y1);e.ln.setAttribute('x2',x2);e.ln.setAttribute('y2',y2);
+        e.tx.setAttribute('x',x1+(x2-x1)*e.t);e.tx.setAttribute('y',y1+(y2-y1)*e.t+3);});}
+      draw();
+    };
+    /* conversões: tela -> viewBox -> coordenadas do grafo (sem zoom, sem giro) */
+    const toVB=(cx,cy)=>{const m=svg.getScreenCTM();if(!m)return [cx,cy];const p=new DOMPoint(cx,cy).matrixTransform(m.inverse());return [p.x,p.y];};
+    const toGraph=(cx,cy)=>{const [vx,vy]=toVB(cx,cy);return rot((vx-V.tx)/V.k,(vy-V.ty)/V.k,-V.th);};
+    const zoomed=(f,vx,vy,from=V)=>{const k=Math.min(3,Math.max(.45,from.k*f)),r=k/from.k;return {k,tx:vx-(vx-from.tx)*r,ty:vy-(vy-from.ty)*r};};
+    const tweenTo=(T,home)=>{
+      cancelAnimationFrame(tw);const F={...V},t0=performance.now(),N=home?Object.values(S).map(n=>[n,n.x,n.y]):[];
+      const st=now=>{const p=Math.min(1,(now-t0)/420),q=1-Math.pow(1-p,3);
+        for(const k in T)V[k]=F[k]+(T[k]-F[k])*q;
+        N.forEach(([n,x,y])=>{n.x=x+(n.hx-x)*q;n.y=y+(n.hy-y)*q;n.vx=n.vy=0;});
+        draw();if(p<1)tw=requestAnimationFrame(st);};
+      tw=requestAnimationFrame(st);
+    };
+    const center=()=>[V.tx+V.k*LW/2,V.ty+V.k*LH/2];
+    let lab={};
+    const setFull=on=>{stage.classList.toggle('full',on);kgSec.classList.toggle('kg-full',on);root.classList.toggle('lock',on);
+      const b=ctl.querySelector('[data-k="full"]');b.setAttribute('aria-label',on?lab.exit:lab.full);b.setAttribute('aria-pressed',String(on));};
+    stage.addEventListener('pointerdown',e=>{
+      if(step<2||e.target.closest('.kg-ctl')||(e.pointerType==='mouse'&&e.button!==0))return;
+      enterLive();if(!live)return;
+      cancelAnimationFrame(tw);
+      ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+      const nodeEl=e.target.closest('.kg-node');
+      if(nodeEl&&ptrs.size===1){const id=nodeEl.dataset.id,n=S[id];if(!n)return;const [gx,gy]=toGraph(e.clientX,e.clientY);
+        drag={type:'node',id,ox:n.x-gx,oy:n.y-gy};n.fix=true;nodeEl.setPointerCapture(e.pointerId);stage.classList.add('grab');e.preventDefault();kick();return;}
+      if(drag&&drag.type==='node')return;
+      /* no celular, um dedo no fundo continua rolando a página; dois dedos (ou a tela cheia) mexem no grafo */
+      if(e.pointerType==='touch'&&ptrs.size<2&&!stage.classList.contains('full'))return;
+      drag={type:ptrs.size>=2?'multi':(e.shiftKey?'rot':'pan')};
+      try{stage.setPointerCapture(e.pointerId);}catch(_){}
+      stage.classList.add('grab');e.preventDefault();
+    });
+    stage.addEventListener('pointermove',e=>{
+      const prev=ptrs.get(e.pointerId);if(!prev)return;
+      const cur={x:e.clientX,y:e.clientY};
+      if(!drag){ptrs.set(e.pointerId,cur);return;}
+      if(drag.type==='node'){ptrs.set(e.pointerId,cur);const [gx,gy]=toGraph(cur.x,cur.y),n=S[drag.id];n.x=gx+drag.ox;n.y=gy+drag.oy;kick();return;}
+      if(ptrs.size>=2){
+        const other=[...ptrs.entries()].find(([k])=>k!==e.pointerId)[1];
+        const [ax,ay]=toVB(prev.x,prev.y),[bx,by]=toVB(cur.x,cur.y),[ox,oy]=toVB(other.x,other.y);
+        const d0=Math.hypot(ax-ox,ay-oy)||1,d1=Math.hypot(bx-ox,by-oy)||1;
+        const z=zoomed(d1/d0,ox,oy);Object.assign(V,z);
+        V.th+=Math.atan2(by-oy,bx-ox)-Math.atan2(ay-oy,ax-ox);
+        V.tx+=(bx-ax)/2;V.ty+=(by-ay)/2;
+      }else{
+        const [ax,ay]=toVB(prev.x,prev.y),[bx,by]=toVB(cur.x,cur.y);
+        if(drag.type==='rot'||e.shiftKey){const [cx,cy]=center();V.th+=Math.atan2(by-cy,bx-cx)-Math.atan2(ay-cy,ax-cx);}
+        else{V.tx+=bx-ax;V.ty+=by-ay;}
+      }
+      ptrs.set(e.pointerId,cur);draw();
+    });
+    const up=e=>{
+      if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);
+      if(drag&&drag.type==='node'){const n=S[drag.id];if(n)n.fix=false;drag=null;kick();}
+      else if(drag&&ptrs.size===1&&drag.type==='multi')drag={type:'pan'};
+      if(!ptrs.size){drag=null;stage.classList.remove('grab');}
+    };
+    stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+    /* zoom: Ctrl + rolagem ou pinça no trackpad; em tela cheia, a rolagem sozinha já dá zoom */
+    stage.addEventListener('wheel',e=>{
+      if(step<2||!(e.ctrlKey||e.metaKey||stage.classList.contains('full')))return;
+      e.preventDefault();enterLive();const [vx,vy]=toVB(e.clientX,e.clientY);Object.assign(V,zoomed(Math.exp(-e.deltaY*.0025),vx,vy));draw();
+    },{passive:false});
+    ctl.addEventListener('click',e=>{
+      const b=e.target.closest('button');if(!b)return;enterLive();const k=b.dataset.k;
+      if(k==='in'||k==='out')tweenTo(zoomed(k==='in'?1.3:1/1.3,LW/2,LH/2));
+      else if(k==='rl'||k==='rr')tweenTo({th:V.th+(k==='rl'?-1:1)*Math.PI/8});
+      else if(k==='reset')tweenTo({k:1,tx:0,ty:0,th:Math.round(V.th/(2*Math.PI))*2*Math.PI},true);
+      else if(k==='full'){setFull(!stage.classList.contains('full'));}
+    });
+    addEventListener('keydown',e=>{if(e.key==='Escape'&&stage.classList.contains('full'))setFull(false);});
+    const KGUI={
+      'pt-BR':{ctl:'Controles do grafo',rl:'Girar para a esquerda',rr:'Girar para a direita',reset:'Voltar à posição inicial',full:'Abrir em tela cheia',exit:'Sair da tela cheia',hint:'Arraste os nós e o fundo. Shift + arrastar gira, Ctrl + rolagem dá zoom.',hintT:'Arraste os nós. Use dois dedos para mover, girar e dar zoom.'},
+      'pt-PT':{ctl:'Controlos do grafo',rl:'Rodar para a esquerda',rr:'Rodar para a direita',reset:'Voltar à posição inicial',full:'Abrir em ecrã inteiro',exit:'Sair do ecrã inteiro',hint:'Arraste os nós e o fundo. Shift + arrastar roda, Ctrl + scroll faz zoom.',hintT:'Arraste os nós. Use dois dedos para mover, rodar e fazer zoom.'},
+      es:{ctl:'Controles del grafo',rl:'Girar a la izquierda',rr:'Girar a la derecha',reset:'Volver a la posición inicial',full:'Abrir en pantalla completa',exit:'Salir de pantalla completa',hint:'Arrastra los nodos y el fondo. Shift + arrastrar gira, Ctrl + rueda hace zoom.',hintT:'Arrastra los nodos. Usa dos dedos para mover, girar y hacer zoom.'},
+      en:{ctl:'Graph controls',rl:'Rotate left',rr:'Rotate right',reset:'Back to the starting layout',full:'Open full screen',exit:'Exit full screen',hint:'Drag the nodes and the background. Shift + drag rotates, Ctrl + scroll zooms.',hintT:'Drag the nodes. Use two fingers to move, rotate and zoom.'}};
+    kgUi=l=>{lab=KGUI[l]||KGUI['pt-BR'];ctl.setAttribute('aria-label',lab.ctl);
+      const set=(k,v)=>ctl.querySelector(`[data-k="${k}"]`).setAttribute('aria-label',v);
+      set('in',UI[l].mIn);set('out',UI[l].mOut);set('rl',lab.rl);set('rr',lab.rr);set('reset',lab.reset);set('full',stage.classList.contains('full')?lab.exit:lab.full);
+      kgHint.textContent=matchMedia('(pointer:coarse)').matches?lab.hintT:lab.hint;};
 
     /* a rolagem dentro da seção escolhe a etapa */
     const span=()=>Math.max(1,track.offsetHeight-sticky.offsetHeight);
@@ -366,6 +487,24 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(kl)build();});
   }
 
+
+
+  /* projetos: lista com abas e uma animação 3D por projeto. O módulo é pequeno (o three.js só vem
+     quando uma aba Animação 3D abre) e carrega com o navegador livre, quando a seção se aproxima
+     ou na hora, se o endereço aponta para um projeto: #projetos/<id>/<aba>, #caso ou #alberflex */
+  const pjSec=document.getElementById('projetos');
+  if(pjSec&&pjSec.querySelector('.pj-lista')){
+    let pj=null;
+    const direto=()=>/^#(projetos\/|caso$|alberflex$)/.test(location.hash);
+    const boot=()=>pj||(pj=import('./3d/projetos.js?v=20261301').then(m=>m.init(pjSec,{lang:root.lang,retag:techify}),()=>{pjSec.classList.add('pj-estatico');return null;}));
+    pjRender=l=>{if(pj||l!=='pt-BR')boot().then(a=>{if(a)a.lang(l);});};
+    if(direto())boot();
+    else{
+      addEventListener('hashchange',function h(){if(direto()){removeEventListener('hashchange',h);boot();}});
+      if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();boot();}},{rootMargin:'900px 0px'});io.observe(pjSec);}
+      (window.requestIdleCallback||(f=>setTimeout(f,2500)))(()=>boot(),{timeout:4000});
+    }
+  }
 
   /* abertura com o nome: entra em sequência, espera ~2,8 s e leva o nome até o título da página; clique, tecla ou rolagem pulam */
   const intro=document.querySelector('.intro');

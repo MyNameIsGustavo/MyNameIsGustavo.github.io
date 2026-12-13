@@ -1,0 +1,13 @@
+{
+  "name": "cenas-3d",
+  "private": true,
+  "description": "Seção Projetos do site: textos de data/projetos.json e cenas 3D (gera ../../3d/)",
+  "type": "module",
+  "scripts": {
+    "build": "node inject.mjs && node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.187.0"
+  }
+}
