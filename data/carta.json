@@ -1,0 +1,827 @@
+{
+  "_leia": [
+    "Textos da carta de apresentação em PDF, nos quatro idiomas do site. Os projetos (nome, status, período, números e capítulos) vêm de data/projetos.json.",
+    "ordemProjetos diz quais projetos ficam em cada página; destaques são os projetos que aparecem com o caso completo (problema, o que eu fiz e resultado).",
+    "Para gerar os PDFs e os GIFs: cd tools/carta, npm install (só na primeira vez) e npm run build. Os PDFs saem em carta/, os GIFs em carta/animacoes/, e o site aponta para os PDFs.",
+    "Itens em 'todo' dependem de você e não aparecem no PDF. O e-mail fica de fora até você decidir qual publicar.",
+    "Em projetos.duracao, {s} vira a duração do GIF em segundos. Em formacao.escolas, periodo é opcional."
+  ],
+  "todo": [
+    "Inglês: o site e a carta dizem 'profissional'; o seu CV diz 'intermediário (B1/B2)'. Escolha um nível e use o mesmo nos três.",
+    "Revise o texto da carta e o destinatário genérico ('À equipe de recrutamento'). Para uma vaga específica, troque o destinatário e o último parágrafo."
+  ],
+  "site": "https://mynameisgustavo.github.io/",
+  "contatos": {
+    "linkedin": "https://www.linkedin.com/in/gustavorochamaia/",
+    "github": "https://github.com/MyNameIsGustavo",
+    "youtube": "https://www.youtube.com/@GustavoRochaMaia"
+  },
+  "foto": "img/gustavo-rocha.jpg",
+  "fotoPorto": "img/isep/isep-campus.jpg",
+  "ordemProjetos": [
+    [
+      "gerenciador-etiquetas",
+      "assistente-ia"
+    ],
+    [
+      "tool-calling",
+      "chamados-automaticos",
+      "bom-explorer"
+    ],
+    [
+      "relatorio-op",
+      "oracle-sql-server",
+      "advpl"
+    ],
+    [
+      "when-documents-lie"
+    ]
+  ],
+  "destaques": [
+    "gerenciador-etiquetas",
+    "when-documents-lie"
+  ],
+  "autonimos": {
+    "pt-BR": "Português (Brasil)",
+    "pt-PT": "Português (Portugal)",
+    "es": "Español",
+    "en": "English"
+  },
+  "pt-BR": {
+    "arquivo": "carta-de-apresentacao-gustavo-rocha.pdf",
+    "tituloPdf": "Carta de apresentação de Gustavo Rocha Maia",
+    "rotulo": "Carta de apresentação",
+    "data": "Sorocaba, dezembro de 2026",
+    "nome": "Gustavo Rocha Maia",
+    "cargo": "Analista de TI Pleno, Full Stack, ERP TOTVS e IA aplicada",
+    "chamada": "Ajudei a colocar o TOTVS Protheus em produção para mais de 300 usuários. Depois, criei sistemas e IA para a fábrica e para a TI.",
+    "pagina": "{n} de {t}",
+    "carta": {
+      "destinatario": "À equipe de recrutamento",
+      "saudacao": "Olá,",
+      "paragrafos": [
+        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma indústria de móveis que entrega para todo o Brasil, ajudei a colocar o TOTVS Protheus em produção para mais de 300 usuários e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI.",
+        "Minha relação com tecnologia começou cedo, dos microcontroladores ao desenvolvimento de software. Entrei como Aprendiz de TI em maio de 2024, atendendo usuários, mantendo sistemas em Java e extraindo dados do Oracle. Como Assistente, cheguei no meio da implantação do Protheus e segui no projeto até a entrada em produção, conduzida com a TOTVS Brasil: do levantamento de requisitos com os key users à configuração e validação dos módulos de Faturamento, Financeiro, Compras, Configurador e Gestão de Contratos.",
+        "Como Analista Júnior, migrei os dados do ERP legado, em Oracle, para o Protheus, em SQL Server, e todos os clientes chegaram com o vendedor preenchido. Também adequei o TOTVS Logix à reforma tributária de 2026, sem parar o faturamento. Como Analista Pleno, passei a criar sistemas para a fábrica e para a TI. O Gerenciador de Etiquetas, em validação na fábrica, confere cada volume em três pontos de leitura e bloqueia a carga quando aparece um volume de outro pedido. O Assistente de IA da TI responde com os procedimentos internos usando RAG e um modelo que roda num servidor da empresa, sem nuvem, e já é usado por toda a equipe de TI.",
+        "Em paralelo, estudei inteligência artificial no ISEP, do Politécnico do Porto, em Portugal, e hoje sou aluno especial no Instituto de Computação da Unicamp, onde pesquiso a segurança de sistemas RAG. Também volto à FATEC Sorocaba para dar palestras e cursos aos alunos e mantenho um canal no YouTube sobre TI na prática, que já soma {total} visualizações desde janeiro de 2026, com {videos} vídeos e {shorts} Shorts.",
+        "Nas próximas páginas estão a minha trajetória e os meus projetos, cada um com uma animação que mostra como ele funciona: é só clicar na imagem. Se o meu perfil fizer sentido para a sua equipe, posso apresentar qualquer um deles numa conversa de 30 minutos. O caminho mais rápido é uma mensagem no LinkedIn."
+      ],
+      "oferta": {
+        "titulo": "O que levo para a sua equipe",
+        "itens": [
+          {
+            "titulo": "ERP TOTVS em produção",
+            "texto": "Implantação do Protheus para mais de 300 usuários e o Logix adequado à reforma tributária de 2026."
+          },
+          {
+            "titulo": "Sistemas integrados ao ERP",
+            "texto": "Aplicações em React, Node.js, SQL Server e ADVPL que levam o ERP ao chão de fábrica."
+          },
+          {
+            "titulo": "IA aplicada, sem nuvem",
+            "texto": "RAG e tool calling com um modelo que roda na empresa, e pesquisa em segurança de RAG na Unicamp."
+          }
+        ]
+      },
+      "despedida": "Obrigado pela leitura,"
+    },
+    "trajetoria": {
+      "titulo": "Trajetória",
+      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026.",
+      "fatos": [
+        {
+          "valor": "2 anos e 8 meses",
+          "texto": "de Alberflex, em quatro cargos"
+        },
+        {
+          "valor": "300+",
+          "texto": "usuários no Protheus que ajudei a implantar"
+        },
+        {
+          "valor": "5",
+          "texto": "módulos do Protheus configurados e validados"
+        }
+      ],
+      "itens": [
+        {
+          "periodo": "mai 2024 – jan 2025",
+          "cargo": "Aprendiz de TI",
+          "resumo": "Minha primeira experiência numa TI corporativa, em desenvolvimento, suporte e infraestrutura ao mesmo tempo.",
+          "feitos": [
+            "Sistemas de gestão interna em Java 8, Spring Boot e Java Swing, na arquitetura MVC.",
+            "Dados extraídos do Oracle para relatórios, e usuários e acessos no Active Directory.",
+            "Certificação AWS Certified Cloud Practitioner no mesmo período."
+          ]
+        },
+        {
+          "periodo": "fev 2025 – jul 2025",
+          "cargo": "Assistente de TI",
+          "resumo": "Cheguei no meio da implantação do TOTVS Protheus e aprendi como um ERP sustenta a operação de uma indústria.",
+          "feitos": [
+            "Levantamento de requisitos de faturamento, contratos, financeiro, field service e compras.",
+            "Aplicações internas e externas em Node.js, TypeScript e React.",
+            "SQL Server em produção: manutenção, migração e consultas."
+          ]
+        },
+        {
+          "periodo": "ago 2025 – out 2026",
+          "cargo": "Analista de TI Júnior",
+          "resumo": "Da implantação à sustentação dos ERPs TOTVS Protheus, Logix e RM, com foco em conformidade fiscal.",
+          "feitos": [
+            "Implantação do Protheus com a TOTVS Brasil, para mais de 300 usuários, em cinco módulos.",
+            "TOTVS Logix adequado à reforma tributária de 2026, sem parar o faturamento.",
+            "Migração do Oracle para o SQL Server, com correções em larga escala no cadastro de produtos.",
+            "Relatórios no TOTVS SmartView e sustentação do RM e do SIGATAF, com o eSocial em dia."
+          ]
+        },
+        {
+          "periodo": "out 2026 – dez 2026",
+          "cargo": "Analista de TI Pleno",
+          "resumo": "Sistemas, IA aplicada e customização do Protheus para a fábrica e para a TI.",
+          "feitos": [
+            "Gerenciador de Etiquetas, em validação na fábrica.",
+            "Assistente de IA com RAG e aplicação de tool calling, com o Qwen3:4B rodando localmente.",
+            "Customizações em ADVPL para ordens de produção e para o OMS."
+          ]
+        }
+      ]
+    },
+    "formacao": {
+      "titulo": "Formação, pesquisa e comunidade",
+      "formacao": "Formação",
+      "escolas": [
+        {
+          "logo": "img/logos/unicamp.png",
+          "nome": "Unicamp, Instituto de Computação",
+          "curso": "Aluno especial na pós-graduação: Tópicos em Aprendizado de Máquina, em inglês, com pesquisa em segurança de sistemas RAG",
+          "periodo": "ago – dez 2026"
+        },
+        {
+          "logo": "img/logos/pporto.png",
+          "nome": "Instituto Politécnico do Porto, Portugal",
+          "curso": "Extensão internacional em Inteligência Artificial: Tecnologias e Oportunidades, no ISEP",
+          "periodo": "jul 2026"
+        },
+        {
+          "logo": "img/logos/fiap.svg",
+          "nome": "FIAP",
+          "curso": "Pós-graduação em Desenvolvimento Full Stack",
+          "periodo": "jun 2025 – abr 2026"
+        },
+        {
+          "logo": "img/logos/fatec-sorocaba.png",
+          "nome": "FATEC Sorocaba",
+          "curso": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+          "periodo": "jun 2021 – jun 2024"
+        }
+      ],
+      "porto": {
+        "titulo": "No Porto",
+        "texto": "No ISEP, estudei inteligência artificial lado a lado com doutores e pesquisadores da área. Foi ali que passei a ver a IA menos como ferramenta pronta e mais como ciência, com método e evidências, e foi o ponto de partida para a pesquisa na Unicamp.",
+        "legenda": "Campus do ISEP, Politécnico do Porto"
+      },
+      "certificacoes": "Certificações",
+      "certs": [
+        {
+          "logo": "img/logos/aws-ccp.png",
+          "nome": "AWS Certified Cloud Practitioner",
+          "det": "CLF-C02, desde set/2024"
+        },
+        {
+          "logo": "img/logos/cambly.png",
+          "nome": "Inglês na Cambly",
+          "det": "Aulas de conversação com professores nativos"
+        }
+      ],
+      "idiomas": "Idiomas",
+      "linguas": [
+        [
+          "Português",
+          "nativo"
+        ],
+        [
+          "Inglês",
+          "profissional"
+        ],
+        [
+          "Espanhol",
+          "limitado"
+        ]
+      ],
+      "comunidade": "Comunidade",
+      "eventos": [
+        {
+          "quando": "set/2026, 1 dia",
+          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
+          "onde": "Semana da Tecnologia, FATEC Sorocaba"
+        },
+        {
+          "quando": "out/2024, 3 dias",
+          "titulo": "Curso voluntário “React e TypeScript”",
+          "onde": "31ª Semana da Tecnologia, FATEC Sorocaba"
+        },
+        {
+          "quando": "domingos e quartas",
+          "titulo": "Canal Gustavo Rocha no YouTube",
+          "onde": "ERP, bancos de dados, desenvolvimento e IA na prática",
+          "numeros": "{total} visualizações desde jan/2026: {videos} vídeos, com {vv}, e {shorts} Shorts, com {sv}. Números de {data}."
+        }
+      ]
+    },
+    "projetos": {
+      "titulo": "Projetos em animação",
+      "intro": "Do chão de fábrica à pesquisa em IA. Cada projeto tem uma animação que mostra como ele funciona: clique na imagem para assistir ou aponte a câmera do celular para o código.",
+      "ver": "Assistir à animação",
+      "duracao": "GIF de {s} segundos"
+    },
+    "fechamento": {
+      "titulo": "Vamos conversar",
+      "texto": "Se a sua equipe precisa de alguém que conheça o ERP por dentro e saiba construir em volta dele, com sistemas e IA aplicada, me chame. Em 30 minutos mostro os projetos e como eles foram feitos. O caminho mais rápido é uma mensagem no LinkedIn.",
+      "site": "Site com todas as animações",
+      "outros": "Esta carta também está disponível em"
+    }
+  },
+  "pt-PT": {
+    "arquivo": "carta-de-apresentacao-gustavo-rocha-pt.pdf",
+    "tituloPdf": "Carta de apresentação de Gustavo Rocha Maia",
+    "rotulo": "Carta de apresentação",
+    "data": "Sorocaba, dezembro de 2026",
+    "nome": "Gustavo Rocha Maia",
+    "cargo": "Analista de TI Intermédio, Full Stack, ERP TOTVS e IA aplicada",
+    "chamada": "Ajudei a pôr o TOTVS Protheus em produção para mais de 300 utilizadores. Depois, criei sistemas e IA para a fábrica e para a TI.",
+    "pagina": "{n} de {t}",
+    "carta": {
+      "destinatario": "À equipa de recrutamento",
+      "saudacao": "Olá,",
+      "paragrafos": [
+        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma fábrica de mobiliário que entrega para todo o Brasil, ajudei a pôr o TOTVS Protheus em produção para mais de 300 utilizadores e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI.",
+        "A minha relação com a tecnologia começou cedo, dos microcontroladores ao desenvolvimento de software. Entrei como Aprendiz de TI em maio de 2024, a dar apoio aos utilizadores, a manter sistemas em Java e a extrair dados do Oracle. Como Assistente, cheguei a meio da implementação do Protheus e acompanhei o projeto até à entrada em produção, conduzida com a TOTVS Brasil: do levantamento de requisitos com os key users à configuração e validação dos módulos de Faturação, Financeiro, Compras, Configurador e Gestão de Contratos.",
+        "Como Analista Júnior, migrei os dados do ERP antigo, em Oracle, para o Protheus, em SQL Server, e todos os clientes chegaram com o vendedor preenchido. Também adaptei o TOTVS Logix à reforma tributária de 2026, sem parar a faturação. Como Analista Intermédio, passei a criar sistemas para a fábrica e para a TI. O Gestor de Etiquetas, em validação na fábrica, confere cada volume em três pontos de leitura e bloqueia a carga quando aparece um volume de outra encomenda. O Assistente de IA da equipa de TI responde com os procedimentos internos através de RAG e de um modelo que corre num servidor da empresa, sem nuvem, e já é usado por toda a equipa de TI.",
+        "Em paralelo, estudei inteligência artificial no ISEP, do Politécnico do Porto, e hoje sou aluno especial no Instituto de Computação da Unicamp, onde investigo a segurança de sistemas RAG. Também volto à FATEC Sorocaba para dar palestras e cursos aos alunos e mantenho um canal no YouTube sobre TI na prática, que já soma {total} visualizações desde janeiro de 2026, com {videos} vídeos e {shorts} Shorts.",
+        "Nas páginas seguintes estão o meu percurso e os meus projetos, cada um com uma animação que mostra como funciona: basta clicar na imagem. Se o meu perfil fizer sentido para a sua equipa, posso apresentar qualquer um deles numa conversa de 30 minutos. O caminho mais rápido é uma mensagem no LinkedIn."
+      ],
+      "oferta": {
+        "titulo": "O que levo para a sua equipa",
+        "itens": [
+          {
+            "titulo": "ERP TOTVS em produção",
+            "texto": "Implementação do Protheus para mais de 300 utilizadores e o Logix adaptado à reforma tributária de 2026."
+          },
+          {
+            "titulo": "Sistemas integrados no ERP",
+            "texto": "Aplicações em React, Node.js, SQL Server e ADVPL que levam o ERP ao chão de fábrica."
+          },
+          {
+            "titulo": "IA aplicada, sem nuvem",
+            "texto": "RAG e tool calling com um modelo que corre na empresa, e investigação em segurança de RAG na Unicamp."
+          }
+        ]
+      },
+      "despedida": "Obrigado pela leitura,"
+    },
+    "trajetoria": {
+      "titulo": "Percurso",
+      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026.",
+      "fatos": [
+        {
+          "valor": "2 anos e 8 meses",
+          "texto": "de Alberflex, em quatro cargos"
+        },
+        {
+          "valor": "300+",
+          "texto": "utilizadores no Protheus que ajudei a implementar"
+        },
+        {
+          "valor": "5",
+          "texto": "módulos do Protheus configurados e validados"
+        }
+      ],
+      "itens": [
+        {
+          "periodo": "mai 2024 – jan 2025",
+          "cargo": "Aprendiz de TI",
+          "resumo": "A minha primeira experiência numa TI empresarial, em desenvolvimento, suporte e infraestrutura ao mesmo tempo.",
+          "feitos": [
+            "Sistemas de gestão interna em Java 8, Spring Boot e Java Swing, na arquitetura MVC.",
+            "Dados extraídos do Oracle para relatórios, e utilizadores e acessos no Active Directory.",
+            "Certificação AWS Certified Cloud Practitioner no mesmo período."
+          ]
+        },
+        {
+          "periodo": "fev 2025 – jul 2025",
+          "cargo": "Assistente de TI",
+          "resumo": "Cheguei a meio da implementação do TOTVS Protheus e aprendi como um ERP sustenta a operação de uma indústria.",
+          "feitos": [
+            "Levantamento de requisitos de faturação, contratos, financeiro, field service e compras.",
+            "Aplicações internas e externas em Node.js, TypeScript e React.",
+            "SQL Server em produção: manutenção, migração e consultas."
+          ]
+        },
+        {
+          "periodo": "ago 2025 – out 2026",
+          "cargo": "Analista de TI Júnior",
+          "resumo": "Da implementação à manutenção dos ERP TOTVS Protheus, Logix e RM, com foco na conformidade fiscal.",
+          "feitos": [
+            "Implementação do Protheus com a TOTVS Brasil, para mais de 300 utilizadores, em cinco módulos.",
+            "TOTVS Logix adaptado à reforma tributária de 2026, sem parar a faturação.",
+            "Migração do Oracle para o SQL Server, com correções em larga escala no registo de produtos.",
+            "Relatórios no TOTVS SmartView e manutenção do RM e do SIGATAF, com o eSocial em dia."
+          ]
+        },
+        {
+          "periodo": "out 2026 – dez 2026",
+          "cargo": "Analista de TI Intermédio",
+          "resumo": "Sistemas, IA aplicada e personalização do Protheus para a fábrica e para a TI.",
+          "feitos": [
+            "Gestor de Etiquetas, em validação na fábrica.",
+            "Assistente de IA com RAG e aplicação de tool calling, com o Qwen3:4B a correr localmente.",
+            "Personalizações em ADVPL para ordens de produção e para o OMS."
+          ]
+        }
+      ]
+    },
+    "formacao": {
+      "titulo": "Formação, investigação e comunidade",
+      "formacao": "Formação",
+      "escolas": [
+        {
+          "logo": "img/logos/unicamp.png",
+          "nome": "Unicamp, Instituto de Computação",
+          "curso": "Aluno especial na pós-graduação: Tópicos em Aprendizagem Automática, em inglês, com investigação em segurança de sistemas RAG",
+          "periodo": "ago – dez 2026"
+        },
+        {
+          "logo": "img/logos/pporto.png",
+          "nome": "Instituto Politécnico do Porto, Portugal",
+          "curso": "Curso internacional em Inteligência Artificial: Tecnologias e Oportunidades, no ISEP",
+          "periodo": "jul 2026"
+        },
+        {
+          "logo": "img/logos/fiap.svg",
+          "nome": "FIAP",
+          "curso": "Pós-graduação em Desenvolvimento Full Stack",
+          "periodo": "jun 2025 – abr 2026"
+        },
+        {
+          "logo": "img/logos/fatec-sorocaba.png",
+          "nome": "FATEC Sorocaba",
+          "curso": "Curso superior de tecnologia em Análise e Desenvolvimento de Sistemas",
+          "periodo": "jun 2021 – jun 2024"
+        }
+      ],
+      "porto": {
+        "titulo": "No Porto",
+        "texto": "No ISEP, estudei inteligência artificial lado a lado com doutorados e investigadores da área. Foi aí que passei a ver a IA menos como ferramenta pronta e mais como ciência, com método e evidências, e foi o ponto de partida para a investigação na Unicamp.",
+        "legenda": "Campus do ISEP, Politécnico do Porto"
+      },
+      "certificacoes": "Certificações",
+      "certs": [
+        {
+          "logo": "img/logos/aws-ccp.png",
+          "nome": "AWS Certified Cloud Practitioner",
+          "det": "CLF-C02, desde set/2024"
+        },
+        {
+          "logo": "img/logos/cambly.png",
+          "nome": "Inglês na Cambly",
+          "det": "Aulas de conversação com professores nativos"
+        }
+      ],
+      "idiomas": "Línguas",
+      "linguas": [
+        [
+          "Português",
+          "nativo"
+        ],
+        [
+          "Inglês",
+          "profissional"
+        ],
+        [
+          "Espanhol",
+          "limitado"
+        ]
+      ],
+      "comunidade": "Comunidade",
+      "eventos": [
+        {
+          "quando": "set/2026, 1 dia",
+          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
+          "onde": "Semana da Tecnologia, FATEC Sorocaba"
+        },
+        {
+          "quando": "out/2024, 3 dias",
+          "titulo": "Curso voluntário “React e TypeScript”",
+          "onde": "31.ª Semana da Tecnologia, FATEC Sorocaba"
+        },
+        {
+          "quando": "domingos e quartas-feiras",
+          "titulo": "Canal Gustavo Rocha no YouTube",
+          "onde": "ERP, bases de dados, desenvolvimento e IA na prática",
+          "numeros": "{total} visualizações desde jan/2026: {videos} vídeos, com {vv}, e {shorts} Shorts, com {sv}. Números de {data}."
+        }
+      ]
+    },
+    "projetos": {
+      "titulo": "Projetos em animação",
+      "intro": "Do chão de fábrica à investigação em IA. Cada projeto tem uma animação que mostra como funciona: clique na imagem para a ver ou aponte a câmara do telemóvel para o código.",
+      "ver": "Ver a animação",
+      "duracao": "GIF de {s} segundos"
+    },
+    "fechamento": {
+      "titulo": "Vamos conversar",
+      "texto": "Se a sua equipa precisa de alguém que conheça o ERP por dentro e saiba construir à volta dele, com sistemas e IA aplicada, fale comigo. Em 30 minutos mostro os projetos e como foram feitos. O caminho mais rápido é uma mensagem no LinkedIn.",
+      "site": "Site com todas as animações",
+      "outros": "Esta carta também está disponível em"
+    }
+  },
+  "es": {
+    "arquivo": "carta-de-presentacion-gustavo-rocha.pdf",
+    "tituloPdf": "Carta de presentación de Gustavo Rocha Maia",
+    "rotulo": "Carta de presentación",
+    "data": "Sorocaba (Brasil), diciembre de 2026",
+    "nome": "Gustavo Rocha Maia",
+    "cargo": "Analista de TI Semi Senior, Full Stack, ERP TOTVS e IA aplicada",
+    "chamada": "Ayudé a poner TOTVS Protheus en producción para más de 300 usuarios. Después, creé sistemas e IA para la fábrica y para TI.",
+    "pagina": "{n} de {t}",
+    "carta": {
+      "destinatario": "Al equipo de selección",
+      "saudacao": "Hola:",
+      "paragrafos": [
+        "Soy analista de TI y trabajo en el punto donde el ERP se encuentra con el desarrollo. En dos años y ocho meses en Alberflex, una fábrica de muebles que entrega en todo Brasil, ayudé a poner TOTVS Protheus en producción para más de 300 usuarios y empecé a crear sistemas e inteligencia artificial aplicada para la fábrica y para TI.",
+        "Mi relación con la tecnología empezó temprano, de los microcontroladores al desarrollo de software. Entré como Aprendiz de TI en mayo de 2024, dando soporte a usuarios, manteniendo sistemas en Java y extrayendo datos de Oracle. Como Asistente, llegué en medio de la implantación de Protheus y seguí en el proyecto hasta la puesta en producción, realizada junto con TOTVS Brasil: desde el levantamiento de requisitos con los key users hasta la configuración y validación de los módulos de Facturación, Finanzas, Compras, Configurador y Gestión de Contratos.",
+        "Como Analista Júnior, migré los datos del ERP heredado, en Oracle, a Protheus, en SQL Server, y todos los clientes llegaron con el vendedor asignado. También adapté TOTVS Logix a la reforma tributaria de 2026 sin detener la facturación. Como Analista Semi Senior, empecé a crear sistemas para la fábrica y para TI. El Gestor de Etiquetas, en validación en la fábrica, revisa cada bulto en tres puntos de lectura y bloquea la carga cuando aparece un bulto de otro pedido. El Asistente de IA de TI responde con los procedimientos internos usando RAG y un modelo que corre en un servidor de la empresa, sin nube, y ya lo usa todo el equipo de TI.",
+        "En paralelo, estudié inteligencia artificial en el ISEP, del Politécnico de Oporto, y hoy soy alumno especial en el Instituto de Computación de la Unicamp, donde investigo la seguridad de los sistemas RAG. También vuelvo a la FATEC Sorocaba para dar charlas y cursos a los alumnos y mantengo un canal de YouTube sobre TI en la práctica, que ya suma {total} visualizaciones desde enero de 2026, con {videos} videos y {shorts} Shorts.",
+        "En las próximas páginas están mi trayectoria y mis proyectos, cada uno con una animación que muestra cómo funciona: basta con hacer clic en la imagen. Si mi perfil encaja con su equipo, puedo presentarle cualquiera de ellos en una conversación de 30 minutos. El camino más rápido es un mensaje por LinkedIn."
+      ],
+      "oferta": {
+        "titulo": "Lo que aporto a su equipo",
+        "itens": [
+          {
+            "titulo": "ERP TOTVS en producción",
+            "texto": "Implantación de Protheus para más de 300 usuarios y Logix adaptado a la reforma tributaria de 2026."
+          },
+          {
+            "titulo": "Sistemas integrados al ERP",
+            "texto": "Aplicaciones en React, Node.js, SQL Server y ADVPL que llevan el ERP a la planta."
+          },
+          {
+            "titulo": "IA aplicada, sin nube",
+            "texto": "RAG y tool calling con un modelo que corre en la empresa, e investigación en seguridad de RAG en la Unicamp."
+          }
+        ]
+      },
+      "despedida": "Gracias por su tiempo,"
+    },
+    "trajetoria": {
+      "titulo": "Trayectoria",
+      "sub": "Alberflex, Sorocaba (SP, Brasil), de mayo de 2024 a diciembre de 2026.",
+      "fatos": [
+        {
+          "valor": "2 años y 8 meses",
+          "texto": "en Alberflex, en cuatro cargos"
+        },
+        {
+          "valor": "300+",
+          "texto": "usuarios en el Protheus que ayudé a implantar"
+        },
+        {
+          "valor": "5",
+          "texto": "módulos de Protheus configurados y validados"
+        }
+      ],
+      "itens": [
+        {
+          "periodo": "may 2024 – ene 2025",
+          "cargo": "Aprendiz de TI",
+          "resumo": "Mi primera experiencia en una TI corporativa, en desarrollo, soporte e infraestructura al mismo tiempo.",
+          "feitos": [
+            "Sistemas de gestión interna en Java 8, Spring Boot y Java Swing, con arquitectura MVC.",
+            "Datos extraídos de Oracle para informes, y usuarios y accesos en Active Directory.",
+            "Certificación AWS Certified Cloud Practitioner en el mismo periodo."
+          ]
+        },
+        {
+          "periodo": "feb 2025 – jul 2025",
+          "cargo": "Asistente de TI",
+          "resumo": "Llegué en medio de la implantación de TOTVS Protheus y aprendí cómo un ERP sostiene la operación de una industria.",
+          "feitos": [
+            "Levantamiento de requisitos de facturación, contratos, finanzas, field service y compras.",
+            "Aplicaciones internas y externas en Node.js, TypeScript y React.",
+            "SQL Server en producción: mantenimiento, migración y consultas."
+          ]
+        },
+        {
+          "periodo": "ago 2025 – oct 2026",
+          "cargo": "Analista de TI Júnior",
+          "resumo": "De la implantación al soporte de los ERP TOTVS Protheus, Logix y RM, con foco en el cumplimiento fiscal.",
+          "feitos": [
+            "Implantación de Protheus con TOTVS Brasil, para más de 300 usuarios, en cinco módulos.",
+            "TOTVS Logix adaptado a la reforma tributaria de 2026, sin detener la facturación.",
+            "Migración de Oracle a SQL Server, con correcciones a gran escala en el maestro de productos.",
+            "Informes en TOTVS SmartView y soporte de RM y SIGATAF, con el eSocial al día."
+          ]
+        },
+        {
+          "periodo": "oct 2026 – dic 2026",
+          "cargo": "Analista de TI Semi Senior",
+          "resumo": "Sistemas, IA aplicada y personalización de Protheus para la fábrica y para TI.",
+          "feitos": [
+            "Gestor de Etiquetas, en validación en la fábrica.",
+            "Asistente de IA con RAG y aplicación de tool calling, con Qwen3:4B corriendo localmente.",
+            "Personalizaciones en ADVPL para órdenes de producción y para el OMS."
+          ]
+        }
+      ]
+    },
+    "formacao": {
+      "titulo": "Formación, investigación y comunidad",
+      "formacao": "Formación",
+      "escolas": [
+        {
+          "logo": "img/logos/unicamp.png",
+          "nome": "Unicamp, Instituto de Computación",
+          "curso": "Alumno especial de posgrado: Tópicos en Aprendizaje Automático, en inglés, con investigación en seguridad de sistemas RAG",
+          "periodo": "ago – dic 2026"
+        },
+        {
+          "logo": "img/logos/pporto.png",
+          "nome": "Instituto Politécnico de Oporto, Portugal",
+          "curso": "Curso internacional en Inteligencia Artificial: Tecnologías y Oportunidades, en el ISEP",
+          "periodo": "jul 2026"
+        },
+        {
+          "logo": "img/logos/fiap.svg",
+          "nome": "FIAP",
+          "curso": "Posgrado en Desarrollo Full Stack",
+          "periodo": "jun 2025 – abr 2026"
+        },
+        {
+          "logo": "img/logos/fatec-sorocaba.png",
+          "nome": "FATEC Sorocaba",
+          "curso": "Tecnólogo en Análisis y Desarrollo de Sistemas",
+          "periodo": "jun 2021 – jun 2024"
+        }
+      ],
+      "porto": {
+        "titulo": "En Oporto",
+        "texto": "En el ISEP estudié inteligencia artificial junto a doctores e investigadores del área. Allí empecé a ver la IA menos como una herramienta lista y más como ciencia, con método y evidencias, y fue el punto de partida de mi investigación en la Unicamp.",
+        "legenda": "Campus del ISEP, Politécnico de Oporto"
+      },
+      "certificacoes": "Certificaciones",
+      "certs": [
+        {
+          "logo": "img/logos/aws-ccp.png",
+          "nome": "AWS Certified Cloud Practitioner",
+          "det": "CLF-C02, desde sep/2024"
+        },
+        {
+          "logo": "img/logos/cambly.png",
+          "nome": "Inglés en Cambly",
+          "det": "Clases de conversación con profesores nativos"
+        }
+      ],
+      "idiomas": "Idiomas",
+      "linguas": [
+        [
+          "Portugués",
+          "nativo"
+        ],
+        [
+          "Inglés",
+          "profesional"
+        ],
+        [
+          "Español",
+          "limitado"
+        ]
+      ],
+      "comunidade": "Comunidad",
+      "eventos": [
+        {
+          "quando": "sep/2026, 1 día",
+          "titulo": "Charla “Cómo conseguir la primera pasantía en la era de la IA”",
+          "onde": "Semana de la Tecnología, FATEC Sorocaba"
+        },
+        {
+          "quando": "oct/2024, 3 días",
+          "titulo": "Curso voluntario “React y TypeScript”",
+          "onde": "31.ª Semana de la Tecnología, FATEC Sorocaba"
+        },
+        {
+          "quando": "domingos y miércoles",
+          "titulo": "Canal Gustavo Rocha en YouTube",
+          "onde": "ERP, bases de datos, desarrollo e IA en la práctica",
+          "numeros": "{total} visualizaciones desde ene/2026: {videos} videos, con {vv}, y {shorts} Shorts, con {sv}. Datos del {data}."
+        }
+      ]
+    },
+    "projetos": {
+      "titulo": "Proyectos en animación",
+      "intro": "De la planta a la investigación en IA. Cada proyecto tiene una animación que muestra cómo funciona: haga clic en la imagen para verla o apunte la cámara del móvil al código.",
+      "ver": "Ver la animación",
+      "duracao": "GIF de {s} segundos"
+    },
+    "fechamento": {
+      "titulo": "Conversemos",
+      "texto": "Si su equipo necesita a alguien que conozca el ERP por dentro y sepa construir a su alrededor, con sistemas e IA aplicada, escríbame. En 30 minutos le muestro los proyectos y cómo los hice. El camino más rápido es un mensaje por LinkedIn.",
+      "site": "Sitio con todas las animaciones",
+      "outros": "Esta carta también está disponible en"
+    }
+  },
+  "en": {
+    "arquivo": "cover-letter-gustavo-rocha.pdf",
+    "tituloPdf": "Cover letter, Gustavo Rocha Maia",
+    "rotulo": "Cover letter",
+    "data": "Sorocaba, Brazil, December 2026",
+    "nome": "Gustavo Rocha Maia",
+    "cargo": "Mid-level IT Analyst, Full Stack, TOTVS ERP and applied AI",
+    "chamada": "I helped take TOTVS Protheus live for more than 300 users. Then I built systems and AI for the factory and for IT.",
+    "pagina": "{n} of {t}",
+    "carta": {
+      "destinatario": "To the hiring team",
+      "saudacao": "Hello,",
+      "paragrafos": [
+        "I am an IT analyst who works where the ERP meets software development. In two years and eight months at Alberflex, a furniture manufacturer that ships all over Brazil, I helped take TOTVS Protheus live for more than 300 users and went on to build systems and applied AI for the factory and for IT.",
+        "My relationship with technology started early, from microcontrollers to software development. I joined as an IT Apprentice in May 2024, supporting users, maintaining Java systems and pulling data from Oracle. As an IT Assistant, I arrived in the middle of the Protheus rollout and stayed on the project until go-live, run together with TOTVS Brasil: from gathering requirements with key users to configuring and validating the Billing, Finance, Purchasing, Configurator and Contract Management modules.",
+        "As a Junior Analyst, I migrated the data from the legacy ERP on Oracle to Protheus on SQL Server, and every customer arrived with a sales rep assigned. I also adapted TOTVS Logix to Brazil’s 2026 tax reform without stopping invoicing. As a Mid-level Analyst, I started building systems for the factory and for IT. The Label Manager, now being validated at the factory, checks every package at three scan points and blocks the load when a package from another order shows up. The IT team AI assistant answers with the team’s internal procedures using RAG and a model that runs on a company server, with no cloud, and the whole IT team already uses it.",
+        "Alongside work, I studied artificial intelligence at ISEP, part of the Polytechnic of Porto in Portugal, and I am now a special student at Unicamp’s Institute of Computing, where I research the security of RAG systems. I also go back to FATEC Sorocaba to give talks and courses to students, and I run a YouTube channel about hands-on IT, with {total} views since January 2026 across {videos} videos and {shorts} Shorts.",
+        "The next pages cover my career and my projects, each with an animation that shows how it works: just click the image. If my profile fits your team, I can walk you through any of them in a 30-minute call. The quickest way to reach me is a message on LinkedIn."
+      ],
+      "oferta": {
+        "titulo": "What I bring to your team",
+        "itens": [
+          {
+            "titulo": "TOTVS ERP in production",
+            "texto": "Protheus rollout for more than 300 users, and Logix adapted to the 2026 tax reform."
+          },
+          {
+            "titulo": "Systems built around the ERP",
+            "texto": "React, Node.js, SQL Server and ADVPL applications that take the ERP to the shop floor."
+          },
+          {
+            "titulo": "Applied AI, no cloud",
+            "texto": "RAG and tool calling with a model that runs in-house, plus RAG security research at Unicamp."
+          }
+        ]
+      },
+      "despedida": "Thank you for reading,"
+    },
+    "trajetoria": {
+      "titulo": "Career",
+      "sub": "Alberflex, Sorocaba, Brazil, May 2024 to December 2026.",
+      "fatos": [
+        {
+          "valor": "2 years 8 months",
+          "texto": "at Alberflex, across four roles"
+        },
+        {
+          "valor": "300+",
+          "texto": "users on the Protheus ERP I helped roll out"
+        },
+        {
+          "valor": "5",
+          "texto": "Protheus modules configured and validated"
+        }
+      ],
+      "itens": [
+        {
+          "periodo": "May 2024 – Jan 2025",
+          "cargo": "IT Apprentice",
+          "resumo": "My first job in a corporate IT team, working on development, support and infrastructure at the same time.",
+          "feitos": [
+            "Internal management systems in Java 8, Spring Boot and Java Swing, following MVC.",
+            "Data pulled from Oracle for reports, and users and access in Active Directory.",
+            "AWS Certified Cloud Practitioner certification in the same period."
+          ]
+        },
+        {
+          "periodo": "Feb 2025 – Jul 2025",
+          "cargo": "IT Assistant",
+          "resumo": "I joined in the middle of the TOTVS Protheus rollout and learned how an ERP keeps a manufacturer running.",
+          "feitos": [
+            "Requirements for billing, contracts, finance, field service and purchasing.",
+            "Internal and external applications in Node.js, TypeScript and React.",
+            "SQL Server in production: maintenance, migration and queries."
+          ]
+        },
+        {
+          "periodo": "Aug 2025 – Oct 2026",
+          "cargo": "Junior IT Analyst",
+          "resumo": "From rollout to support of the TOTVS Protheus, Logix and RM ERPs, with a focus on tax compliance.",
+          "feitos": [
+            "Protheus rollout with TOTVS Brasil, for more than 300 users, across five modules.",
+            "TOTVS Logix adapted to the 2026 tax reform without stopping invoicing.",
+            "Migration from Oracle to SQL Server, with large-scale fixes to the product master data.",
+            "Reports in TOTVS SmartView and support for RM and SIGATAF, keeping eSocial filings up to date."
+          ]
+        },
+        {
+          "periodo": "Oct 2026 – Dec 2026",
+          "cargo": "Mid-level IT Analyst",
+          "resumo": "Systems, applied AI and Protheus customization for the factory and for IT.",
+          "feitos": [
+            "Label Manager, being validated at the factory.",
+            "RAG AI assistant and a tool calling application, both with Qwen3:4B running locally.",
+            "ADVPL customizations for production orders and for OMS."
+          ]
+        }
+      ]
+    },
+    "formacao": {
+      "titulo": "Education, research and community",
+      "formacao": "Education",
+      "escolas": [
+        {
+          "logo": "img/logos/unicamp.png",
+          "nome": "Unicamp, Institute of Computing",
+          "curso": "Special graduate student: Topics in Machine Learning, taught in English, with research on RAG system security",
+          "periodo": "Aug – Dec 2026"
+        },
+        {
+          "logo": "img/logos/pporto.png",
+          "nome": "Polytechnic Institute of Porto, Portugal",
+          "curso": "International course in Artificial Intelligence: Technologies and Opportunities, at ISEP",
+          "periodo": "Jul 2026"
+        },
+        {
+          "logo": "img/logos/fiap.svg",
+          "nome": "FIAP",
+          "curso": "Postgraduate degree in Full Stack Development",
+          "periodo": "Jun 2025 – Apr 2026"
+        },
+        {
+          "logo": "img/logos/fatec-sorocaba.png",
+          "nome": "FATEC Sorocaba",
+          "curso": "Associate degree in Systems Analysis and Development",
+          "periodo": "Jun 2021 – Jun 2024"
+        }
+      ],
+      "porto": {
+        "titulo": "In Porto",
+        "texto": "At ISEP I studied artificial intelligence side by side with PhDs and researchers in the field. That is where I started to see AI less as a ready-made tool and more as a science, with method and evidence, and it was the starting point for my research at Unicamp.",
+        "legenda": "ISEP campus, Polytechnic of Porto"
+      },
+      "certificacoes": "Certifications",
+      "certs": [
+        {
+          "logo": "img/logos/aws-ccp.png",
+          "nome": "AWS Certified Cloud Practitioner",
+          "det": "CLF-C02, since Sep 2024"
+        },
+        {
+          "logo": "img/logos/cambly.png",
+          "nome": "English at Cambly",
+          "det": "Conversation classes with native teachers"
+        }
+      ],
+      "idiomas": "Languages",
+      "linguas": [
+        [
+          "Portuguese",
+          "native"
+        ],
+        [
+          "English",
+          "professional"
+        ],
+        [
+          "Spanish",
+          "limited"
+        ]
+      ],
+      "comunidade": "Community",
+      "eventos": [
+        {
+          "quando": "Sep 2026, 1 day",
+          "titulo": "Talk “How to land your first internship in the age of AI”",
+          "onde": "Technology Week, FATEC Sorocaba"
+        },
+        {
+          "quando": "Oct 2024, 3 days",
+          "titulo": "Volunteer course “React and TypeScript”",
+          "onde": "31st Technology Week, FATEC Sorocaba"
+        },
+        {
+          "quando": "Sundays and Wednesdays",
+          "titulo": "Gustavo Rocha channel on YouTube",
+          "onde": "ERP, databases, development and AI in practice",
+          "numeros": "{total} views since Jan 2026: {videos} videos with {vv} and {shorts} Shorts with {sv}. Figures as of {data}."
+        }
+      ]
+    },
+    "projetos": {
+      "titulo": "Projects in animation",
+      "intro": "From the shop floor to AI research. Each project has an animation that shows how it works: click the image to watch it, or point your phone camera at the code.",
+      "ver": "Watch the animation",
+      "duracao": "{s}-second GIF"
+    },
+    "fechamento": {
+      "titulo": "Let’s talk",
+      "texto": "If your team needs someone who knows the ERP from the inside and can build around it, with systems and applied AI, get in touch. In 30 minutes I can show you the projects and how they were built. The quickest way is a message on LinkedIn.",
+      "site": "Site with all the animations",
+      "outros": "This letter is also available in"
+    }
+  },
+  "logoEmpresa": "img/logos/alberflex-a.png"
+}

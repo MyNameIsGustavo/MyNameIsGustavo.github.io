@@ -9,6 +9,13 @@ import { COR, AZ, P, vista, mat, matU, mesh, rbox, bloco, chao, rotulo, textura,
 export const CAMERA = { az: AZ, el: .42 };    // ~24°, mais baixa que nas outras cenas: o servidor ganha altura
 export const DURACAO = 18;
 export const FINAL = 17.0;                    // quadro mostrado com prefers-reduced-motion
+// início de cada capítulo e o quadro que o resume quando a animação está parada
+export const CAPITULOS = [
+  { inicio: 0, quadro: 2.6 },
+  { inicio: 4.7, quadro: 6.2 },
+  { inicio: 7.7, quadro: 10.3 },
+  { inicio: 12.4, quadro: 15.7 }
+];
 export const TIMELINE = [
   { inicio: 0.0, duracao: 1.5, acao: 'retira' },     // um documento sai da estante
   { inicio: 1.3, duracao: 1.7, acao: 'fatia' },      // passa pela máquina de indexação e sai em blocos de texto
@@ -358,7 +365,7 @@ export async function build({ textos, lang }) {
   // a resposta aparece em cima, à esquerda da tela; o balão da pergunta fica à direita, sobre o analista
   // no celular o balão ocupa o alto da tela, e a resposta vai para baixo do monitor
   const tResp = rotulo({ texto: T.resposta, tipo: 'ok' }); W.add(tResp);
-  const RESP = { alto: mon.position.clone().addScaledVector(DIREITA, -.75).setY(MA + MH + .2), baixo: mon.position.clone().addScaledVector(DIRH, .45).addScaledVector(DIREITA, -.5).setY(0) };
+  const RESP = { alto: mon.position.clone().addScaledVector(DIREITA, -.75).setY(MA + MH + .2), baixo: mon.position.clone().addScaledVector(DIRH, .45).addScaledVector(DIREITA, -.85).setY(0) };   // longe do botão do canto
   const ana = Worker({ variante: 'analista' }); ana.position.copy(at('analista'));
   const paraTela = at('monitor').sub(ana.position); ana.rotation.y = Math.atan2(paraTela.x, paraTela.z); W.add(ana);
   const tPerg = rotulo({ texto: T.pergunta, cls: 'balao', cx: .78 }); tPerg.position.copy(ana.position).setY(1.62); W.add(tPerg);
@@ -466,6 +473,10 @@ export async function build({ textos, lang }) {
 
   function update(t, p, palco) {
     const fim = 1 - ss(p.reinicio);
+    // no zoom só o chat fica com rótulo: os do resto da cena sairiam cortados na borda do palco
+    const z = ss(p.zoom) * (1 - ss(p.zoomSai)), longe = 1 - ss(z / .4);
+    const estreito = !!(palco && palco.estreito);
+    for (const r of [tEst, tIdx, tCofre, tSrv, tBusca, tBack]) r.op(longe);
 
     // documento: sai da pasta, voa até a máquina e entra deitado
     const pr = p.retira, pf = p.fatia;
@@ -541,7 +552,7 @@ export async function build({ textos, lang }) {
       c.aura.position.copy(c.m.position); c.aura.material.opacity = .3 * lit;
       c.aura.visible = lit > .01;
     });
-    tTrechos.op(ss(sub(ks, .9, 1)) * (kb > 0 ? 1 : 0) * fim);
+    tTrechos.op(ss(sub(ks, .9, 1)) * (kb > 0 ? 1 : 0) * fim * longe);
 
     // pergunta: desce do chat ao servidor e espera girando em volta do cérebro
     const pq = p.desce, pj = p.junta;
@@ -614,11 +625,9 @@ export async function build({ textos, lang }) {
     const chave = [estado.n, estado.cursor, estado.envia, estado.env, estado.espera, estado.fase, estado.passos.join(), estado.chips, estado.brilho].join('|');
     if (chave !== ultimo.chave) { ultimo.chave = chave; mon.tex.desenha(estado); }
     ana.pose(digitando ? .62 + .07 * Math.sin(t * 15) : .14, digitando ? .62 + .07 * Math.sin(t * 15 + 1.7) : .1);
-    const z = ss(p.zoom) * (1 - ss(p.zoomSai));
     tPerg.op(ss(sub(pd, 0, .12)) * fim * (1 - Math.min(1, z * 1.6)));   // sai da frente da tela durante o zoom
-    const estreito = !!(palco && palco.estreito);
     tResp.position.copy(estreito ? RESP.baixo : RESP.alto); tResp.center.set(.5, estreito ? 0 : 1);
-    tResp.op(ss(sub(p.responde, .55, .75)) * fim);
+    tResp.op(ss(sub(p.responde, .55, .75)) * fim * (estreito ? longe : 1));   // no celular o zoom o deixaria fora do quadro; as fontes já aparecem no chat
 
     // equipe ao fundo: balões de pergunta que aparecem e somem
     equipe.forEach((e, i) => {

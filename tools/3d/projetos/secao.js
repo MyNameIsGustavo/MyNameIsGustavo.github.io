@@ -30,6 +30,7 @@ export function lerEndereco(h) {
 
 export function init(sec, { lang = 'pt-BR', retag } = {}) {
   const lista = sec.querySelector('.pj-lista'), corpo = sec.querySelector('.pj-corpo');
+  const trilho = sec.querySelector('.pj-trilho'), mais = sec.querySelector('.pj-mais');
   const reduz = matchMedia('(prefers-reduced-motion: reduce)');
   const largo = matchMedia('(min-width: 1000px)');
   const cache = {};
@@ -61,7 +62,9 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
     const art = artDe(id);
     if (!art) return false;
     const tabs = [...lista.querySelectorAll('[role="tab"]')];
-    marca(tabs, tabs.find(t => t.dataset.p === id), foco);
+    const tab = tabs.find(t => t.dataset.p === id);
+    if (tab.classList.contains('pj-extra')) abreLista(true);
+    marca(tabs, tab, foco);
     for (const a of corpo.querySelectorAll('.pj-proj')) a.classList.toggle('on', a === art);
     if (aba) escolheAba(art, aba);
     else atualiza();
@@ -95,6 +98,7 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
   sec.addEventListener('click', e => {
     const tab = e.target.closest('[role="tab"]');
     if (tab && sec.contains(tab)) { ativa(tab, false); return; }
+    if (e.target.closest('.pj-mais')) { abreLista(!lista.classList.contains('aberta'), true); return; }
     const play = e.target.closest('.ap-play');
     if (play) { alterna(); return; }
     const cap = e.target.closest('.pj-caps button');
@@ -106,7 +110,8 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
     const tab = e.target.closest && e.target.closest('[role="tab"]');
     if (!tab || e.altKey || e.ctrlKey || e.metaKey) return;
     const grupo = tab.parentElement;
-    const tabs = [...grupo.querySelectorAll(':scope > [role="tab"]')];
+    // os projetos atrás do Ver mais, ainda fechado, ficam fora da volta
+    const tabs = [...grupo.querySelectorAll(':scope > [role="tab"]')].filter(t => t === tab || t.getClientRects().length);
     const v = grupo.getAttribute('aria-orientation') === 'vertical';
     const i = tabs.indexOf(tab), n = tabs.length;
     const j = { [v ? 'ArrowDown' : 'ArrowRight']: (i + 1) % n, [v ? 'ArrowUp' : 'ArrowLeft']: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key];
@@ -196,8 +201,7 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
   // capítulo da animação: o botão marcado e a legenda acompanham o tempo da cena
   function marcaCap(art, i) {
     art.querySelectorAll('.pj-caps button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
-    const leg = art.querySelector('.pj-leg'), p = T && dado(T, art.dataset.p);
-    if (leg && p) leg.textContent = legenda(p, i);
+    art.querySelectorAll('.pj-leg-c').forEach((s, k) => s.classList.toggle('on', k === i));
   }
 
   function sincroniza(tk, t) {
@@ -264,7 +268,12 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
     sec.querySelector('#pj-title').textContent = tx.secao.titulo;
     sec.querySelector('.pj-lede').innerHTML = rico(tx.secao.lede);
     lista.setAttribute('aria-label', tx.secao.titulo);
-    lista.innerHTML = tx.projetos.map(p => abaProjeto(p, ui, p.id === sel)).join('');
+    lista.innerHTML = tx.projetos.map((p, i) => abaProjeto(p, ui, p.id === sel, i >= tx.limite)).join('');
+    if (mais) {
+      mais.dataset.mais = ui.mais.replace('{n}', Math.max(0, tx.projetos.length - tx.limite));
+      mais.dataset.menos = ui.menos;
+      textoMais();
+    }
 
     // a cena montada continua viva: o palco dela passa para o painel novo
     const vivo = ativo && ativo.el;
@@ -281,6 +290,7 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
     }
     if (retag) retag();
     mostraChip();
+    agendaTrilho();
 
     if (focoId && document.getElementById(focoId)) document.getElementById(focoId).focus();
     else if (focoPlay && ativo) ativo.el.parentElement.querySelector('.ap-play').focus();
@@ -316,8 +326,75 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
     const t = lista.querySelector('[aria-selected="true"]');
     if (!t) return;
     const a = t.offsetLeft, b = a + t.offsetWidth;   // a lista é position: relative
-    if (a < lista.scrollLeft || b > lista.scrollLeft + lista.clientWidth) lista.scrollLeft = Math.max(0, a - 16);
+    const borda = parseFloat(getComputedStyle(lista).scrollPaddingLeft) || 16;
+    if (a < lista.scrollLeft + borda || b > lista.scrollLeft + lista.clientWidth - borda) {
+      const x = Math.max(0, a - borda);
+      if (reduz.matches || !lista.scrollTo) lista.scrollLeft = x;
+      else lista.scrollTo({ left: x, behavior: 'smooth' });
+    }
   }
+
+  // ---------- Ver mais projetos (computador) ----------
+  function textoMais() {
+    if (!mais) return;
+    const aberta = lista.classList.contains('aberta');
+    mais.textContent = aberta ? mais.dataset.menos : mais.dataset.mais;
+    mais.setAttribute('aria-expanded', String(aberta));
+  }
+
+  function abreLista(abre, foco) {
+    if (!mais || abre === lista.classList.contains('aberta')) return;
+    // ao fechar, o projeto aberto continua na lista mesmo se for um dos escondidos (ver o CSS)
+    lista.classList.toggle('aberta', abre);
+    textoMais();
+    if (abre && foco) { const t = lista.querySelector('.pj-extra'); if (t) t.focus(); }
+  }
+
+  // ---------- carrossel (abaixo de 1000 px) ----------
+  // a lista rola de lado com o dedo; com o mouse, dá para arrastar. As bordas esmaecem do lado
+  // em que ainda há projetos, e o trilho embaixo mostra a posição
+  let quadroTrilho = 0;
+  function trilhoAgora() {
+    quadroTrilho = 0;
+    const max = lista.scrollWidth - lista.clientWidth, x = lista.scrollLeft;
+    lista.classList.toggle('ini', x <= 1);
+    lista.classList.toggle('fim', x >= max - 1);
+    if (!trilho) return;
+    trilho.classList.toggle('cabe', largo.matches || max <= 1);
+    trilho.style.setProperty('--tam', (Math.min(1, lista.clientWidth / Math.max(1, lista.scrollWidth)) * 100).toFixed(2) + '%');
+    trilho.style.setProperty('--pos', (max > 1 ? Math.min(1, Math.max(0, x / max)) : 0).toFixed(4));
+  }
+  const agendaTrilho = () => { if (!quadroTrilho) quadroTrilho = requestAnimationFrame(trilhoAgora); };
+  lista.addEventListener('scroll', agendaTrilho, { passive: true });
+  addEventListener('resize', agendaTrilho);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(agendaTrilho);
+
+  let arrasto = null, semClique = false;
+  lista.addEventListener('pointerdown', e => {
+    if (largo.matches || e.pointerType !== 'mouse' || e.button !== 0) return;
+    arrasto = { x: e.clientX, s: lista.scrollLeft, id: e.pointerId, moveu: false };
+  });
+  lista.addEventListener('pointermove', e => {
+    if (!arrasto || e.pointerId !== arrasto.id) return;
+    const dx = e.clientX - arrasto.x;
+    if (!arrasto.moveu) {
+      if (Math.abs(dx) < 6) return;
+      arrasto.moveu = true;
+      lista.classList.add('arrasta');
+      try { lista.setPointerCapture(e.pointerId); } catch (err) { /* o ponteiro já saiu */ }
+    }
+    lista.scrollLeft = arrasto.s - dx;
+  });
+  const solta = e => {
+    if (!arrasto || (e && e.pointerId !== arrasto.id)) return;
+    if (arrasto.moveu) { lista.classList.remove('arrasta'); semClique = true; setTimeout(() => { semClique = false; }, 0); }
+    arrasto = null;
+  };
+  lista.addEventListener('pointerup', solta);
+  lista.addEventListener('pointercancel', solta);
+  lista.addEventListener('lostpointercapture', solta);
+  // soltar depois de arrastar não escolhe o projeto que estava embaixo do mouse
+  lista.addEventListener('click', e => { if (semClique) { e.stopPropagation(); e.preventDefault(); } }, true);
 
   function segue(rolar) {
     const d = lerEndereco(location.hash);
@@ -331,7 +408,8 @@ export function init(sec, { lang = 'pt-BR', retag } = {}) {
   addEventListener('hashchange', () => segue(true));
 
   orienta();
-  if (largo.addEventListener) largo.addEventListener('change', orienta);
+  if (largo.addEventListener) largo.addEventListener('change', () => { orienta(); agendaTrilho(); });
+  agendaTrilho();
 
   // português: o HTML já está certo; os textos carregam com a primeira cena ou na troca de idioma
   if (lang !== 'pt-BR' && IDIOMAS[lang]) idioma(lang);

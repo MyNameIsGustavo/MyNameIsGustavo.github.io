@@ -10,6 +10,13 @@ import { COR, AZ, EL, P, vista, mat, matU, mesh, rbox, chao, rotulo, textura, li
 export const CAMERA = { az: AZ, el: EL };
 export const DURACAO = 18;
 export const FINAL = 17.0;                    // quadro mostrado com prefers-reduced-motion
+// início de cada capítulo e o quadro que o resume quando a animação está parada
+export const CAPITULOS = [
+  { inicio: 0, quadro: 2 },
+  { inicio: 4.2, quadro: 9.4 },
+  { inicio: 9.7, quadro: 12.6 },
+  { inicio: 13.1, quadro: 17 }
+];
 export const TIMELINE = [
   { inicio: 0.2, duracao: 2.0, acao: 'digita' },      // o analista digita a pergunta no terminal
   { inicio: 2.3, duracao: 0.9, acao: 'condensa' },    // as letras se juntam numa esfera de luz

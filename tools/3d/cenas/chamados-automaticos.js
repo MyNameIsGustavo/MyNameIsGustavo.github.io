@@ -8,6 +8,13 @@ import { COR, AZ, EL, P, vista, mat, matU, mesh, rbox, bloco, chao, rotulo, text
 
 export const DURACAO = 18;
 export const FINAL = 15.6;            // quadro mostrado com prefers-reduced-motion
+// início de cada capítulo e o quadro que o resume quando a animação está parada
+export const CAPITULOS = [
+  { inicio: 0, quadro: 2.6 },
+  { inicio: 3, quadro: 6.6 },
+  { inicio: 7.4, quadro: 10.6 },
+  { inicio: 11, quadro: 15.6 }
+];
 export const TIMELINE = [
   { inicio: 0.0, duracao: 5.8, acao: 'esteira' },      // as caixas avançam, abrem e liberam os itens no Protheus
   { inicio: 3.0, duracao: 5.4, acao: 'inspecao' },     // três itens passam pela lupa, acendem a gaveta e o portal verde
@@ -337,7 +344,7 @@ export async function build({ textos, lang }) {
     m.quaternion.setFromUnitVectors(Y, v2.normalize()); m.scale.set(1, len, 1);
   };
 
-  function update(t, p) {
+  function update(t, p, palco) {
     const pe = p.esteira, pi = p.inspecao, ps = p.semCadastro, pt = p.ticket, pu = p.tubo, pf = p.fila;
     const fim = 1 - ss(p.reinicio);
 
@@ -498,6 +505,15 @@ export async function build({ textos, lang }) {
     analista.pose(.25 + .05 * Math.sin(t * 2), .1);
 
     const z = ss(p.zoom) * (1 - ss(p.zoomSai));
+    // de perto, o Oracle fica no canto do botão de reproduzir e o galpão e o helpdesk saem do quadro:
+    // os rótulos deles saem durante o zoom em vez de ficarem cortados na borda
+    const longe = 1 - ss(z / .4);
+    oracle.rotulo.op(longe); tHelp.op(longe); tPed.op(longe); tRel.op(longe);
+    // no palco estreito o rótulo do helpdesk sobe para não encostar no alerta do item sem cadastro,
+    // e o do galpão se apoia mais à direita para os textos longos (pt-PT) não passarem da borda
+    const estreito = !!(palco && palco.estreito);
+    tHelp.position.y = estreito ? 2.5 : 2.06;
+    tPed.center.x = estreito ? .36 : .5;
     inst.vista = ['geral', 'robo', z];
   }
   const em = (acao, f) => { const e = TIMELINE.find(x => x.acao === acao); return e.inicio + f * e.duracao; };

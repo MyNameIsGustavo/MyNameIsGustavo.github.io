@@ -16,9 +16,22 @@ const idTab = (id, aba) => aba ? `pj-${id}-t-${aba}` : `pj-t-${id}`;
 const idPainel = (id, aba) => aba ? `pj-${id}-${aba}` : `pj-${id}`;
 export const temAba = (p, aba) => aba !== '3d' || !!p.temCena;
 
-// botão da lista de projetos
-export function abaProjeto(p, ui, sel) {
-  return `<button type="button" role="tab" id="${idTab(p.id)}" aria-controls="${idPainel(p.id)}" aria-selected="${sel}" tabindex="${sel ? 0 : -1}" data-p="${p.id}"><span class="pj-nome">${esc(p.nome)}</span><span class="pj-selo">${esc(ui.selos[p.onde])}</span></button>`;
+// botão da lista de projetos; "extra" marca os que passam do limite da lista no computador
+export function abaProjeto(p, ui, sel, extra) {
+  return `<button type="button" role="tab"${extra ? ' class="pj-extra"' : ''} id="${idTab(p.id)}" aria-controls="${idPainel(p.id)}" aria-selected="${sel}" tabindex="${sel ? 0 : -1}" data-p="${p.id}"><span class="pj-nome">${esc(p.nome)}</span><span class="pj-selo">${esc(ui.selos[p.onde])}</span></button>`;
+}
+
+// no computador a lista mostra os primeiros projetos; este botão abre e fecha o resto
+export function maisProjetos(n, ui) {
+  const mais = ui.mais.replace('{n}', n);
+  return `<button type="button" class="pj-mais" aria-expanded="false" aria-controls="pj-lista" data-mais="${esc(mais)}" data-menos="${esc(ui.menos)}">${esc(mais)}</button>`;
+}
+
+// a linha Em números: cada número com o que ele conta
+function numeros(p, ui) {
+  if (!p.numeros || !p.numeros.length) return '';
+  return `<div class="pj-numeros"><h4>${esc(ui.campos.numeros)}</h4><ul>` +
+    p.numeros.map(n => `<li><strong>${esc(n.valor)}</strong> <span>${rico(n.texto)}</span></li>`).join('') + `</ul></div>`;
 }
 
 export function visao(p, ui) {
@@ -27,7 +40,7 @@ export function visao(p, ui) {
   const onde = (src ? `<img src="${src}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async">` : '') + esc(ui.onde[p.onde]);
   const bloco = k => p[k] ? `<div class="pj-${k}"><h4>${esc(ui.campos[k])}</h4><p>${rico(p[k])}</p></div>` : '';
   return `<dl class="pj-fatos">${fato('onde', onde)}${fato('status', esc(p.status))}${fato('periodo', esc(p.periodo))}</dl>` +
-    `<div class="pj-caso">${bloco('problema')}${bloco('solucao')}${bloco('resultado')}${bloco('papel')}</div>`;
+    `<div class="pj-caso">${bloco('problema')}${bloco('solucao')}${bloco('resultado')}${numeros(p, ui)}${bloco('papel')}</div>`;
 }
 
 export function detalhes(p, ui) {
@@ -43,6 +56,14 @@ export function detalhes(p, ui) {
 
 // legenda da figura: o título da cena ou, nas cenas com capítulos, a frase do capítulo
 export const legenda = (p, i = 0) => p.cena.capitulos ? p.cena.capitulos[i].legenda : p.cena.titulo;
+// com capítulos, todas as frases ficam empilhadas na mesma célula e só a do capítulo atual
+// aparece: a legenda já nasce com a altura da maior e o texto abaixo não pula na troca.
+// O título fica guardado ao lado: é ele que aparece quando a animação não roda (sem WebGL ou
+// sem JavaScript), porque aí não há capítulo para acompanhar
+const textoLegenda = (p, cap) => p.cena.capitulos
+  ? p.cena.capitulos.map((c, i) => `<span class="pj-leg-c${i === cap ? ' on' : ''}">${esc(c.legenda)}</span>`).join('') +
+    `<span class="pj-leg-t">${esc(p.cena.titulo)}</span>`
+  : esc(p.cena.titulo);
 
 export function figura(p, ui, cap = 0) {
   const c = p.cena;
@@ -53,7 +74,7 @@ export function figura(p, ui, cap = 0) {
     `<p class="pj-desc"><span class="pj-semgl">${esc(ui.semWebgl)} </span>${esc(c.alt)}</p>` +
     `<span class="pj-vivo" aria-live="polite"></span>` +
     `<button class="ap-play" type="button" hidden></button></div>` +
-    caps + `<figcaption class="pj-leg">${esc(legenda(p, cap))}</figcaption></figure>`;
+    caps + `<figcaption class="pj-leg">${textoLegenda(p, cap)}</figcaption></figure>`;
 }
 
 // painel completo de um projeto, com as abas internas

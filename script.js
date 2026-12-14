@@ -1,6 +1,6 @@
 {
   const I18N=window.I18N=window.I18N||{};
-  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras", "mapa": "Mapa"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras", "mapa": "Mapa"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas", "mapa": "Mapa"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks", "mapa": "Map"}};
+  const NAMES={"pt-BR": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Trajetória", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contato", "palestras": "Palestras"}, "pt-PT": {"grafo": "Grafo", "inicio": "Início", "sobre": "Sobre", "trajetoria": "Percurso", "internacional": "Internacional", "projetos": "Projetos", "formacao": "Formação", "youtube": "YouTube", "contato": "Contacto", "palestras": "Palestras"}, "es": {"grafo": "Grafo", "inicio": "Inicio", "sobre": "Sobre mí", "trajetoria": "Trayectoria", "internacional": "Internacional", "projetos": "Proyectos", "formacao": "Formación", "youtube": "YouTube", "contato": "Contacto", "palestras": "Charlas"}, "en": {"grafo": "Graph", "inicio": "Home", "sobre": "About", "trajetoria": "Career", "internacional": "International", "projetos": "Projects", "formacao": "Education", "youtube": "YouTube", "contato": "Contact", "palestras": "Talks"}};
   const UI={"pt-BR": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "Carregando…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Foto anterior", "lbNext": "Próxima foto", "introSkip": "Clique ou pressione qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "pt-PT": {"ghTotal": "{n} contribuições nos últimos 12 meses", "ghOne": "contribuição", "ghMany": "contribuições", "ghLoad": "A carregar…", "ghFail": "Não foi possível carregar agora", "lbClose": "Fechar", "lbPrev": "Fotografia anterior", "lbNext": "Fotografia seguinte", "introSkip": "Clique ou prima qualquer tecla para entrar", "introTap": "Toque para entrar", "collapse": "Recolher menu", "open": "Abrir menu", "close": "Fechar menu", "lang": "Idioma", "pager": "Navegação entre páginas", "mIn": "Aproximar", "mOut": "Afastar", "mEU": "Ver Europa e Marrocos", "mBR": "Ver Brasil", "mHome": "Ver o mapa inteiro"}, "es": {"ghTotal": "{n} contribuciones en los últimos 12 meses", "ghOne": "contribución", "ghMany": "contribuciones", "ghLoad": "Cargando…", "ghFail": "No se pudo cargar ahora", "lbClose": "Cerrar", "lbPrev": "Foto anterior", "lbNext": "Foto siguiente", "introSkip": "Haz clic o pulsa cualquier tecla para entrar", "introTap": "Toca para entrar", "collapse": "Contraer menú", "open": "Abrir menú", "close": "Cerrar menú", "lang": "Idioma", "pager": "Navegación entre páginas", "mIn": "Acercar", "mOut": "Alejar", "mEU": "Ver Europa y Marruecos", "mBR": "Ver Brasil", "mHome": "Ver el mapa completo"}, "en": {"ghTotal": "{n} contributions in the last year", "ghOne": "contribution", "ghMany": "contributions", "ghLoad": "Loading…", "ghFail": "Couldn't load right now", "lbClose": "Close", "lbPrev": "Previous photo", "lbNext": "Next photo", "introSkip": "Click or press any key to enter", "introTap": "Tap to enter", "collapse": "Collapse menu", "open": "Open menu", "close": "Close menu", "lang": "Language", "pager": "Page navigation", "mIn": "Zoom in", "mOut": "Zoom out", "mEU": "Show Europe and Morocco", "mBR": "Show Brazil", "mHome": "Show the whole map"}};
   /* títulos dos grupos do menu (não são links) */
   const GROUPS={"pt-BR":{"intro":"Apresentação","career":"Carreira","study":"Pesquisa e estudos","community":"Comunidade","wrap":"Resumo e contato","social":"Redes"},"pt-PT":{"intro":"Apresentação","career":"Carreira","study":"Investigação e estudos","community":"Comunidade","wrap":"Resumo e contacto","social":"Redes"},"es":{"intro":"Presentación","career":"Carrera","study":"Investigación y estudios","community":"Comunidad","wrap":"Resumen y contacto","social":"Redes"},"en":{"intro":"Introduction","career":"Career","study":"Research and education","community":"Community","wrap":"Summary and contact","social":"Profiles"}};
@@ -18,7 +18,7 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261244';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261305';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
   let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};let kgUi=()=>{};let pjRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
@@ -37,11 +37,14 @@
     "llms & rag":"qwen","llms locais":"qwen","llm local":"qwen","local llm":"qwen","llms locales":"qwen","rag":"qwen","tool calling":"qwen","infraestrutura":SRV,"infrastructure":SRV,"infraestructura":SRV,"ollama":"ollama","etl":ETL,"segurança de llms":SEC,"seguridad de llms":SEC,"llm security":SEC,"pesquisa":LAB,"investigação":LAB,"investigación":LAB,"research":LAB,"automação":AUT,"automatización":AUT,"automation":AUT,"helpdesk":HLP,"palestra":MIC,"charla":MIC,"talk":MIC,"carreira":JOB,"carrera":JOB,"career":JOB,"ia":CPU,"ai":CPU,"ciência e tecnologia":ATOM,"ciencia y tecnología":ATOM,"science and technology":ATOM};
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
+  /* carta de apresentação: um PDF por idioma, gerado por tools/carta */
+  const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
   const render=l=>{
     lang=l;try{localStorage.setItem('lang',l)}catch(e){}
     root.lang=l;
     const dict=(I18N[l]&&I18N[l].T)||{};
     document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;el.innerHTML=(l!=='pt-BR'&&dict[k]!==undefined)?dict[k]:base[k];});
+    document.querySelectorAll('a[data-carta]').forEach(a=>{a.href='carta/'+CARTA[l];a.hreflang=l;});
     const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
     const N=NAMES[l];
     links.forEach(a=>{a.querySelector('span').textContent=N[a.getAttribute('href').slice(1)];});
@@ -315,7 +318,7 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
         mk('rect',{x:x-2,y:o.y-L.fs+1,width:w+4,height:L.fs+5,rx:3},gHl);});
       /* ligações */
       EDGES.forEach(([a,b,k],i)=>{const [x1,y1]=P[a],[x2,y2]=P[b],g=mk('g',{'data-a':a,'data-b':b},gEdges);
-        const len=Math.hypot(x2-x1,y2-y1);const ln=mk('line',{x1,y1,x2,y2},g);ln.style.setProperty('--len',len.toFixed(1));g.style.setProperty('--d',(.35+i*.04).toFixed(2)+'s');
+        const len=Math.hypot(x2-x1,y2-y1);const ln=mk('line',{x1,y1,x2,y2},g);ln.style.setProperty('--len',Math.ceil(len)+2);g.style.setProperty('--d',(.35+i*.04).toFixed(2)+'s');
         const t=(L.lt&&L.lt[i])||.5,tx=mk('text',{x:x1+(x2-x1)*t,y:y1+(y2-y1)*t+3,'text-anchor':'middle','font-size':L.el||9},g);tx.textContent=D.e[k];EREF.push({a,b,ln,tx,t,h:[x1,y1,x2,y2]});});
       /* nós: começam sobre o texto da entidade e viajam até a posição no grafo */
       const seen={};
@@ -338,6 +341,10 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
 
     const apply=instant=>{
       if(instant)svg.classList.add('instant');
+      /* o traço que desenha cada ligação tem de cobrir a linha inteira na tela: com non-scaling-stroke o
+         tracejado é medido em pixels, e o grafo pode estar maior que o viewBox */
+      const sc=Math.max(1,(svg.getScreenCTM()||{a:1}).a||1);
+      EREF.forEach(e=>{const [x1,y1,x2,y2]=e.h;e.ln.style.setProperty('--len',Math.ceil(Math.hypot(x2-x1,y2-y1)*sc)+2);});
       svg.dataset.step=step;
       const g2=step>=2;
       Object.values(nodes).forEach(g=>place(g,...(g2?g._graph:g._doc)));
@@ -485,6 +492,9 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
     kgRender=l=>{if(l===kl)return;kl=l;build();};
     mq.addEventListener('change',()=>{if(kl)build();});
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(kl)build();});
+    /* a folha de fontes entra depois (media=print): o ready pode chegar antes da mono existir; quando ela
+       termina de carregar, as marcas das entidades são medidas de novo com a largura certa */
+    if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',e=>{if(kl&&[...(e.fontfaces||[])].some(f=>/mono/i.test(f.family)))build();});
   }
 
 
@@ -496,7 +506,7 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
   if(pjSec&&pjSec.querySelector('.pj-lista')){
     let pj=null;
     const direto=()=>/^#(projetos\/|caso$|alberflex$)/.test(location.hash);
-    const boot=()=>pj||(pj=import('./3d/projetos.js?v=20261301').then(m=>m.init(pjSec,{lang:root.lang,retag:techify}),()=>{pjSec.classList.add('pj-estatico');return null;}));
+    const boot=()=>pj||(pj=import('./3d/projetos.js?v=20261305').then(m=>m.init(pjSec,{lang:root.lang,retag:techify}),()=>{pjSec.classList.add('pj-estatico');return null;}));
     pjRender=l=>{if(pj||l!=='pt-BR')boot().then(a=>{if(a)a.lang(l);});};
     if(direto())boot();
     else{

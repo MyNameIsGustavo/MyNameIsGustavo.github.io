@@ -13,6 +13,13 @@ import { COR, mat, matU, mesh, rbox, chao, rotulo, textura, placaTex, linha, rr,
 export const CAMERA = { az: -.35, el: .72 };
 export const DURACAO = 20;
 export const FINAL = 18.95;
+// início de cada capítulo e o quadro que o resume quando a animação está parada
+export const CAPITULOS = [
+  { inicio: 0, quadro: 2.3 },
+  { inicio: 2.95, quadro: 4.3 },
+  { inicio: 5, quadro: 9.6 },
+  { inicio: 16, quadro: 18.95 }
+];
 export const TIMELINE = [
   { inicio: 0.15, duracao: 1.0, acao: 'op' },          // a OP acende na tela do PCP
   { inicio: 1.05, duracao: 1.6, acao: 'receita' },     // a receita passa de 1 para 10
@@ -363,9 +370,9 @@ export async function build({ textos }) {
   pc(.3, .02, .16, 1.02, .745, .74, mat(COR.papel, { roughness: .7 }), gP, .005);
   const ledImp = mesh(new THREE.SphereGeometry(.024, 10, 8), matU('#223047', { emissive: COR.ouro2, emissiveIntensity: 0 }), false);
   ledImp.position.set(1.19, .69, .69); gP.add(ledImp);
-  const tFolhas = rotulo({ texto: T.folhas, tipo: 'fluxo', sec: true }); tFolhas.position.set(-1.6, 3.5, -2.2); scene.add(tFolhas);
+  const tFolhas = rotulo({ texto: T.folhas, tipo: 'fluxo', sec: true }); tFolhas.position.set(-5.6, 2.6, -7.1); scene.add(tFolhas);
   // receita flutuando sobre o PCP
-  const recG = new THREE.Group(); recG.position.set(PCP[0] + 1.85, 2.42, PCP[1] + .3); scene.add(recG); encaram.push(recG);
+  const recG = new THREE.Group(); recG.position.set(PCP[0] + 1.85, 2.62, PCP[1] + .3); scene.add(recG); encaram.push(recG);
   pc(2.38, 1.58, .03, 0, 0, -.02, mat('#D9CCB4', { roughness: .8 }), recG, .03);
   const recP = placaTex(2.3, 1.5, texRec); recP.position.z = .002; recG.add(recP);
   const tNota = rotulo({ texto: T.multiplica, cls: 'nota', cy: 0 });
@@ -378,7 +385,7 @@ export async function build({ textos }) {
     d.tag = placa(g, T.departamentos[i]);
     d.pr = prancheta(g);
     d.selo = StatusBadge('ok', { raio: .16 }); d.selo.position.set(-1.2, 1.36, .62); g.add(d.selo); encaram.push(d.selo);
-    if (i) { d.ic = icone(ICONES[i - 1]); d.ic.position.set(-.8, 1.85, -.62); g.add(d.ic); bancada(g, i === CORTE ? 1.85 : 1.6, i === MARC ? mat('#9C7448', { roughness: .75 }) : topoM); }
+    if (i) { d.ic = icone(ICONES[i - 1]); d.ic.position.set(1.05, .9, -.3); g.add(d.ic); bancada(g, i === CORTE ? 1.85 : 1.6, i === MARC ? mat('#9C7448', { roughness: .75 }) : topoM); }
     d.op = Worker({ variante: 'operario' }); d.op.position.set(0, 0, i ? -.28 : .1); g.add(d.op);
     return d;
   });
@@ -539,7 +546,7 @@ export async function build({ textos }) {
   pc(.5, .13, .07, 0, .95, 0, aco, relG, .03);
   const relP = placaTex(3.0, 1.8, texRel); relP.position.z = .002; relG.add(relP);
   const REL_DE = dep[MONT].pr.b.getWorldPosition(V());
-  const REL_EM = V(dep[MONT].x + .15, 1.7, ZR[2] + 1.15);
+  const REL_EM = V(dep[MONT].x + .15, 1.7, ZR[2] + 1.15).addScaledVector(CD, 1.0);   // à frente do carrinho
 
   // ---------- textos ----------
   const textosTodos = () => {
@@ -569,10 +576,12 @@ export async function build({ textos }) {
     pcp: [[3.75, 4.75], [18.55, 19.3]],
     dep: [[[3.75, 7.42], [18.55, 19.3]], [[3.75, 7.42], [18.55, 19.3]], [[8.8, 10.4], ...GERAL], [[8.8, 12.55], ...GERAL],
       [[11.2, 12.55], ...GERAL], [[13.95, 14.4], ...GERAL], [[3.75, 4.75], [15.95, 19.3]]],
+    // no celular a vista geral não comporta as sete placas: cada setor só mostra a sua na própria vez
+    depE: [[[5.55, 7.42]], [[5.55, 7.42]], [[8.8, 10.4]], [[8.8, 12.55]], [[11.2, 12.55]], [[13.95, 14.4]], [[15.95, 17.7]]],
     porta: [[3.75, 4.75], [16.5, 19.3]],
     banco: [[.3, 2.72]],
     nota: [[1.55, 2.72]],
-    folhas: [[3.0, 4.6]]
+    folhas: [[3.4, 4.6]]                    // entra quando a câmera já chegou à vista geral
   };
   const vis = (w, t) => w.reduce((m, [a, b]) => Math.max(m, janela(t, a, b, .22)), 0);
 
@@ -615,7 +624,7 @@ export async function build({ textos }) {
     db.ocioso(t, .6);
     const zera = 1 - ss(sub(t, 19.45, 19.75));
     rec.r = ss(sub(t, 1.05, 1.35)) * zera; rec.n = ss(sub(t, 1.3, 1.6)) * zera;
-    rec.q = [0, 1, 2, 3, 4].map(i => ss(sub(t, 1.6 + i * .17, 1.9 + i * .17)) * zera);
+    rec.q = [0, 1, 2, 3, 4].map(i => ss(sub(t, 1.45 + i * .12, 1.7 + i * .12)) * zera);
     const chR = [rec.r, rec.n, ...rec.q].map(v => Math.round(v * 12)).join();
     if (chR !== rec.chave) { rec.chave = chR; texRec.desenha(); }
     analista.pose(.3 + .25 * janela(t, .1, 1.3, .2) + .03 * Math.sin(t * 1.6), .3 + .03 * Math.sin(t * 1.9));
@@ -646,13 +655,14 @@ export async function build({ textos }) {
       d.op.pose(.22 + .62 * pega + faz * (.5 + .22 * bate) + .03 * Math.sin(t * 1.5 + i), .22 + .62 * pega + faz * (.5 - .22 * bate) + .03 * Math.sin(t * 1.7 + i));
       d.selo.mostra(sub(t, checa(i), checa(i) + .35) * fim);
       if (d.ic) {
-        d.ic.position.y = 1.85 + .05 * Math.sin(t * 1.6 + i);
+        d.ic.position.y = .9 + .05 * Math.sin(t * 1.6 + i);
         d.ic.rotation.y = .35 * Math.sin(t * .8 + i);
-        d.ic.scale.setScalar(1 + .22 * janela(t, ta + .4, tb - .2, .12));
+        // o ícone surge quando o carrinho chega ao setor e fica até o fim
+        d.ic.scale.setScalar(Math.max(.001, saida(sub(t, ta - .15, ta + .2)) * fim * 1.15 * (1 + .2 * janela(t, ta + .4, tb - .2, .12))));
       }
       const passo = t >= (i ? ta : CARGA - .1) && t < tb + .02 ? T.passos[i] : '';
       if (passo !== tagSub[i]) { tagSub[i] = passo; d.tag.texto(T.departamentos[i], passo); }
-      d.tag.op(vis(VIS.dep[i], t));
+      d.tag.op(vis((palco && palco.estreito ? VIS.depE : VIS.dep)[i], t));
     });
 
     // caixas: do almoxarifado para o carrinho e do carrinho para a bancada de cada setor
@@ -679,7 +689,7 @@ export async function build({ textos }) {
     const fofo = ease(sub(t, tcs + .48, tcs + .78));                   // a costura transforma os moldes em capas
     PAINEIS.forEach((o, j) => {
       const nasce = tc + .45 + j * .08, pula = tc + .62 + j * .06;
-      o.visible = t >= nasce && t < tm + 1.35 && !vazio;
+      o.visible = t >= nasce && t < tm + 1.75 && !vazio;
       if (!o.visible) return;
       const alvo = w1.set(0, .009 + j * lerp(.02, .062, fofo), 0);
       o.scale.set(1, lerp(1, 3.2, fofo), 1);
@@ -688,18 +698,18 @@ export async function build({ textos }) {
       else o.position.copy(alvo);
       o.scale.x = o.scale.z = Math.max(.001, ss(sub(t, nasce, nasce + .1)));
     });
-    costura.visible = t > tcs + .6 && t < tm + 1.35 && !vazio;
+    costura.visible = t > tcs + .6 && t < tm + 1.75 && !vazio;
     costura.position.set(0, .009 + 2 * .062 + .06 * .5 + .004, 0);
     agulha.position.y = .15 - .04 * Math.max(0, Math.sin(t * 40)) * janela(t, tcs + .42, PARADAS[COSTURA][1] - .25, .05);
-    // montagem: a pilha de capas pula para o sofá e encolhe enquanto a capa cobre a espuma
-    const kp = ease(sub(t, tm + 1.1, tm + 1.3));
+    // montagem: depois do close da folha, a pilha de capas pula para o sofá e encolhe enquanto a capa cobre a espuma
+    const kp = ease(sub(t, tm + 1.5, tm + 1.7));
     pilha.position.set(lerp(.6, -.18, kp), .48 + Math.sin(Math.PI * kp) * .35 + kp * .25, 0);
-    pilha.scale.setScalar(Math.max(.001, 1 - ss(sub(t, tm + 1.2, tm + 1.35))));
+    pilha.scale.setScalar(Math.max(.001, 1 - ss(sub(t, tm + 1.6, tm + 1.75))));
 
     // marcenaria: as peças da estrutura voam das ripas para o carrinho
     const tma = PARADAS[MARC][0], tes = PARADAS[ESPUMA][0];
     const ripas = local(dep[MARC], -.3, .86, .4);
-    const pes = saida(sub(t, tm + 1.0, tm + 1.15));
+    const pes = saida(sub(t, tm + 1.4, tm + 1.55));
     sofa.position.y = .48 + .06 * pes * (vazio ? 0 : 1);
     const vooPeca = (o, de, t0, dur, h) => {
       if (t < t0 || vazio) { o.visible = false; return; }
@@ -709,7 +719,7 @@ export async function build({ textos }) {
       arco(w2.copy(de).sub(sW), o.alvo, k, h, o.position);
       o.rotation.set(0, (1 - k) * 1.4, 0);
     };
-    const coberto = t >= tm + 1.75;
+    const coberto = t >= tm + 2.08;
     QUADRO.forEach((o, i) => { vooPeca(o, ripas, tma + .4 + i * .022, .3, .45); if (coberto) o.visible = false; });
     faiscas.forEach((f, j) => {
       const t0 = tma + .62 + j * .07, alvo = QUADRO[[6, 9, 14][j]].alvo;
@@ -720,9 +730,9 @@ export async function build({ textos }) {
     const placas = local(dep[ESPUMA], -.2, 1.0, .42);
     ESPUMAS.forEach((o, i) => { vooPeca(o, placas, tes + .45 + i * .08, .3, .4); if (coberto) o.visible = false; });
     // montagem: pés e capa
-    PES.forEach(o => { o.visible = t >= tm + 1.0 && !vazio; o.scale.setScalar(Math.max(.001, pes)); });
+    PES.forEach(o => { o.visible = t >= tm + 1.4 && !vazio; o.scale.setScalar(Math.max(.001, pes)); });
     CAPA.forEach((o, i) => {
-      const t0 = tm + 1.15 + i * .035;
+      const t0 = tm + 1.55 + i * .03;
       o.visible = t >= t0 && !vazio;
       o.scale.setScalar(lerp(.84, 1, saida(sub(t, t0, t0 + .25))));
     });

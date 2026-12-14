@@ -3,13 +3,14 @@
 // Assim o conteúdo fica no HTML estático: leitores de tela, buscadores e quem está sem JavaScript.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { carrega, RAIZ } from './projetos/dados.mjs';
-import { abaProjeto, painel, esc, rico } from './projetos/markup.js';
+import { abaProjeto, maisProjetos, painel, esc, rico } from './projetos/markup.js';
 
 const t = carrega().idioma('pt-BR');
 const arq = new URL('index.html', RAIZ);
 const antes = readFileSync(arq, 'utf8');
 let html = antes;
 const sel = t.projetos[0].id;   // o primeiro projeto do arquivo abre selecionado
+const extras = Math.max(0, t.projetos.length - t.limite);   // no computador, atrás do Ver mais projetos
 
 function troca(nome, linhas, recuo) {
   const A = `<!-- projetos:${nome}:inicio -->`, B = `<!-- projetos:${nome}:fim -->`;
@@ -21,9 +22,12 @@ function troca(nome, linhas, recuo) {
 troca('cabeca', [
   `<h2 id="pj-title">${esc(t.secao.titulo)}</h2>`,
   `<p class="lede pj-lede">${rico(t.secao.lede)}</p>`,
-  `<div class="pj-lista" role="tablist" aria-label="${esc(t.secao.titulo)}" aria-orientation="vertical">`,
-  ...t.projetos.map(p => '  ' + abaProjeto(p, t.ui, p.id === sel)),
-  `</div>`
+  `<div class="pj-lista" id="pj-lista" role="tablist" aria-label="${esc(t.secao.titulo)}" aria-orientation="vertical">`,
+  ...t.projetos.map((p, i) => '  ' + abaProjeto(p, t.ui, p.id === sel, i >= t.limite)),
+  `</div>`,
+  // no celular a lista é um carrossel: o trilho mostra quanto falta para os lados
+  `<div class="pj-trilho" aria-hidden="true"><span></span></div>`,
+  ...(extras ? [maisProjetos(extras, t.ui)] : [])
 ], '      ');
 troca('corpo', t.projetos.map(p => painel(p, t.ui, p.id === sel)), '        ');
 

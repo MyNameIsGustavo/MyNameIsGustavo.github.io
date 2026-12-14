@@ -1,0 +1,186 @@
+/* Carta de apresentação: A4, as cores e a tipografia do site (IBM Plex) */
+@page { size: A4; margin: 0 }
+:root {
+  --navy: #0B1424;     /* fundo do site, capa e fecho */
+  --marfim: #ECE8E1;   /* texto sobre o navy */
+  --nevoa: #AFB4BD;    /* texto secundário sobre o navy */
+  --ouro: #C9A96E;     /* fios e marcadores */
+  --ouro-t: #87682D;   /* ouro para texto sobre o branco (contraste 5:1) */
+  --tinta: #1A2232;    /* texto sobre o branco */
+  --cinza: #4D5566;    /* texto secundário sobre o branco */
+  --linha: #DDE0E6;    /* fios sobre o branco */
+  --mx: 16mm;          /* margem lateral */
+}
+* { box-sizing: border-box }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+body {
+  margin: 0; color: var(--tinta);
+  font: 400 9.5pt/1.5 "IBM Plex Sans", system-ui, sans-serif;
+  font-variant-numeric: lining-nums; font-kerning: normal;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0 }
+ul, ol { padding: 0; list-style: none }
+a { color: inherit; text-decoration: none }
+img { display: block }
+p, li, dd { text-wrap: pretty }
+h1, h2, h3 { text-wrap: balance }
+
+/* página */
+.pg {
+  position: relative; width: 210mm; height: 297mm; overflow: hidden;
+  display: flex; flex-direction: column;
+  padding: 15mm var(--mx) 10mm;
+  break-after: page;
+}
+.pg:last-child { break-after: auto }
+.miolo { flex: 1; min-height: 0; display: flex; flex-direction: column }
+.rodape {
+  display: flex; justify-content: space-between; padding-top: 5mm;
+  font-size: 7.5pt; color: var(--cinza);
+}
+.cab { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; margin-bottom: 8mm }
+h2 { font-size: 24pt; line-height: 1.08; font-weight: 600; letter-spacing: -.02em; color: var(--navy) }
+.sub { margin-top: 2.5mm; max-width: 128mm; font-size: 10pt; line-height: 1.5; color: var(--cinza) }
+h3 { font-size: 11pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
+.n { font-weight: 600; color: var(--navy) }
+
+/* capa */
+.capa { justify-content: space-between; background: var(--navy); color: var(--marfim); padding: 16mm var(--mx) 16mm }
+.topo { display: flex; justify-content: space-between; align-items: baseline; font-size: 9pt; color: var(--nevoa) }
+.logo { font: 500 12pt/1 "IBM Plex Mono", ui-monospace, monospace; color: var(--marfim) }
+.logo b { font-weight: 500; color: var(--ouro) }
+.quem { display: flex; align-items: flex-end; gap: 7mm }
+.foto { flex: none; width: 30mm; height: 30mm; object-fit: cover; border-radius: 1mm }
+.capa h1 { font-size: 34pt; line-height: 1; font-weight: 600; letter-spacing: -.03em }
+.capa .cargo { margin-top: 3.5mm; font-size: 11.5pt; line-height: 1.35; font-weight: 500; color: var(--ouro) }
+.chamada { max-width: 160mm; font-size: 30pt; line-height: 1.2; font-weight: 500; letter-spacing: -.02em }
+.capa .foto { border-radius: 50% }
+.yt { margin-top: 1.5mm; font-size: 9pt; line-height: 1.45; color: var(--cinza) }
+.yt strong { font-weight: 600; color: var(--navy) }
+
+/* a imagem de cada animação: o link abre o GIF, e o botão de play diz que ela anda.
+   Fica no canto inferior direito, a área mais vazia das nove cenas, para não cobrir rótulos. */
+.tela { position: relative; display: block; overflow: hidden; border-radius: 1.5mm; background: var(--navy) }
+.tela img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover }
+.play {
+  position: absolute; right: 2.5mm; bottom: 2.5mm; width: 9mm; height: 9mm;
+  display: grid; place-items: center; border-radius: 50%;
+  background: rgba(11, 20, 36, .85); box-shadow: 0 0 0 .4mm var(--ouro);
+}
+.play svg { width: 4.6mm; height: 4.6mm; margin-left: .35mm; fill: var(--marfim) }
+/* quando o canto inferior direito tem rótulo, posicionaPlay (modelo.mjs) escolhe outro canto */
+.play[data-canto="td"] { bottom: auto; top: 2.5mm }
+.play[data-canto="te"] { bottom: auto; top: 2.5mm; right: auto; left: 2.5mm }
+.play[data-canto="be"] { right: auto; left: 2.5mm }
+
+/* carta */
+.carta .miolo { display: grid; grid-template-columns: 46mm minmax(0, 1fr); column-gap: 10mm; align-content: start; padding-top: 12mm }
+.lado { padding-top: .7mm; font-size: 8.5pt; line-height: 1.45; color: var(--cinza) }
+.lado .para { font-size: 9.5pt; font-weight: 600; color: var(--navy) }
+.lado .data { margin-top: 1.5mm }
+/* o que a pessoa leva ao contratar, para quem só passa os olhos */
+.oferta { margin-top: 16mm }
+.oferta h2 { font-size: 9.5pt; line-height: 1.3; letter-spacing: 0; color: var(--navy) }
+.oferta ul { display: grid; gap: 5mm; margin-top: 4mm }
+.oferta li { padding-left: 3mm; border-left: .35mm solid var(--ouro) }
+.oferta b { display: block; font-size: 9pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
+.oferta span { display: block; margin-top: 1mm; font-size: 8pt; line-height: 1.45 }
+.texto { max-width: 122mm; font-size: 10pt; line-height: 1.58 }
+.texto > p + p { margin-top: 3.4mm }
+.texto > .desp { margin-top: 7mm }
+.texto > .assin { margin-top: 2mm; font-size: 12pt; font-weight: 600; color: var(--navy) }
+.texto > .assin-c { margin-top: .5mm; font-size: 8.5pt; color: var(--cinza) }
+.texto > .assin-l { display: flex; gap: 6mm; margin-top: 3mm; font-size: 8.5pt; color: var(--ouro-t); font-weight: 500 }
+
+/* trajetória */
+.emp { display: flex; align-items: center; gap: 1.8mm; margin-top: 1.2mm; font-size: 9pt; font-weight: 500; color: var(--navy) }
+.emp img { height: 4.2mm; width: auto }
+.fatos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-bottom: 12mm }
+.fatos li { padding-left: 3.2mm; border-left: .35mm solid var(--ouro) }
+.fatos strong { display: block; font-size: 15pt; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; color: var(--navy) }
+.fatos span { display: block; margin-top: 1mm; font-size: 8.5pt; line-height: 1.4; color: var(--cinza) }
+/* a linha do tempo: um ponto por cargo, ligados por um fio dourado */
+.linha > li { position: relative; display: grid; grid-template-columns: 33mm minmax(0, 1fr); column-gap: 10mm; padding-bottom: 10mm }
+.linha > li::before {
+  content: ""; position: absolute; left: 38mm; top: 1.5mm; z-index: 1;
+  width: 2.6mm; height: 2.6mm; margin-left: -1.3mm; border-radius: 50%;
+  background: #fff; border: .45mm solid var(--ouro);
+}
+.linha > li::after { content: ""; position: absolute; left: 38mm; top: 4.1mm; bottom: -1.5mm; width: .35mm; margin-left: -.175mm; background: var(--ouro) }
+.linha > li:last-child { padding-bottom: 0 }
+.linha > li:last-child::after { display: none }
+.per { padding-top: .5mm; font-size: 8.5pt; color: var(--cinza) }
+.linha h3 { font-size: 12pt }
+.res { margin-top: 1mm }
+.feitos { margin-top: 2mm; display: grid; gap: 1.2mm; font-size: 9pt }
+.feitos li { position: relative; padding-left: 4mm }
+.feitos li::before { content: ""; position: absolute; left: 0; top: .72em; width: 2mm; height: .3mm; background: var(--ouro-t) }
+
+/* formação */
+.duas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10mm; margin-bottom: 11mm }
+.duas h3, .form .miolo > h3 { margin-bottom: 2.5mm }
+.lista li { display: grid; grid-template-columns: 17mm minmax(0, 1fr); gap: 4mm; align-items: center; padding: 3.4mm 0; border-top: .25mm solid var(--linha) }
+.lista li:last-child { border-bottom: .25mm solid var(--linha) }
+.lg { display: grid; place-items: center; height: 10mm }
+.lg img { max-width: 17mm; max-height: 10mm; width: auto; height: auto }
+.lista p:not(.n) { font-size: 8.5pt; line-height: 1.4; color: var(--cinza) }
+.lista p.pe { font-size: 8pt; font-weight: 500; color: var(--ouro-t) }
+.porto figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 1mm }
+.porto figcaption { margin-top: 1.5mm; font-size: 7.5pt; color: var(--cinza) }
+.porto > p { margin-top: 3mm }
+.linguas div { display: flex; justify-content: space-between; gap: 4mm; padding: 2.4mm 0; border-top: .25mm solid var(--linha) }
+.linguas div:last-child { border-bottom: .25mm solid var(--linha) }
+.linguas dt { font-weight: 600; color: var(--navy) }
+.linguas dd { color: var(--cinza) }
+.eventos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm }
+.eventos li { padding-top: 2.5mm; border-top: .35mm solid var(--ouro) }
+.eventos .q { font-size: 8pt; font-weight: 500; color: var(--ouro-t) }
+.eventos .n { margin-top: 1mm; line-height: 1.35 }
+.eventos p:last-child { margin-top: 1mm; font-size: 8.5pt; line-height: 1.4; color: var(--cinza) }
+
+/* projetos: a imagem da animação à esquerda; à direita, o que o projeto resolve e os números */
+.proj { display: grid; grid-template-columns: 90mm minmax(0, 1fr); column-gap: 8mm; padding: 8mm 0; border-top: .25mm solid var(--linha) }
+.miolo > .proj:first-child, .cab + .proj { padding-top: 0; border-top: 0 }
+.proj h3 { font-size: 13pt; letter-spacing: -.01em }
+.tese { margin-top: .6mm; font-size: 10.5pt; line-height: 1.35; color: var(--navy) }
+.meta { margin-top: 1mm; font-size: 8pt; line-height: 1.4; color: var(--cinza) }
+.resultado { margin-top: 2.6mm; font-size: 9pt; line-height: 1.48 }
+.resultado strong { font-weight: 600 }
+.assistir { display: flex; align-items: center; gap: 3mm; margin-top: 3mm; color: var(--ouro-t) }
+.assistir svg { flex: none; width: 13mm; height: 13mm; display: block }
+.assistir b { display: block; font-size: 8.5pt; font-weight: 600 }
+.assistir small { display: block; margin-top: .3mm; font-size: 7.5pt; color: var(--cinza) }
+.nums { display: grid; gap: 1.8mm; margin-top: 3mm }
+.nums li { padding-left: 2.8mm; border-left: .3mm solid var(--ouro); font-size: 8pt; line-height: 1.42; color: var(--cinza) }
+.nums strong { font-size: 9.5pt; font-weight: 600; color: var(--navy) }
+.tec { margin-top: 3mm }
+/* os destaques: a imagem maior e o caso completo (problema, o que eu fiz, resultado) */
+.proj.dest { display: block }
+.dest-topo { display: grid; grid-template-columns: 108mm minmax(0, 1fr); column-gap: 8mm }
+.dest-topo .info { display: flex; flex-direction: column }
+.dest h3 { font-size: 15pt; line-height: 1.2 }
+.dest .tese { font-size: 11pt }
+.dest .assistir { margin-top: auto; padding-top: 3mm }
+.caso { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-top: 5mm; padding-top: 4mm; border-top: .25mm solid var(--linha) }
+.caso dt { font-size: 8pt; font-weight: 600; color: var(--ouro-t) }
+.caso dd { margin: .8mm 0 0; font-size: 8.5pt; line-height: 1.45 }
+.caso strong { font-weight: 600 }
+.dest .nums { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-top: 4mm }
+
+/* fecho: a última página termina no navy da capa */
+.fim .miolo { flex: none }
+.fecho {
+  flex: 1; display: flex; flex-direction: column;
+  margin: 5mm calc(-1 * var(--mx)) -10mm; padding: 13mm var(--mx) 10mm;
+  background: var(--navy); color: var(--marfim);
+}
+.fecho h2 { font-size: 28pt; color: var(--marfim) }
+.fecho-c { display: flex; justify-content: space-between; align-items: flex-end; gap: 12mm; margin-top: 5mm }
+.fecho-t { max-width: 112mm; font-size: 11.5pt; line-height: 1.55 }
+.links { margin-top: 7mm; display: grid; gap: 1.8mm; font-size: 10pt }
+.links a { color: var(--marfim); border-bottom: .25mm solid rgba(201, 169, 110, .55) }
+.qr-site { flex: none; display: grid; justify-items: center; gap: 2.5mm; font-size: 8pt; color: var(--nevoa); text-align: center }
+.qr-site svg { width: 30mm; height: 30mm; padding: 2.5mm; background: var(--marfim); border-radius: 1mm; box-sizing: content-box }
+.outros { margin-top: auto; padding-top: 8mm; font-size: 8.5pt; color: var(--nevoa) }
+.outros a { color: var(--marfim); border-bottom: .25mm solid rgba(201, 169, 110, .55) }
+.fecho .rodape { color: var(--nevoa) }

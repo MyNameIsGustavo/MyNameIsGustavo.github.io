@@ -12,6 +12,13 @@ import { COR, mat, mesh, rbox, chao, rotulo, textura, linha, rr,
 export const CAMERA = { az: 0, el: .28 };
 export const DURACAO = 20;
 export const FINAL = 16.6;                    // quadro mostrado com prefers-reduced-motion
+// início de cada capítulo e o quadro que o resume quando a animação está parada
+export const CAPITULOS = [
+  { inicio: 0, quadro: 2.3 },
+  { inicio: 5.2, quadro: 7.8 },
+  { inicio: 8.2, quadro: 13.6 },
+  { inicio: 14.3, quadro: 16.6 }
+];
 export const TIMELINE = [
   { inicio: 0.2, duracao: 1.4, acao: 'aparece' },    // bolo e sofá inteiros, lado a lado
   { inicio: 1.7, duracao: 0.7, acao: 'separa' },     // vista explodida: as camadas se afastam
@@ -563,7 +570,8 @@ export async function build({ textos }) {
   const tSG = rotulo({ texto: '', sub: '', sec: true, cx: 0, cy: .5 }); tSG.position.set(SG.x + SG.r + .16, SG.y + SG.h - .35, SG.z); scene.add(tSG);
   const tSGc = rotulo({ texto: '', sub: '', subSec: true }); tSGc.position.set(SG.x, SG.y + SG.h + .12, SG.z); scene.add(tSGc);
   const tNiv = [0, 1, 2].map(k => { const r = rotulo({ texto: '', tipo: 'fluxo', cx: 1, cy: .5 }); r.position.set(SG.x - SG.r - .2, discoY(2 - k), SG.z + .35); scene.add(r); r.ativo = 'fluxo'; return r; });
-  const tNota = rotulo({ texto: '', cls: 'nota', cy: 0 }); tNota.position.set(3.8, SG.y - .2, SG.z + .7); scene.add(tNota);
+  // um pouco à esquerda do banco: no celular, centrada nele, a nota encostava no botão de reproduzir
+  const tNota = rotulo({ texto: '', cls: 'nota', cy: 0 }); tNota.position.set(3.6, SG.y - .2, SG.z + .7); scene.add(tNota);
 
   // ---------- textos ----------
   const textosTodos = () => {

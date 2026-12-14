@@ -25,7 +25,13 @@ const cantos = b => Array.isArray(b) ? b : Array.from({ length: 8 }, (_, i) =>
 function renderer() {
   if (R) return R;
   // antialiasing só em telas 1×; em telas densas o serrilhado quase não aparece e o MSAA pesa
-  const r = new THREE.WebGLRenderer({ antialias: PR < 1.5, alpha: true, powerPreference: 'high-performance' });
+  const aa = PR < 1.5, cv0 = document.createElement('canvas');
+  cv0.style.display = 'block';   // como o canvas que o three.js criaria
+  // o contexto é aberto aqui, e não pelo three.js: sem WebGL 2 ele escreveria um erro no console
+  // antes de a página trocar a animação pela descrição
+  const gl = cv0.getContext('webgl2', { alpha: true, depth: true, stencil: false, antialias: aa, premultipliedAlpha: true, preserveDrawingBuffer: false, powerPreference: 'high-performance' });
+  if (!gl) throw new Error('webgl');
+  const r = new THREE.WebGLRenderer({ canvas: cv0, context: gl, antialias: aa, alpha: true, powerPreference: 'high-performance' });
   r.setClearColor(0x000000, 0);
   r.shadowMap.enabled = true;
   // sombra VSM: macia e sem a comparação de profundidade com filtro linear que o Firefox aponta no console
@@ -238,7 +244,9 @@ class Palco {
     if (this.sol) this.sol.shadow.dispose();
     if (this.scene) libera(this.scene);
     if (this.l2) this.l2.domElement.remove();
-    this.el.classList.remove('ready');
+    // só tira o "pronto" se foi este palco que o pôs: uma montagem cancelada que termina depois
+    // da seguinte, no mesmo elemento, não pode esconder a cena nova atrás do esqueleto
+    if (this.pronto) { this.pronto = false; this.el.classList.remove('ready'); }
   }
 
   mede(forca) {
