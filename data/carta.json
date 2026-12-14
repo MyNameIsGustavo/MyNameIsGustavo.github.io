@@ -54,7 +54,7 @@
     "data": "Sorocaba, dezembro de 2026",
     "nome": "Gustavo Rocha Maia",
     "cargo": "Analista de TI Pleno, Full Stack, ERP TOTVS e IA aplicada",
-    "chamada": "Ajudei a colocar o TOTVS Protheus em produção para mais de 300 usuários. Depois, criei sistemas e IA para a fábrica e para a TI.",
+    "chamada": "Ajudei a colocar o <strong>TOTVS Protheus</strong> em produção para mais de <strong>300 usuários</strong>. Depois, criei sistemas e IA para a fábrica e para a TI.",
     "pagina": "{n} de {t}",
     "carta": {
       "destinatario": "À equipe de recrutamento",
@@ -147,7 +147,7 @@
       ]
     },
     "formacao": {
-      "titulo": "Formação, pesquisa e comunidade",
+      "titulo": "Formação e pesquisa",
       "formacao": "Formação",
       "escolas": [
         {
@@ -207,25 +207,6 @@
           "Espanhol",
           "limitado"
         ]
-      ],
-      "comunidade": "Comunidade",
-      "eventos": [
-        {
-          "quando": "set/2026, 1 dia",
-          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
-          "onde": "Semana da Tecnologia, FATEC Sorocaba"
-        },
-        {
-          "quando": "out/2024, 3 dias",
-          "titulo": "Curso voluntário “React e TypeScript”",
-          "onde": "31ª Semana da Tecnologia, FATEC Sorocaba"
-        },
-        {
-          "quando": "domingos e quartas",
-          "titulo": "Canal Gustavo Rocha no YouTube",
-          "onde": "ERP, bancos de dados, desenvolvimento e IA na prática",
-          "numeros": "{total} visualizações desde jan/2026: {videos} vídeos, com {vv}, e {shorts} Shorts, com {sv}. Números de {data}."
-        }
       ]
     },
     "projetos": {
@@ -239,7 +220,47 @@
       "texto": "Se a sua equipe precisa de alguém que conheça o ERP por dentro e saiba construir em volta dele, com sistemas e IA aplicada, me chame. Em 30 minutos mostro os projetos e como eles foram feitos. O caminho mais rápido é uma mensagem no LinkedIn.",
       "site": "Site com todas as animações",
       "outros": "Esta carta também está disponível em"
-    }
+    },
+    "comunidade": {
+      "titulo": "Comunidade",
+      "intro": "Gosto de devolver para a comunidade acadêmica o que aprendo no mercado, em palestras e cursos para alunos de tecnologia.",
+      "palestras": "Palestras e cursos",
+      "eventos": [
+        {
+          "quando": "set/2026, 1 dia",
+          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
+          "onde": "Semana da Tecnologia, FATEC Sorocaba",
+          "texto": "Apresentei aos alunos a minha trajetória profissional e como a inteligência artificial está mudando a busca pelo primeiro estágio na área de tecnologia.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        },
+        {
+          "quando": "out/2024, 3 dias",
+          "titulo": "Curso voluntário “React e TypeScript”",
+          "onde": "31ª Semana da Tecnologia, FATEC Sorocaba",
+          "texto": "Ministrei como voluntário o curso “React e TypeScript – Parte 01 e Parte 02”, com foco em desenvolvimento web, componentização, tipagem com TypeScript e aplicação prática de conceitos usados no mercado.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        }
+      ],
+      "youtube": {
+        "titulo": "Canal no YouTube",
+        "quando": "domingos e quartas",
+        "texto": "No canal Gustavo Rocha compartilho o que aprendo na prática: ERP, bancos de dados, desenvolvimento, inteligência artificial e os bastidores de uma carreira em TI.",
+        "rotulos": {
+          "total": "visualizações desde jan/2026",
+          "videos": "vídeos",
+          "shorts": "Shorts"
+        },
+        "visualizacoes": "{n} visualizações",
+        "maisVistos": "Mais vistos",
+        "tipos": {
+          "video": "Vídeo",
+          "short": "Short"
+        },
+        "abrir": "Abrir o canal",
+        "data": "Números do YouTube em {data}."
+      }
+    },
+    "capaProjetos": "projetos, cada um com uma animação"
   },
   "pt-PT": {
     "arquivo": "carta-de-apresentacao-gustavo-rocha-pt.pdf",
@@ -248,7 +269,7 @@
     "data": "Sorocaba, dezembro de 2026",
     "nome": "Gustavo Rocha Maia",
     "cargo": "Analista de TI Intermédio, Full Stack, ERP TOTVS e IA aplicada",
-    "chamada": "Ajudei a pôr o TOTVS Protheus em produção para mais de 300 utilizadores. Depois, criei sistemas e IA para a fábrica e para a TI.",
+    "chamada": "Ajudei a pôr o <strong>TOTVS Protheus</strong> em produção para mais de <strong>300 utilizadores</strong>. Depois, criei sistemas e IA para a fábrica e para a TI.",
     "pagina": "{n} de {t}",
     "carta": {
       "destinatario": "À equipa de recrutamento",
@@ -341,7 +362,7 @@
       ]
     },
     "formacao": {
-      "titulo": "Formação, investigação e comunidade",
+      "titulo": "Formação e investigação",
       "formacao": "Formação",
       "escolas": [
         {
@@ -401,25 +422,6 @@
           "Espanhol",
           "limitado"
         ]
-      ],
-      "comunidade": "Comunidade",
-      "eventos": [
-        {
-          "quando": "set/2026, 1 dia",
-          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
-          "onde": "Semana da Tecnologia, FATEC Sorocaba"
-        },
-        {
-          "quando": "out/2024, 3 dias",
-          "titulo": "Curso voluntário “React e TypeScript”",
-          "onde": "31.ª Semana da Tecnologia, FATEC Sorocaba"
-        },
-        {
-          "quando": "domingos e quartas-feiras",
-          "titulo": "Canal Gustavo Rocha no YouTube",
-          "onde": "ERP, bases de dados, desenvolvimento e IA na prática",
-          "numeros": "{total} visualizações desde jan/2026: {videos} vídeos, com {vv}, e {shorts} Shorts, com {sv}. Números de {data}."
-        }
       ]
     },
     "projetos": {
@@ -433,7 +435,47 @@
       "texto": "Se a sua equipa precisa de alguém que conheça o ERP por dentro e saiba construir à volta dele, com sistemas e IA aplicada, fale comigo. Em 30 minutos mostro os projetos e como foram feitos. O caminho mais rápido é uma mensagem no LinkedIn.",
       "site": "Site com todas as animações",
       "outros": "Esta carta também está disponível em"
-    }
+    },
+    "comunidade": {
+      "titulo": "Comunidade",
+      "intro": "Gosto de devolver à comunidade académica o que aprendo no mercado, em palestras e cursos para alunos de tecnologia.",
+      "palestras": "Palestras e cursos",
+      "eventos": [
+        {
+          "quando": "set/2026, 1 dia",
+          "titulo": "Palestra “Como conseguir o primeiro estágio na era da IA”",
+          "onde": "Semana da Tecnologia, FATEC Sorocaba",
+          "texto": "Apresentei aos alunos o meu percurso profissional e a forma como a inteligência artificial está a mudar a procura do primeiro estágio na área da tecnologia.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        },
+        {
+          "quando": "out/2024, 3 dias",
+          "titulo": "Curso voluntário “React e TypeScript”",
+          "onde": "31.ª Semana da Tecnologia, FATEC Sorocaba",
+          "texto": "Dei como voluntário o curso “React e TypeScript – Parte 01 e Parte 02”, focado em desenvolvimento web, componentização, tipagem com TypeScript e aplicação prática de conceitos usados no mercado.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        }
+      ],
+      "youtube": {
+        "titulo": "Canal no YouTube",
+        "quando": "domingos e quartas-feiras",
+        "texto": "No canal Gustavo Rocha partilho o que aprendo na prática: ERP, bases de dados, desenvolvimento, inteligência artificial e os bastidores de uma carreira em TI.",
+        "rotulos": {
+          "total": "visualizações desde jan/2026",
+          "videos": "vídeos",
+          "shorts": "Shorts"
+        },
+        "visualizacoes": "{n} visualizações",
+        "maisVistos": "Mais vistos",
+        "tipos": {
+          "video": "Vídeo",
+          "short": "Short"
+        },
+        "abrir": "Abrir o canal",
+        "data": "Números do YouTube em {data}."
+      }
+    },
+    "capaProjetos": "projetos, cada um com uma animação"
   },
   "es": {
     "arquivo": "carta-de-presentacion-gustavo-rocha.pdf",
@@ -442,7 +484,7 @@
     "data": "Sorocaba (Brasil), diciembre de 2026",
     "nome": "Gustavo Rocha Maia",
     "cargo": "Analista de TI Semi Senior, Full Stack, ERP TOTVS e IA aplicada",
-    "chamada": "Ayudé a poner TOTVS Protheus en producción para más de 300 usuarios. Después, creé sistemas e IA para la fábrica y para TI.",
+    "chamada": "Ayudé a poner <strong>TOTVS Protheus</strong> en producción para más de <strong>300 usuarios</strong>. Después, creé sistemas e IA para la fábrica y para TI.",
     "pagina": "{n} de {t}",
     "carta": {
       "destinatario": "Al equipo de selección",
@@ -535,7 +577,7 @@
       ]
     },
     "formacao": {
-      "titulo": "Formación, investigación y comunidad",
+      "titulo": "Formación e investigación",
       "formacao": "Formación",
       "escolas": [
         {
@@ -595,25 +637,6 @@
           "Español",
           "limitado"
         ]
-      ],
-      "comunidade": "Comunidad",
-      "eventos": [
-        {
-          "quando": "sep/2026, 1 día",
-          "titulo": "Charla “Cómo conseguir la primera pasantía en la era de la IA”",
-          "onde": "Semana de la Tecnología, FATEC Sorocaba"
-        },
-        {
-          "quando": "oct/2024, 3 días",
-          "titulo": "Curso voluntario “React y TypeScript”",
-          "onde": "31.ª Semana de la Tecnología, FATEC Sorocaba"
-        },
-        {
-          "quando": "domingos y miércoles",
-          "titulo": "Canal Gustavo Rocha en YouTube",
-          "onde": "ERP, bases de datos, desarrollo e IA en la práctica",
-          "numeros": "{total} visualizaciones desde ene/2026: {videos} videos, con {vv}, y {shorts} Shorts, con {sv}. Datos del {data}."
-        }
       ]
     },
     "projetos": {
@@ -627,7 +650,47 @@
       "texto": "Si su equipo necesita a alguien que conozca el ERP por dentro y sepa construir a su alrededor, con sistemas e IA aplicada, escríbame. En 30 minutos le muestro los proyectos y cómo los hice. El camino más rápido es un mensaje por LinkedIn.",
       "site": "Sitio con todas las animaciones",
       "outros": "Esta carta también está disponible en"
-    }
+    },
+    "comunidade": {
+      "titulo": "Comunidad",
+      "intro": "Me gusta devolver a la comunidad académica lo que aprendo en el mercado, con charlas y cursos para estudiantes de tecnología.",
+      "palestras": "Charlas y cursos",
+      "eventos": [
+        {
+          "quando": "sep/2026, 1 día",
+          "titulo": "Charla “Cómo conseguir la primera pasantía en la era de la IA”",
+          "onde": "Semana de la Tecnología, FATEC Sorocaba",
+          "texto": "Presenté a los alumnos mi trayectoria profesional y cómo la inteligencia artificial está cambiando la búsqueda de la primera pasantía en tecnología.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        },
+        {
+          "quando": "oct/2024, 3 días",
+          "titulo": "Curso voluntario “React y TypeScript”",
+          "onde": "31.ª Semana de la Tecnología, FATEC Sorocaba",
+          "texto": "Impartí como voluntario el curso “React y TypeScript – Parte 01 y Parte 02”, centrado en desarrollo web, componentización, tipado con TypeScript y aplicación práctica de conceptos usados en el mercado.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        }
+      ],
+      "youtube": {
+        "titulo": "Canal de YouTube",
+        "quando": "domingos y miércoles",
+        "texto": "En el canal Gustavo Rocha comparto lo que aprendo en la práctica: ERP, bases de datos, desarrollo, inteligencia artificial y los entresijos de una carrera en TI.",
+        "rotulos": {
+          "total": "visualizaciones desde ene/2026",
+          "videos": "videos",
+          "shorts": "Shorts"
+        },
+        "visualizacoes": "{n} visualizaciones",
+        "maisVistos": "Más vistos",
+        "tipos": {
+          "video": "Video",
+          "short": "Short"
+        },
+        "abrir": "Abrir el canal",
+        "data": "Datos de YouTube del {data}."
+      }
+    },
+    "capaProjetos": "proyectos, cada uno con una animación"
   },
   "en": {
     "arquivo": "cover-letter-gustavo-rocha.pdf",
@@ -636,7 +699,7 @@
     "data": "Sorocaba, Brazil, December 2026",
     "nome": "Gustavo Rocha Maia",
     "cargo": "Mid-level IT Analyst, Full Stack, TOTVS ERP and applied AI",
-    "chamada": "I helped take TOTVS Protheus live for more than 300 users. Then I built systems and AI for the factory and for IT.",
+    "chamada": "I helped take <strong>TOTVS Protheus</strong> live for more than <strong>300 users</strong>. Then I built systems and AI for the factory and for IT.",
     "pagina": "{n} of {t}",
     "carta": {
       "destinatario": "To the hiring team",
@@ -729,7 +792,7 @@
       ]
     },
     "formacao": {
-      "titulo": "Education, research and community",
+      "titulo": "Education and research",
       "formacao": "Education",
       "escolas": [
         {
@@ -789,25 +852,6 @@
           "Spanish",
           "limited"
         ]
-      ],
-      "comunidade": "Community",
-      "eventos": [
-        {
-          "quando": "Sep 2026, 1 day",
-          "titulo": "Talk “How to land your first internship in the age of AI”",
-          "onde": "Technology Week, FATEC Sorocaba"
-        },
-        {
-          "quando": "Oct 2024, 3 days",
-          "titulo": "Volunteer course “React and TypeScript”",
-          "onde": "31st Technology Week, FATEC Sorocaba"
-        },
-        {
-          "quando": "Sundays and Wednesdays",
-          "titulo": "Gustavo Rocha channel on YouTube",
-          "onde": "ERP, databases, development and AI in practice",
-          "numeros": "{total} views since Jan 2026: {videos} videos with {vv} and {shorts} Shorts with {sv}. Figures as of {data}."
-        }
       ]
     },
     "projetos": {
@@ -821,7 +865,50 @@
       "texto": "If your team needs someone who knows the ERP from the inside and can build around it, with systems and applied AI, get in touch. In 30 minutes I can show you the projects and how they were built. The quickest way is a message on LinkedIn.",
       "site": "Site with all the animations",
       "outros": "This letter is also available in"
-    }
+    },
+    "comunidade": {
+      "titulo": "Community",
+      "intro": "I like giving back to the academic community what I learn in the industry, through talks and courses for technology students.",
+      "palestras": "Talks and courses",
+      "eventos": [
+        {
+          "quando": "Sep 2026, 1 day",
+          "titulo": "Talk “How to land your first internship in the age of AI”",
+          "onde": "Technology Week, FATEC Sorocaba",
+          "texto": "I shared my career path with students and how artificial intelligence is changing the search for a first internship in tech.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        },
+        {
+          "quando": "Oct 2024, 3 days",
+          "titulo": "Volunteer course “React and TypeScript”",
+          "onde": "31st Technology Week, FATEC Sorocaba",
+          "texto": "I volunteered to teach the course “React and TypeScript – Part 01 and Part 02”, focused on web development, component design, TypeScript typing and hands-on practice with concepts used in industry.",
+          "logo": "img/logos/fatec-sorocaba.png"
+        }
+      ],
+      "youtube": {
+        "titulo": "YouTube channel",
+        "quando": "Sundays and Wednesdays",
+        "texto": "On the Gustavo Rocha channel I share what I learn in practice: ERP, databases, development, artificial intelligence and the behind-the-scenes of an IT career.",
+        "rotulos": {
+          "total": "views since Jan 2026",
+          "videos": "videos",
+          "shorts": "Shorts"
+        },
+        "visualizacoes": "{n} views",
+        "maisVistos": "Most watched",
+        "tipos": {
+          "video": "Video",
+          "short": "Short"
+        },
+        "abrir": "Open the channel",
+        "data": "YouTube figures as of {data}."
+      }
+    },
+    "capaProjetos": "projects, each with an animation"
   },
-  "logoEmpresa": "img/logos/alberflex-a.png"
+  "logoEmpresa": "img/logos/alberflex-a.png",
+  "youtubeTitulos": {
+    "yIOqEAgfh_Y": "Pós-Tech na FIAP"
+  }
 }

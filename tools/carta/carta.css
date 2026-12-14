@@ -1,20 +1,24 @@
-/* Carta de apresentação: A4, as cores e a tipografia do site (IBM Plex) */
+/* Carta de apresentação: A4, as cores e a tipografia do site (IBM Plex). Capa navy com moldura
+   dourada; páginas internas em papel marfim com a faixa navy e o fio dourado no topo */
 @page { size: A4; margin: 0 }
 :root {
   --navy: #0B1424;     /* fundo do site, capa e fecho */
   --marfim: #ECE8E1;   /* texto sobre o navy */
   --nevoa: #AFB4BD;    /* texto secundário sobre o navy */
+  --nevoa2: #8E96A4;   /* texto terciário sobre o navy */
   --ouro: #C9A96E;     /* fios e marcadores */
-  --ouro-t: #87682D;   /* ouro para texto sobre o branco (contraste 5:1) */
-  --tinta: #1A2232;    /* texto sobre o branco */
-  --cinza: #4D5566;    /* texto secundário sobre o branco */
-  --linha: #DDE0E6;    /* fios sobre o branco */
+  --ouro2: #DCC28F;    /* destaques no título da capa */
+  --ouro-t: #7A5C24;   /* bronze: o dourado para texto pequeno sobre o marfim */
+  --papel: #F5F2EB;    /* papel marfim das páginas internas */
+  --tinta: #1A2232;    /* texto sobre o papel */
+  --cinza: #4D5566;    /* texto secundário sobre o papel */
+  --linha: #DCD7CC;    /* fios sobre o papel */
   --mx: 16mm;          /* margem lateral */
 }
 * { box-sizing: border-box }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
 body {
-  margin: 0; color: var(--tinta);
+  margin: 0; color: var(--tinta); background: var(--papel);
   font: 400 9.5pt/1.5 "IBM Plex Sans", system-ui, sans-serif;
   font-variant-numeric: lining-nums; font-kerning: normal;
 }
@@ -29,9 +33,20 @@ h1, h2, h3 { text-wrap: balance }
 .pg {
   position: relative; width: 210mm; height: 297mm; overflow: hidden;
   display: flex; flex-direction: column;
-  padding: 15mm var(--mx) 10mm;
+  padding: 0 var(--mx) 10mm;
+  background: var(--papel);
   break-after: page;
 }
+/* faixa navy no topo das páginas internas, com o fio dourado embaixo */
+.faixa {
+  display: flex; justify-content: space-between; align-items: center; gap: 10mm;
+  margin: 0 calc(-1 * var(--mx)) 10mm; padding: 0 var(--mx); height: 17mm;
+  background: var(--navy); border-bottom: .5mm solid var(--ouro);
+}
+.faixa .logo { font-size: 11pt }
+.faixa-d { display: grid; justify-items: end; gap: .8mm; font: 400 8pt/1.2 "IBM Plex Mono", ui-monospace, monospace; color: var(--nevoa) }
+.faixa-d .para { color: var(--ouro) }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 .pg:last-child { break-after: auto }
 .miolo { flex: 1; min-height: 0; display: flex; flex-direction: column }
 .rodape {
@@ -44,19 +59,25 @@ h2 { font-size: 24pt; line-height: 1.08; font-weight: 600; letter-spacing: -.02e
 h3 { font-size: 11pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
 .n { font-weight: 600; color: var(--navy) }
 
-/* capa */
-.capa { justify-content: space-between; background: var(--navy); color: var(--marfim); padding: 16mm var(--mx) 16mm }
-.topo { display: flex; justify-content: space-between; align-items: baseline; font-size: 9pt; color: var(--nevoa) }
+/* capa: navy com moldura fina, título leve com dois destaques em dourado */
+.capa { padding: 7.5mm; background: var(--navy); color: var(--marfim) }
+.moldura { flex: 1; display: flex; flex-direction: column; padding: 15mm 15mm 14mm; border: .3mm solid rgba(201, 169, 110, .28) }
+.topo { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 4mm; border-bottom: .25mm solid rgba(236, 232, 225, .1); font: 400 8pt/1 "IBM Plex Mono", ui-monospace, monospace; color: var(--nevoa2) }
 .logo { font: 500 12pt/1 "IBM Plex Mono", ui-monospace, monospace; color: var(--marfim) }
 .logo b { font-weight: 500; color: var(--ouro) }
-.quem { display: flex; align-items: flex-end; gap: 7mm }
-.foto { flex: none; width: 30mm; height: 30mm; object-fit: cover; border-radius: 1mm }
-.capa h1 { font-size: 34pt; line-height: 1; font-weight: 600; letter-spacing: -.03em }
-.capa .cargo { margin-top: 3.5mm; font-size: 11.5pt; line-height: 1.35; font-weight: 500; color: var(--ouro) }
-.chamada { max-width: 160mm; font-size: 30pt; line-height: 1.2; font-weight: 500; letter-spacing: -.02em }
-.capa .foto { border-radius: 50% }
-.yt { margin-top: 1.5mm; font-size: 9pt; line-height: 1.45; color: var(--cinza) }
-.yt strong { font-weight: 600; color: var(--navy) }
+.capa-c { flex: 1; display: flex; flex-direction: column; justify-content: center }
+.chamada { max-width: 165mm; font-size: 32pt; line-height: 1.18; font-weight: 300; letter-spacing: -.02em; color: var(--marfim) }
+.chamada strong { font-weight: 600; color: var(--ouro2) }
+.capa-n { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8mm; margin-top: 15mm }
+.capa-n li { padding-top: 5mm; border-top: .3mm solid rgba(236, 232, 225, .22) }
+.capa-n strong { display: block; font-size: 28pt; line-height: 1; font-weight: 300; color: var(--ouro) }
+.capa-n span { display: block; margin-top: 3mm; font-size: 9pt; line-height: 1.45; color: var(--nevoa) }
+.quem { display: flex; align-items: center; gap: 9mm; padding-top: 9mm; border-top: .25mm solid rgba(236, 232, 225, .1) }
+.anel { flex: none; padding: 1.6mm; border: .3mm solid var(--ouro); border-radius: 50% }
+.foto { width: 31mm; height: 31mm; object-fit: cover; border-radius: 50% }
+.capa h1 { font-size: 26pt; line-height: 1; font-weight: 600; letter-spacing: -.02em }
+.capa .cargo { margin-top: 2.5mm; font-size: 11pt; line-height: 1.35; font-weight: 500; color: var(--ouro) }
+.capa-l { display: flex; gap: 6mm; margin-top: 3mm; font: 400 8.5pt/1 "IBM Plex Mono", ui-monospace, monospace; color: var(--nevoa) }
 
 /* a imagem de cada animação: o link abre o GIF, e o botão de play diz que ela anda.
    Fica no canto inferior direito, a área mais vazia das nove cenas, para não cobrir rótulos. */
@@ -73,27 +94,26 @@ h3 { font-size: 11pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
 .play[data-canto="te"] { bottom: auto; top: 2.5mm; right: auto; left: 2.5mm }
 .play[data-canto="be"] { right: auto; left: 2.5mm }
 
-/* carta */
-.carta .miolo { display: grid; grid-template-columns: 46mm minmax(0, 1fr); column-gap: 10mm; align-content: start; padding-top: 12mm }
-.lado { padding-top: .7mm; font-size: 8.5pt; line-height: 1.45; color: var(--cinza) }
-.lado .para { font-size: 9.5pt; font-weight: 600; color: var(--navy) }
-.lado .data { margin-top: 1.5mm }
-/* o que a pessoa leva ao contratar, para quem só passa os olhos */
-.oferta { margin-top: 16mm }
-.oferta h2 { font-size: 9.5pt; line-height: 1.3; letter-spacing: 0; color: var(--navy) }
-.oferta ul { display: grid; gap: 5mm; margin-top: 4mm }
-.oferta li { padding-left: 3mm; border-left: .35mm solid var(--ouro) }
-.oferta b { display: block; font-size: 9pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
-.oferta span { display: block; margin-top: 1mm; font-size: 8pt; line-height: 1.45 }
-.texto { max-width: 122mm; font-size: 10pt; line-height: 1.58 }
+/* carta: o que levo, em três colunas, o texto em largura cheia e a assinatura no pé */
+.oferta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7mm }
+.oferta li { padding-top: 3.5mm; border-top: .35mm solid var(--ouro) }
+.oferta b { display: block; font-size: 10pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
+.oferta span { display: block; margin-top: 1.5mm; font-size: 8.5pt; line-height: 1.5; color: var(--cinza) }
+.texto { margin-top: 9mm; font-size: 10pt; line-height: 1.62 }
+.texto > .saud { margin-bottom: 5mm; font-size: 17pt; line-height: 1.2; font-weight: 300; color: var(--navy) }
 .texto > p + p { margin-top: 3.4mm }
-.texto > .desp { margin-top: 7mm }
-.texto > .assin { margin-top: 2mm; font-size: 12pt; font-weight: 600; color: var(--navy) }
-.texto > .assin-c { margin-top: .5mm; font-size: 8.5pt; color: var(--cinza) }
-.texto > .assin-l { display: flex; gap: 6mm; margin-top: 3mm; font-size: 8.5pt; color: var(--ouro-t); font-weight: 500 }
+.assina { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; margin-top: auto; padding-top: 5mm; border-top: .25mm solid var(--linha) }
+.desp { font-size: 9.5pt; color: var(--cinza) }
+.assin { margin-top: 2mm; font-size: 18pt; line-height: 1.1; font-weight: 600; letter-spacing: -.01em; color: var(--navy) }
+.assin-c { margin-top: 1.5mm; font-size: 9pt; font-weight: 500; color: var(--ouro-t) }
+.assin-l { display: grid; justify-items: end; gap: 2mm; font: 400 8.5pt/1.2 "IBM Plex Mono", ui-monospace, monospace; color: var(--navy) }
+.assin-l a { border-bottom: .25mm solid var(--ouro) }
+.carta .miolo { padding-top: 2mm }
 
 /* trajetória */
-.emp { display: flex; align-items: center; gap: 1.8mm; margin-top: 1.2mm; font-size: 9pt; font-weight: 500; color: var(--navy) }
+.pos { display: flex; align-items: center; flex-wrap: wrap }
+/* posição | logo: o fio separa o cargo da empresa */
+.emp { display: flex; align-items: center; gap: 1.6mm; margin-left: 3.5mm; padding-left: 3.5mm; border-left: .4mm solid var(--ouro); font-size: 10pt; font-weight: 500; color: var(--navy) }
 .emp img { height: 4.2mm; width: auto }
 .fatos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-bottom: 12mm }
 .fatos li { padding-left: 3.2mm; border-left: .35mm solid var(--ouro) }
@@ -184,3 +204,25 @@ h3 { font-size: 11pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
 .outros { margin-top: auto; padding-top: 8mm; font-size: 8.5pt; color: var(--nevoa) }
 .outros a { color: var(--marfim); border-bottom: .25mm solid rgba(201, 169, 110, .55) }
 .fecho .rodape { color: var(--nevoa) }
+
+/* comunidade: página própria para o canal e as palestras */
+.comu .q { font-size: 8.5pt; font-weight: 500; color: var(--ouro-t) }
+.canal { display: grid; grid-template-columns: minmax(0, 1fr) 30mm; gap: 10mm; align-items: start; padding: 6mm 0; border-top: .35mm solid var(--ouro) }
+.canal h3 { font-size: 15pt }
+.canal .q { margin-top: 1mm }
+.canal-x { margin-top: 3mm; font-size: 10.5pt; line-height: 1.55 }
+.canal-qr { display: grid; justify-items: center; gap: 2mm; font-size: 8pt; font-weight: 500; color: var(--ouro-t); text-align: center }
+.canal-qr svg { width: 26mm; height: 26mm }
+.yt-n { margin: 2mm 0 8mm }
+.yt-n strong { font-size: 24pt }
+.mv-t, .pal-t { margin-bottom: 2.5mm }
+.mv li { display: flex; justify-content: space-between; gap: 6mm; align-items: baseline; padding: 3mm 0; border-top: .25mm solid var(--linha) }
+.mv li:last-child { border-bottom: .25mm solid var(--linha) }
+.mv a { font-weight: 500; color: var(--navy) }
+.mv span { flex: none; font-size: 9pt; color: var(--cinza) }
+.yt-data { margin: 2.5mm 0 11mm; font-size: 8pt; color: var(--cinza) }
+.pal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10mm }
+.pal li { display: grid; grid-template-columns: 17mm minmax(0, 1fr); gap: 4mm; align-items: start; padding-top: 4mm; border-top: .35mm solid var(--ouro) }
+.pal .n { margin-top: 1mm; line-height: 1.35 }
+.pal .onde { margin-top: 1mm; font-size: 8.5pt; color: var(--cinza) }
+.pal-x { margin-top: 2.5mm; font-size: 9.5pt; line-height: 1.5 }

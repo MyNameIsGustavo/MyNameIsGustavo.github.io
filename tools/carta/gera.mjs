@@ -71,7 +71,7 @@ function confere() {
   for (const l of IDIOMAS) {
     const k = c[l];
     if (!k) { erros.push(`falta o idioma ${l}`); continue; }
-    exige(k, ['arquivo', 'tituloPdf', 'rotulo', 'data', 'nome', 'cargo', 'chamada', 'pagina', 'carta', 'trajetoria', 'formacao', 'projetos', 'fechamento'], l);
+    exige(k, ['arquivo', 'tituloPdf', 'rotulo', 'data', 'nome', 'cargo', 'chamada', 'pagina', 'carta', 'trajetoria', 'formacao', 'comunidade', 'projetos', 'fechamento'], l);
     if (!/^[a-z0-9-]+\.pdf$/.test(k.arquivo || '')) erros.push(`${l}: "arquivo" usa só letras minúsculas, números e hífens e termina em .pdf`);
     if (arquivos.has(k.arquivo)) erros.push(`${l}: "arquivo" repetido (${k.arquivo})`);
     arquivos.add(k.arquivo);
@@ -80,11 +80,12 @@ function confere() {
     exige(k.carta, ['destinatario', 'saudacao', 'paragrafos', 'despedida', 'oferta'], `${l}.carta`);
     exige(k.carta?.oferta, ['titulo', 'itens'], `${l}.carta.oferta`);
     exige(k.trajetoria, ['titulo', 'sub', 'fatos', 'itens'], `${l}.trajetoria`);
-    exige(k.formacao, ['titulo', 'formacao', 'escolas', 'porto', 'certificacoes', 'certs', 'idiomas', 'linguas', 'comunidade', 'eventos'], `${l}.formacao`);
+    exige(k.formacao, ['titulo', 'formacao', 'escolas', 'porto', 'certificacoes', 'certs', 'idiomas', 'linguas'], `${l}.formacao`);
+    exige(k.comunidade, ['titulo', 'intro', 'palestras', 'eventos', 'youtube'], `${l}.comunidade`);
     exige(k.projetos, ['titulo', 'intro', 'ver', 'duracao'], `${l}.projetos`);
     if (k.projetos?.duracao && !k.projetos.duracao.includes('{s}')) erros.push(`${l}.projetos.duracao: use {s} no lugar dos segundos`);
     exige(k.fechamento, ['titulo', 'texto', 'site', 'outros'], `${l}.fechamento`);
-    for (const x of [...(k.formacao?.escolas || []), ...(k.formacao?.certs || [])]) imagens.push(x.logo);
+    for (const x of [...(k.formacao?.escolas || []), ...(k.formacao?.certs || []), ...(k.comunidade?.eventos || [])]) imagens.push(x.logo);
   }
   for (const f of new Set(imagens)) if (!f || !existsSync(path.join(RAIZ, f))) erros.push(`imagem não encontrada: ${f}`);
   if (erros.length) para('data/carta.json:\n  ' + erros.join('\n  '));
@@ -114,7 +115,7 @@ function servidor() {
 
 // as fontes do site (IBM Plex) vêm do npm, para a carta não depender da rede
 function cssFontes(origem) {
-  const faces = [['ibm-plex-sans', ['400', '500', '600']], ['ibm-plex-mono', ['400', '500']]];
+  const faces = [['ibm-plex-sans', ['300', '400', '500', '600']], ['ibm-plex-mono', ['400', '500']]];
   return faces.flatMap(([fam, pesos]) => pesos.map(p =>
     readFileSync(path.join(FONTES, fam, p + '.css'), 'utf8').replaceAll('url(./files/', `url(${origem}/_fontes/${fam}/files/`))).join('\n');
 }
@@ -232,6 +233,7 @@ async function imprime(b, origem, l) {
   const svg = u => QRCode.toString(u, { type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#0B1424', light: '#0000' } })
     .then(s => s.replace('<svg ', '<svg aria-hidden="true" '));
   qr.set('site', await svg(c.site));
+  qr.set('youtube', await svg(c.contatos.youtube));
   for (const p of t.projetos) qr.set(p.id, await svg(gifs.get(p.id).url));
   const html = documento({ l, c, k, ui: t.ui, projetos, qr, gifs, youtube: JSON.parse(readFileSync(path.join(RAIZ, 'data', 'stats.json'), 'utf8')), fontes: cssFontes(origem), css: readFileSync(path.join(AQUI, 'carta.css'), 'utf8') });
   mkdirSync(path.join(TRAB, 'html'), { recursive: true });

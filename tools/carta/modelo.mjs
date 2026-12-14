@@ -47,7 +47,7 @@ export async function posicionaPlay() {
 }
 
 export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, css }) {
-  const total = 4 + c.ordemProjetos.length;
+  const total = 5 + c.ordemProjetos.length;
   const rodape = n => `<footer class="rodape"><span>${esc(k.nome)}</span><span>${esc(k.pagina.replace('{n}', n).replace('{t}', total))}</span></footer>`;
   // números do canal, de data/stats.json (o mesmo arquivo que o site lê)
   const fmt = n => new Intl.NumberFormat(l, { useGrouping: 'always' }).format(n);   // 'always': es e pt-PT não separam milhar com 4 dígitos
@@ -64,39 +64,53 @@ export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, cs
     return `<a class="assistir" href="${esc(g.url)}">${qr.get(p.id)}<span><b>${esc(k.projetos.ver)}</b><small>${esc(k.projetos.duracao.replace('{s}', Math.round(g.segundos)))}</small></span></a>`;
   };
 
+  // faixa navy com fio dourado no topo das páginas internas, como a barra do site
+  const faixa = dir => `<header class="faixa sangra"><a class="logo" href="${esc(c.site)}">gustavo<b>.</b>rocha</a><div class="faixa-d">${dir}</div></header>`;
+  const faixaPadrao = faixa(`<span>${esc(k.rotulo)}</span>`);
+  const comFaixa = html => html.replace(/(<section class="pg [^"]*">)/, `$1\n  ${faixaPadrao}`);
+
   const capa = `
 <section class="pg capa">
-  <header class="topo">
-    <a class="logo" href="${esc(c.site)}">gustavo<b>.</b>rocha</a>
-    <span>${esc(k.rotulo)}</span>
-  </header>
-  <p class="chamada">${esc(k.chamada)}</p>
-  <div class="quem">
-    <img class="foto" src="/${esc(c.foto)}" alt="${esc(k.nome)}">
-    <div>
-      <h1>${esc(k.nome)}</h1>
-      <p class="cargo">${esc(k.cargo)}</p>
+  <div class="moldura">
+    <header class="topo">
+      <a class="logo" href="${esc(c.site)}">gustavo<b>.</b>rocha</a>
+      <span>${esc(k.rotulo)}</span>
+    </header>
+    <div class="capa-c">
+      <p class="chamada">${rico(k.chamada)}</p>
+      <ul class="capa-n">
+        <li><strong>${esc(T.fatos[1].valor)}</strong><span>${esc(T.fatos[1].texto)}</span></li>
+        <li><strong>${esc(T.fatos[2].valor)}</strong><span>${esc(T.fatos[2].texto)}</span></li>
+        <li><strong>${c.ordemProjetos.flat().length}</strong><span>${esc(k.capaProjetos)}</span></li>
+      </ul>
+    </div>
+    <div class="quem">
+      <span class="anel"><img class="foto" src="/${esc(c.foto)}" alt="${esc(k.nome)}"></span>
+      <div>
+        <h1>${esc(k.nome)}</h1>
+        <p class="cargo">${esc(k.cargo)}</p>
+        <p class="capa-l">${[c.contatos.linkedin, c.site].map(u => `<a href="${esc(u)}">${esc(curto(u))}</a>`).join('')}</p>
+      </div>
     </div>
   </div>
 </section>`;
 
   const carta = `
 <section class="pg carta">
+  ${faixa(`<span class="para">${esc(k.carta.destinatario)}</span><span>${esc(k.data)}</span>`)}
   <div class="miolo">
-    <aside class="lado">
-      <p class="para">${esc(k.carta.destinatario)}</p>
-      <p class="data">${esc(k.data)}</p>
-      <div class="oferta">
-        <h2>${esc(O.titulo)}</h2>
-        <ul>${O.itens.map(i => `<li><b>${esc(i.titulo)}</b><span>${esc(i.texto)}</span></li>`).join('')}</ul>
-      </div>
-    </aside>
+    <h2 class="oculto">${esc(O.titulo)}</h2>
+    <ul class="oferta">${O.itens.map(i => `<li><b>${esc(i.titulo)}</b><span>${esc(i.texto)}</span></li>`).join('')}</ul>
     <div class="texto">
       <p class="saud">${esc(k.carta.saudacao)}</p>
       ${k.carta.paragrafos.map(p => `<p>${rico(comNumeros(p))}</p>`).join('\n      ')}
-      <p class="desp">${esc(k.carta.despedida)}</p>
-      <p class="assin">${esc(k.nome)}</p>
-      <p class="assin-c">${esc(k.cargo)}</p>
+    </div>
+    <div class="assina">
+      <div>
+        <p class="desp">${esc(k.carta.despedida)}</p>
+        <p class="assin">${esc(k.nome)}</p>
+        <p class="assin-c">${esc(k.cargo)}</p>
+      </div>
       <p class="assin-l">${[c.contatos.linkedin, c.site].map(u => `<a href="${esc(u)}">${esc(curto(u))}</a>`).join('')}</p>
     </div>
   </div>
@@ -119,8 +133,7 @@ export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, cs
       ${T.itens.map(i => `<li>
         <p class="per">${esc(i.periodo)}</p>
         <div>
-          <h3>${esc(i.cargo)}</h3>
-          <p class="emp"><img src="/${esc(c.logoEmpresa)}" alt="">Alberflex</p>
+          <div class="pos"><h3>${esc(i.cargo)}</h3><p class="emp"><img src="/${esc(c.logoEmpresa)}" alt="">Alberflex</p></div>
           <p class="res">${esc(i.resumo)}</p>
           <ul class="feitos">${i.feitos.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
         </div>
@@ -159,12 +172,41 @@ export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, cs
         <dl class="linguas">${F.linguas.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
       </div>
     </div>
-    <h3>${esc(F.comunidade)}</h3>
-    <ul class="eventos">
-      ${F.eventos.map(e => `<li><p class="q">${esc(e.quando)}</p><p class="n">${esc(e.titulo)}</p><p>${esc(e.onde)}</p>${e.numeros ? `<p class="yt">${numerosYoutube(e.numeros)}</p>` : ''}</li>`).join('\n      ')}
-    </ul>
   </div>
   ${rodape(4)}
+</section>`;
+
+  // comunidade: o canal no YouTube, com os números de data/stats.json, e as palestras e cursos
+  const C = k.comunidade, Y = C.youtube;
+  const maisVistos = [['video', youtube.videos.top], ['short', youtube.shorts.top]].filter(([, v]) => v)
+    .sort((a, b) => b[1].views - a[1].views)
+    .map(([tipo, v]) => `<li><a href="${esc(tipo === 'short' ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`)}">${esc(c.youtubeTitulos?.[v.id] || v.title)}</a><span>${esc(Y.tipos[tipo])}, ${esc(Y.visualizacoes.replace('{n}', fmt(v.views)))}</span></li>`).join('');
+  const comunidade = `
+<section class="pg comu">
+  <div class="miolo">
+    <header class="cab"><div><h2>${esc(C.titulo)}</h2><p class="sub">${esc(C.intro)}</p></div></header>
+    <div class="canal">
+      <div class="canal-t">
+        <h3>${esc(Y.titulo)}</h3>
+        <p class="q">${esc(Y.quando)}</p>
+        <p class="canal-x">${esc(Y.texto)}</p>
+      </div>
+      <a class="canal-qr" href="${esc(c.contatos.youtube)}">${qr.get('youtube')}<span>${esc(Y.abrir)}</span></a>
+    </div>
+    <ul class="fatos yt-n">
+      <li><strong>${fmt(youtube.total)}</strong><span>${esc(Y.rotulos.total)}</span></li>
+      <li><strong>${fmt(youtube.videos.count)}</strong><span>${esc(Y.rotulos.videos)}, ${esc(Y.visualizacoes.replace('{n}', fmt(youtube.videos.views)))}</span></li>
+      <li><strong>${fmt(youtube.shorts.count)}</strong><span>${esc(Y.rotulos.shorts)}, ${esc(Y.visualizacoes.replace('{n}', fmt(youtube.shorts.views)))}</span></li>
+    </ul>
+    <h3 class="mv-t">${esc(Y.maisVistos)}</h3>
+    <ul class="mv">${maisVistos}</ul>
+    <p class="yt-data">${esc(Y.data.replace('{data}', new Intl.DateTimeFormat(l, { dateStyle: 'long' }).format(new Date(youtube.updated))))}</p>
+    <h3 class="pal-t">${esc(C.palestras)}</h3>
+    <ul class="pal">
+      ${C.eventos.map(e => `<li><span class="lg"><img src="/${esc(e.logo)}" alt=""></span><div><p class="q">${esc(e.quando)}</p><p class="n">${esc(e.titulo)}</p><p class="onde">${esc(e.onde)}</p><p class="pal-x">${esc(e.texto)}</p></div></li>`).join('\n      ')}
+    </ul>
+  </div>
+  ${rodape(5)}
 </section>`;
 
   // cada projeto: uma imagem da animação, que abre o GIF, e ao lado o que ele resolve e os
@@ -227,7 +269,7 @@ export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, cs
   </div>`;
 
   const paginasProjetos = c.ordemProjetos.map((ids, i) => {
-    const n = 5 + i, ultima = i === c.ordemProjetos.length - 1;
+    const n = 6 + i, ultima = i === c.ordemProjetos.length - 1;
     return `
 <section class="pg projs${ultima ? ' fim' : ''}">
   <div class="miolo">
@@ -250,7 +292,7 @@ ${css}
 </style>
 </head>
 <body>
-${[capa, carta, trajetoria, formacao, ...paginasProjetos].join('\n')}
+${[capa, carta, ...[trajetoria, formacao, comunidade, ...paginasProjetos].map(comFaixa)].join('\n')}
 </body>
 </html>
 `;

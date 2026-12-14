@@ -25,7 +25,7 @@ Outras opções:
 - Carta, trajetória, formação e fechamento: `data/carta.json`, um bloco por idioma. O bloco `carta.oferta` é a coluna "O que levo para a sua equipe", ao lado da carta.
 - Projetos: `data/projetos.json`, os mesmos textos do site (nome, status, período, resultado, tecnologias, números e capítulos).
 - `ordemProjetos` diz quais projetos ficam em cada página; `destaques` são os que aparecem com a imagem maior e o caso completo (problema, o que eu fiz e resultado).
-- Imagem de cada projeto: o quadro que resume a animação, o mesmo que o site mostra com o movimento reduzido. A capa não tem animação: traz a chamada, o nome e a foto. Os números do canal no YouTube vêm de `data/stats.json`, o mesmo arquivo que o site lê.
+- Imagem de cada projeto: o quadro que resume a animação, o mesmo que o site mostra com o movimento reduzido. A capa não tem animação: traz a chamada, o nome e a foto. A página Comunidade (`comunidade` em data/carta.json) traz o canal no YouTube e as palestras; os números do canal e os mais vistos vêm de `data/stats.json`, o mesmo arquivo que o site lê, e a carta também cita o total no texto (`{total}`, `{videos}`, `{shorts}` nos parágrafos).
 - GIFs: o loop inteiro de cada animação, gravado no próprio site, 10 quadros por segundo e 720 px de largura. Embaixo da cena, uma barra mostra a etapa atual: o progresso, o nome e a frase de cada capítulo. Duas diferenças em relação ao site deixam o arquivo com menos da metade do tamanho: a câmera não desliza devagar e, quando muda de vista, corta seco no meio da passagem, junto com a troca de etapa. O código está em `anima.mjs`.
 - Layout: `modelo.mjs` (o HTML de cada página) e `carta.css`. As fontes (IBM Plex) vêm do npm, então o PDF sai igual sem internet.
 
@@ -35,7 +35,7 @@ Outras opções:
 - Fontes e imagens carregadas, nenhum erro no console, nem ao fotografar nem ao gravar os GIFs.
 - Cada link de animação do PDF tem o seu GIF em `carta/animacoes/`, e o GIF anima de fato. A duração escrita na carta ("GIF de 16 segundos") é lida do próprio arquivo.
 - O botão de play não cobre rótulo da cena: ele fica no canto inferior direito da imagem e, se ali houver rótulo ou objeto, vai para o canto mais vazio (`posicionaPlay`, em `modelo.mjs`). Se nenhum canto estiver vazio, o gerador avisa.
-- O número de páginas bate com o "PDF, 8 páginas" do cartão do Contato (chave `ca3` no `index.html` e nos arquivos de `i18n/`).
+- O número de páginas bate com o "PDF, N páginas" do cartão do Contato (chave `ca3` no `index.html` e nos arquivos de `i18n/`).
 - `script.js` aponta para o PDF de cada idioma (`CARTA`).
 
 ## Limites
