@@ -18,7 +18,7 @@
   const setNavH=()=>root.style.setProperty('--navh',nav.offsetHeight+'px');
 
   /* idiomas */
-  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261305';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+  const load=l=>new Promise((ok,ko)=>{if(l==='pt-BR'||I18N[l])return ok();const s=document.createElement('script');s.src='i18n/'+l+'.js?v=20261406';s.async=true;s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
   /* logo da instituição no início do contexto do projeto */
   let lbLabel=()=>{};const gLabel=l=>{const p=document.querySelector('.gnav .gp'),n=document.querySelector('.gnav .gn');if(p){p.setAttribute('aria-label',UI[l].lbPrev);n.setAttribute('aria-label',UI[l].lbNext);}};let ghRender=()=>{};let ytFmt=()=>{};let kgRender=()=>{};let introSync=()=>{};let kgUi=()=>{};let pjRender=()=>{};
   /* logos de tecnologias nas listas (destaques, competências e tags dos projetos) */
@@ -38,13 +38,13 @@
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
   /* carta de apresentação: um PDF por idioma, gerado por tools/carta */
-  const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
+  const CARTA_V='4ff1185dab';const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
   const render=l=>{
     lang=l;try{localStorage.setItem('lang',l)}catch(e){}
     root.lang=l;
     const dict=(I18N[l]&&I18N[l].T)||{};
     document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;el.innerHTML=(l!=='pt-BR'&&dict[k]!==undefined)?dict[k]:base[k];});
-    document.querySelectorAll('a[data-carta]').forEach(a=>{a.href='carta/'+CARTA[l];a.hreflang=l;});
+    document.querySelectorAll('a[data-carta]').forEach(a=>{a.href='carta/'+CARTA[l]+'?v='+CARTA_V;a.hreflang=l;});
     const yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
     const N=NAMES[l];
     links.forEach(a=>{a.querySelector('span').textContent=N[a.getAttribute('href').slice(1)];});
@@ -506,7 +506,7 @@ Videos sobre TI, carrera e IA en {yt|YouTube}.`,
   if(pjSec&&pjSec.querySelector('.pj-lista')){
     let pj=null;
     const direto=()=>/^#(projetos\/|caso$|alberflex$)/.test(location.hash);
-    const boot=()=>pj||(pj=import('./3d/projetos.js?v=20261305').then(m=>m.init(pjSec,{lang:root.lang,retag:techify}),()=>{pjSec.classList.add('pj-estatico');return null;}));
+    const boot=()=>pj||(pj=import('./3d/projetos.js?v=20261406').then(m=>m.init(pjSec,{lang:root.lang,retag:techify}),()=>{pjSec.classList.add('pj-estatico');return null;}));
     pjRender=l=>{if(pj||l!=='pt-BR')boot().then(a=>{if(a)a.lang(l);});};
     if(direto())boot();
     else{

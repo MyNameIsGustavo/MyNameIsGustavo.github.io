@@ -43,3 +43,7 @@ Outras opções:
 - Nenhum leitor de PDF comum (Chrome, Edge, Acrobat, Preview do Mac, Gmail, celular) anima um GIF dentro do PDF: ele apareceria parado. Por isso a carta mostra uma imagem por projeto, com o botão de play, e o clique, ou o código QR ao lado, abre o GIF animado.
 - Os links e os códigos QR apontam para https://mynameisgustavo.github.io/: só funcionam depois do push, com a pasta `carta/animacoes/` junto.
 - O e-mail fica de fora da carta até você decidir qual publicar.
+
+## Cache dos PDFs
+
+O endereço de cada PDF não muda, e o celular e o CDN do GitHub Pages guardam a cópia antiga. Por isso todo link de PDF do site leva `?v=` com um resumo dos PDFs de `carta/`: o build reescreve esse valor em `index.html` e em `CARTA_V` (`script.js`). Depois de trocar um PDF sem rodar o build (o CV, por exemplo), rode `node gera.mjs --so-versao`.

@@ -18,6 +18,7 @@ import path from 'node:path';
 import { readFile } from 'node:fs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { chromium } from 'playwright-core';
 import QRCode from 'qrcode';
 import { carrega, IDIOMAS } from '../3d/projetos/dados.mjs';
@@ -33,7 +34,7 @@ const ANIMACOES = path.join(SAIDA, 'animacoes');
 const FONTES = path.join(AQUI, 'node_modules', '@fontsource');
 
 const opcoes = process.argv.slice(2);
-for (const o of opcoes) if (!['--sem-quadros', '--sem-gif', '--previa'].includes(o) && !/^--(idioma|paralelo)=/.test(o)) para(`opção desconhecida: ${o}`);
+for (const o of opcoes) if (!['--sem-quadros', '--sem-gif', '--previa', '--so-versao'].includes(o) && !/^--(idioma|paralelo)=/.test(o)) para(`opção desconhecida: ${o}`);
 const semQuadros = opcoes.includes('--sem-quadros');
 const semGif = semQuadros || opcoes.includes('--sem-gif');
 const previa = opcoes.includes('--previa');
@@ -310,6 +311,25 @@ function conferePaginas(n) {
   if (errados.length) throw new Error(`a carta tem ${n} páginas: atualize "PDF, N páginas" (chave ca3) em ${errados.join(', ')}`);
 }
 
+// Os PDFs mudam e o endereço não: o celular e o CDN do GitHub Pages guardam a cópia antiga.
+// Cada link de PDF do site leva ?v= com um resumo dos PDFs de carta/, que muda quando um deles muda.
+function versiona() {
+  const pasta = path.join(RAIZ, 'carta');
+  const h = createHash('sha1');
+  for (const f of readdirSync(pasta).filter(f => f.endsWith('.pdf')).sort()) h.update(f).update(readFileSync(path.join(pasta, f)));
+  const v = h.digest('hex').slice(0, 10);
+  for (const [f, troca] of [
+    ['index.html', s => s.replace(/(carta\/[a-z0-9-]+\.pdf)(\?v=[0-9a-f]*)?(?=")/g, `$1?v=${v}`)],
+    ['script.js', s => s.replace(/const CARTA_V='[0-9a-f]*'/, `const CARTA_V='${v}'`)],
+  ]) {
+    const arq = path.join(RAIZ, f), antes = readFileSync(arq, 'utf8'), depois = troca(antes);
+    if (f === 'script.js' && !/const CARTA_V='/.test(antes)) throw new Error('script.js: falta const CARTA_V');
+    if (depois !== antes) writeFileSync(arq, depois);
+  }
+  console.log(`links dos PDFs com ?v=${v}`);
+}
+if (opcoes.includes('--so-versao')) { versiona(); process.exit(0); }
+
 // ---------- execução ----------
 const srv = await servidor();
 const origem = `http://127.0.0.1:${srv.address().port}`;
@@ -330,6 +350,7 @@ try {
   const contagens = new Set();
   for (const l of idiomas) contagens.add(await imprime(b, origem, l));
   for (const n of contagens) conferePaginas(n);
+  versiona();
   console.log(`pronto em ${Math.round((Date.now() - inicio) / 1000)} s`);
 } catch (e) {
   console.error('\n' + (e && e.message || e));
