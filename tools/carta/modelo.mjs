@@ -133,9 +133,9 @@ export function documento({ l, c, k, ui, projetos, qr, gifs, youtube, fontes, cs
       ${T.itens.map(i => `<li>
         <p class="per">${esc(i.periodo)}</p>
         <div>
-          <div class="pos"><h3>${esc(i.cargo)}</h3><p class="emp"><img src="/${esc(c.logoEmpresa)}" alt="">Alberflex</p></div>
+          <div class="pos"><h3>${esc(i.cargo)}</h3><p class="emp"><img src="/${esc(i.logo || c.logoEmpresa)}" alt="">${esc(i.empresa || 'Alberflex')}</p></div>
           <p class="res">${esc(i.resumo)}</p>
-          <ul class="feitos">${i.feitos.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+          ${i.feitos.length ? `<ul class="feitos">${i.feitos.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
         </div>
       </li>`).join('\n      ')}
     </ol>

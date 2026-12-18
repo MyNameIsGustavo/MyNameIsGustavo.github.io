@@ -115,12 +115,12 @@ h3 { font-size: 11pt; line-height: 1.3; font-weight: 600; color: var(--navy) }
 /* posição | logo: o fio separa o cargo da empresa */
 .emp { display: flex; align-items: center; gap: 1.6mm; margin-left: 3.5mm; padding-left: 3.5mm; border-left: .4mm solid var(--ouro); font-size: 10pt; font-weight: 500; color: var(--navy) }
 .emp img { height: 4.2mm; width: auto }
-.fatos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-bottom: 12mm }
+.fatos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6mm; margin-bottom: 9mm }
 .fatos li { padding-left: 3.2mm; border-left: .35mm solid var(--ouro) }
 .fatos strong { display: block; font-size: 15pt; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; color: var(--navy) }
 .fatos span { display: block; margin-top: 1mm; font-size: 8.5pt; line-height: 1.4; color: var(--cinza) }
 /* a linha do tempo: um ponto por cargo, ligados por um fio dourado */
-.linha > li { position: relative; display: grid; grid-template-columns: 33mm minmax(0, 1fr); column-gap: 10mm; padding-bottom: 10mm }
+.linha > li { position: relative; display: grid; grid-template-columns: 33mm minmax(0, 1fr); column-gap: 10mm; padding-bottom: 7mm }
 .linha > li::before {
   content: ""; position: absolute; left: 38mm; top: 1.5mm; z-index: 1;
   width: 2.6mm; height: 2.6mm; margin-left: -1.3mm; border-radius: 50%;

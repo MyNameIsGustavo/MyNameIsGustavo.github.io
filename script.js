@@ -38,7 +38,7 @@
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
   /* carta de apresentação: um PDF por idioma, gerado por tools/carta */
-  const CARTA_V='4ff1185dab';const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
+  const CARTA_V='c256012111';const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
   const render=l=>{
     lang=l;try{localStorage.setItem('lang',l)}catch(e){}
     root.lang=l;
@@ -217,7 +217,8 @@
     const KG={
       'pt-BR':{doc:`# {me|Gustavo Rocha} · Analista de TI
 ## Experiência
-Na {alb|Alberflex} (2025–2026), participei da implantação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 usuários.
+Em janeiro de 2027, começo como Analista SAP Júnior na {upper|Upper Group}, parceira Gold da SAP.
+Na {alb|Alberflex} (2024–2026), participei da implantação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 usuários.
 Adequei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
 Criei o {etq|Gerenciador de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local usando {qwen|Qwen3}.
@@ -226,10 +227,11 @@ Pós em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, pesquisando {rag|RAG} e LLMs.
 ## Canal
 Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
-        e:{worked:'trabalhou_em',impl:'implantou',with:'com',uses:'usa',adapt:'adequado_à',migr:'migrado_para',runs:'roda_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'pesquisa',special:'aluno_especial',hosts:'apresenta'}},
+        e:{joins:'começa_em',worked:'trabalhou_em',impl:'implantou',with:'com',uses:'usa',adapt:'adequado_à',migr:'migrado_para',runs:'roda_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'pesquisa',special:'aluno_especial',hosts:'apresenta'}},
       'pt-PT':{doc:`# {me|Gustavo Rocha} · Analista de TI
 ## Experiência
-Na {alb|Alberflex} (2025–2026), participei na implementação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 utilizadores.
+Em janeiro de 2027, começo como Analista SAP Júnior na {upper|Upper Group}, parceira Gold da SAP.
+Na {alb|Alberflex} (2024–2026), participei na implementação do {prot|TOTVS Protheus} com a {totvs|TOTVS Brasil}, para mais de 300 utilizadores.
 Adaptei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
 Criei o {etq|Gestor de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local a usar o {qwen|Qwen3}.
@@ -238,10 +240,11 @@ Pós-graduação em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, a investigar {rag|RAG} e LLMs.
 ## Canal
 Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
-        e:{worked:'trabalhou_em',impl:'implementou',with:'com',uses:'usa',adapt:'adaptado_à',migr:'migrado_para',runs:'corre_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'investiga',special:'aluno_especial',hosts:'apresenta'}},
+        e:{joins:'começa_em',worked:'trabalhou_em',impl:'implementou',with:'com',uses:'usa',adapt:'adaptado_à',migr:'migrado_para',runs:'corre_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'investiga',special:'aluno_especial',hosts:'apresenta'}},
       en:{doc:`# {me|Gustavo Rocha} · IT Analyst
 ## Experience
-At {alb|Alberflex} (2025–2026), I helped deploy {prot|TOTVS Protheus} with {totvs|TOTVS Brasil} for more than 300 users.
+In January 2027, I start as a Junior SAP Analyst at {upper|Upper Group}, an SAP Gold Partner.
+At {alb|Alberflex} (2024–2026), I helped deploy {prot|TOTVS Protheus} with {totvs|TOTVS Brasil} for more than 300 users.
 I adapted {logix|TOTVS Logix} to the {rt|2026 tax reform}.
 I migrated data from {ora|Oracle} to {sql|SQL Server}.
 I built the {etq|Label Manager} with {react|React and Node.js} and an {ia|AI assistant} using local {rag|RAG} with {qwen|Qwen3}.
@@ -250,10 +253,11 @@ Postgrad in Full Stack at {fiap|FIAP} and AI at {isep|ISEP}, in Porto.
 Special student at {uni|Unicamp}, researching {rag|RAG} and LLMs.
 ## Channel
 Videos on IT, careers and AI on {yt|YouTube}.`,
-        e:{worked:'worked_at',impl:'deployed',with:'with',uses:'uses',adapt:'adapted_to',migr:'migrated_to',runs:'runs_on',built:'built',stack:'built_with',studied:'studied_at',research:'researches',special:'special_student',hosts:'hosts'}},
+        e:{joins:'starts_at',worked:'worked_at',impl:'deployed',with:'with',uses:'uses',adapt:'adapted_to',migr:'migrated_to',runs:'runs_on',built:'built',stack:'built_with',studied:'studied_at',research:'researches',special:'special_student',hosts:'hosts'}},
       es:{doc:`# {me|Gustavo Rocha} · Analista de TI
 ## Experiencia
-En {alb|Alberflex} (2025–2026), participé en la implantación de {prot|TOTVS Protheus} con {totvs|TOTVS Brasil}, para más de 300 usuarios.
+En enero de 2027, empiezo como Analista SAP Junior en {upper|Upper Group}, partner Gold de SAP.
+En {alb|Alberflex} (2024–2026), participé en la implantación de {prot|TOTVS Protheus} con {totvs|TOTVS Brasil}, para más de 300 usuarios.
 Adecué {logix|TOTVS Logix} a la {rt|reforma tributaria de 2026}.
 Migré datos de {ora|Oracle} a {sql|SQL Server}.
 Creé el {etq|Gestor de Etiquetas} en {react|React y Node.js} y un {ia|Asistente de IA} con {rag|RAG} local usando {qwen|Qwen3}.
@@ -262,17 +266,17 @@ Posgrado en Full Stack en {fiap|FIAP} e IA en el {isep|ISEP}, en Oporto.
 Alumno especial en la {uni|Unicamp}, investigando {rag|RAG} y LLMs.
 ## Canal
 Videos sobre TI, carrera e IA en {yt|YouTube}.`,
-        e:{worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
+        e:{joins:'empieza_en',worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
     };
     const EDGES=[['me','alb','worked'],['alb','prot','impl'],['prot','totvs','with'],['alb','logix','uses'],['logix','rt','adapt'],['ora','sql','migr'],['prot','sql','runs'],
-      ['me','etq','built'],['etq','react','stack'],['me','ia','built'],['ia','rag','uses'],['ia','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts']];
+      ['me','etq','built'],['etq','react','stack'],['me','ia','built'],['ia','rag','uses'],['ia','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts'],['me','upper','joins']];
     /* posição de cada nó: largo (desktop) e alto (celular); o rótulo fica à direita do ponto */
     const LAY={
-      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],ia:[108,408],rag:[90,354],qwen:[60,438],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450]}},
-      tall:{w:320,h:500,fs:12,lh:21,tx:22,el:10.5,
+      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],ia:[108,408],rag:[90,354],qwen:[60,438],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450],upper:[400,292]}},
+      tall:{w:340,h:500,fs:12,lh:21,tx:22,el:10.5,
         /* onde fica o rótulo de cada ligação, de 0 (origem) a 1 (destino), na ordem de EDGES; ajustado para nenhum texto encostar em outro */
-        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.5,.5,.62,.74,.5,.59,.53,.46],
-        pos:{me:[122,267],alb:[158,176],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],ia:[82,440],rag:[38,404],qwen:[22,476],uni:[13,332],isep:[10,190],fiap:[30,132],yt:[240,312]}}
+        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.5,.5,.62,.74,.5,.59,.53,.3,.76],
+        pos:{me:[122,267],alb:[158,176],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],ia:[82,440],rag:[38,404],qwen:[22,476],uni:[13,332],isep:[10,190],fiap:[30,132],yt:[240,312],upper:[250,291]}}
     };
     const svg=kgSec.querySelector('.kg-svg'),sr=kgSec.querySelector('.kg-sr'),track=kgSec.querySelector('.kg-track'),sticky=kgSec.querySelector('.kg-sticky');
     const steps=[...kgSec.querySelectorAll('.kg-step')],pills=[...kgSec.querySelectorAll('.kg-pills button')];

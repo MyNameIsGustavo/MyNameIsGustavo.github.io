@@ -60,7 +60,7 @@
       "destinatario": "À equipe de recrutamento",
       "saudacao": "Olá,",
       "paragrafos": [
-        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma indústria de móveis que entrega para todo o Brasil, ajudei a colocar o TOTVS Protheus em produção para mais de 300 usuários e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI.",
+        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma indústria de móveis que entrega para todo o Brasil, ajudei a colocar o TOTVS Protheus em produção para mais de 300 usuários e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI. Em janeiro de 2027, começo como Analista SAP Júnior na Upper Group, parceira Gold da SAP.",
         "Minha relação com tecnologia começou cedo, dos microcontroladores ao desenvolvimento de software. Entrei como Aprendiz de TI em maio de 2024, atendendo usuários, mantendo sistemas em Java e extraindo dados do Oracle. Como Assistente, cheguei no meio da implantação do Protheus e segui no projeto até a entrada em produção, conduzida com a TOTVS Brasil: do levantamento de requisitos com os key users à configuração e validação dos módulos de Faturamento, Financeiro, Compras, Configurador e Gestão de Contratos.",
         "Como Analista Júnior, migrei os dados do ERP legado, em Oracle, para o Protheus, em SQL Server, e todos os clientes chegaram com o vendedor preenchido. Também adequei o TOTVS Logix à reforma tributária de 2026, sem parar o faturamento. Como Analista Pleno, passei a criar sistemas para a fábrica e para a TI. O Gerenciador de Etiquetas, em validação na fábrica, confere cada volume em três pontos de leitura e bloqueia a carga quando aparece um volume de outro pedido. O Assistente de IA da TI responde com os procedimentos internos usando RAG e um modelo que roda num servidor da empresa, sem nuvem, e já é usado por toda a equipe de TI.",
         "Em paralelo, estudei inteligência artificial no ISEP, do Politécnico do Porto, em Portugal, e hoje sou aluno especial no Instituto de Computação da Unicamp, onde pesquiso a segurança de sistemas RAG. Também volto à FATEC Sorocaba para dar palestras e cursos aos alunos e mantenho um canal no YouTube sobre TI na prática, que já soma {total} visualizações desde janeiro de 2026, com {videos} vídeos e {shorts} Shorts.",
@@ -87,7 +87,7 @@
     },
     "trajetoria": {
       "titulo": "Trajetória",
-      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026.",
+      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026, e Upper Group a partir de janeiro de 2027.",
       "fatos": [
         {
           "valor": "2 anos e 8 meses",
@@ -143,6 +143,14 @@
             "Assistente de IA com RAG e aplicação de tool calling, com o Qwen3:4B rodando localmente.",
             "Customizações em ADVPL para ordens de produção e para o OMS."
           ]
+        },
+        {
+          "periodo": "jan 2027, atual",
+          "cargo": "Analista SAP Júnior",
+          "resumo": "Começo em janeiro de 2027 na Upper Group, parceira Gold da SAP com mais de 20 anos de implantação, treinamento e suporte do SAP Business One.",
+          "feitos": [],
+          "empresa": "Upper Group",
+          "logo": "img/logos/upper.png"
         }
       ]
     },
@@ -275,7 +283,7 @@
       "destinatario": "À equipa de recrutamento",
       "saudacao": "Olá,",
       "paragrafos": [
-        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma fábrica de mobiliário que entrega para todo o Brasil, ajudei a pôr o TOTVS Protheus em produção para mais de 300 utilizadores e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI.",
+        "Sou analista de TI e trabalho no ponto em que o ERP encontra o desenvolvimento. Em dois anos e oito meses na Alberflex, uma fábrica de mobiliário que entrega para todo o Brasil, ajudei a pôr o TOTVS Protheus em produção para mais de 300 utilizadores e passei a criar sistemas e inteligência artificial aplicada para a fábrica e para a TI. Em janeiro de 2027, começo como Analista SAP Júnior na Upper Group, parceira Gold da SAP.",
         "A minha relação com a tecnologia começou cedo, dos microcontroladores ao desenvolvimento de software. Entrei como Aprendiz de TI em maio de 2024, a dar apoio aos utilizadores, a manter sistemas em Java e a extrair dados do Oracle. Como Assistente, cheguei a meio da implementação do Protheus e acompanhei o projeto até à entrada em produção, conduzida com a TOTVS Brasil: do levantamento de requisitos com os key users à configuração e validação dos módulos de Faturação, Financeiro, Compras, Configurador e Gestão de Contratos.",
         "Como Analista Júnior, migrei os dados do ERP antigo, em Oracle, para o Protheus, em SQL Server, e todos os clientes chegaram com o vendedor preenchido. Também adaptei o TOTVS Logix à reforma tributária de 2026, sem parar a faturação. Como Analista Intermédio, passei a criar sistemas para a fábrica e para a TI. O Gestor de Etiquetas, em validação na fábrica, confere cada volume em três pontos de leitura e bloqueia a carga quando aparece um volume de outra encomenda. O Assistente de IA da equipa de TI responde com os procedimentos internos através de RAG e de um modelo que corre num servidor da empresa, sem nuvem, e já é usado por toda a equipa de TI.",
         "Em paralelo, estudei inteligência artificial no ISEP, do Politécnico do Porto, e hoje sou aluno especial no Instituto de Computação da Unicamp, onde investigo a segurança de sistemas RAG. Também volto à FATEC Sorocaba para dar palestras e cursos aos alunos e mantenho um canal no YouTube sobre TI na prática, que já soma {total} visualizações desde janeiro de 2026, com {videos} vídeos e {shorts} Shorts.",
@@ -302,7 +310,7 @@
     },
     "trajetoria": {
       "titulo": "Percurso",
-      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026.",
+      "sub": "Alberflex, Sorocaba (SP), de maio de 2024 a dezembro de 2026, e Upper Group a partir de janeiro de 2027.",
       "fatos": [
         {
           "valor": "2 anos e 8 meses",
@@ -358,6 +366,14 @@
             "Assistente de IA com RAG e aplicação de tool calling, com o Qwen3:4B a correr localmente.",
             "Personalizações em ADVPL para ordens de produção e para o OMS."
           ]
+        },
+        {
+          "periodo": "jan 2027, atual",
+          "cargo": "Analista SAP Júnior",
+          "resumo": "Começo em janeiro de 2027 na Upper Group, parceira Gold da SAP com mais de 20 anos de implementação, formação e suporte do SAP Business One.",
+          "feitos": [],
+          "empresa": "Upper Group",
+          "logo": "img/logos/upper.png"
         }
       ]
     },
@@ -490,7 +506,7 @@
       "destinatario": "Al equipo de selección",
       "saudacao": "Hola:",
       "paragrafos": [
-        "Soy analista de TI y trabajo en el punto donde el ERP se encuentra con el desarrollo. En dos años y ocho meses en Alberflex, una fábrica de muebles que entrega en todo Brasil, ayudé a poner TOTVS Protheus en producción para más de 300 usuarios y empecé a crear sistemas e inteligencia artificial aplicada para la fábrica y para TI.",
+        "Soy analista de TI y trabajo en el punto donde el ERP se encuentra con el desarrollo. En dos años y ocho meses en Alberflex, una fábrica de muebles que entrega en todo Brasil, ayudé a poner TOTVS Protheus en producción para más de 300 usuarios y empecé a crear sistemas e inteligencia artificial aplicada para la fábrica y para TI. En enero de 2027, empiezo como Analista SAP Junior en Upper Group, partner Gold de SAP.",
         "Mi relación con la tecnología empezó temprano, de los microcontroladores al desarrollo de software. Entré como Aprendiz de TI en mayo de 2024, dando soporte a usuarios, manteniendo sistemas en Java y extrayendo datos de Oracle. Como Asistente, llegué en medio de la implantación de Protheus y seguí en el proyecto hasta la puesta en producción, realizada junto con TOTVS Brasil: desde el levantamiento de requisitos con los key users hasta la configuración y validación de los módulos de Facturación, Finanzas, Compras, Configurador y Gestión de Contratos.",
         "Como Analista Júnior, migré los datos del ERP heredado, en Oracle, a Protheus, en SQL Server, y todos los clientes llegaron con el vendedor asignado. También adapté TOTVS Logix a la reforma tributaria de 2026 sin detener la facturación. Como Analista Semi Senior, empecé a crear sistemas para la fábrica y para TI. El Gestor de Etiquetas, en validación en la fábrica, revisa cada bulto en tres puntos de lectura y bloquea la carga cuando aparece un bulto de otro pedido. El Asistente de IA de TI responde con los procedimientos internos usando RAG y un modelo que corre en un servidor de la empresa, sin nube, y ya lo usa todo el equipo de TI.",
         "En paralelo, estudié inteligencia artificial en el ISEP, del Politécnico de Oporto, y hoy soy alumno especial en el Instituto de Computación de la Unicamp, donde investigo la seguridad de los sistemas RAG. También vuelvo a la FATEC Sorocaba para dar charlas y cursos a los alumnos y mantengo un canal de YouTube sobre TI en la práctica, que ya suma {total} visualizaciones desde enero de 2026, con {videos} videos y {shorts} Shorts.",
@@ -517,7 +533,7 @@
     },
     "trajetoria": {
       "titulo": "Trayectoria",
-      "sub": "Alberflex, Sorocaba (SP, Brasil), de mayo de 2024 a diciembre de 2026.",
+      "sub": "Alberflex, Sorocaba (SP, Brasil), de mayo de 2024 a diciembre de 2026, y Upper Group desde enero de 2027.",
       "fatos": [
         {
           "valor": "2 años y 8 meses",
@@ -573,6 +589,14 @@
             "Asistente de IA con RAG y aplicación de tool calling, con Qwen3:4B corriendo localmente.",
             "Personalizaciones en ADVPL para órdenes de producción y para el OMS."
           ]
+        },
+        {
+          "periodo": "ene 2027, actual",
+          "cargo": "Analista SAP Junior",
+          "resumo": "Empiezo en enero de 2027 en Upper Group, partner Gold de SAP con más de 20 años de implantación, capacitación y soporte de SAP Business One.",
+          "feitos": [],
+          "empresa": "Upper Group",
+          "logo": "img/logos/upper.png"
         }
       ]
     },
@@ -705,7 +729,7 @@
       "destinatario": "To the hiring team",
       "saudacao": "Hello,",
       "paragrafos": [
-        "I am an IT analyst who works where the ERP meets software development. In two years and eight months at Alberflex, a furniture manufacturer that ships all over Brazil, I helped take TOTVS Protheus live for more than 300 users and went on to build systems and applied AI for the factory and for IT.",
+        "I am an IT analyst who works where the ERP meets software development. In two years and eight months at Alberflex, a furniture manufacturer that ships all over Brazil, I helped take TOTVS Protheus live for more than 300 users and went on to build systems and applied AI for the factory and for IT. In January 2027, I start as a Junior SAP Analyst at Upper Group, an SAP Gold Partner.",
         "My relationship with technology started early, from microcontrollers to software development. I joined as an IT Apprentice in May 2024, supporting users, maintaining Java systems and pulling data from Oracle. As an IT Assistant, I arrived in the middle of the Protheus rollout and stayed on the project until go-live, run together with TOTVS Brasil: from gathering requirements with key users to configuring and validating the Billing, Finance, Purchasing, Configurator and Contract Management modules.",
         "As a Junior Analyst, I migrated the data from the legacy ERP on Oracle to Protheus on SQL Server, and every customer arrived with a sales rep assigned. I also adapted TOTVS Logix to Brazil’s 2026 tax reform without stopping invoicing. As a Mid-level Analyst, I started building systems for the factory and for IT. The Label Manager, now being validated at the factory, checks every package at three scan points and blocks the load when a package from another order shows up. The IT team AI assistant answers with the team’s internal procedures using RAG and a model that runs on a company server, with no cloud, and the whole IT team already uses it.",
         "Alongside work, I studied artificial intelligence at ISEP, part of the Polytechnic of Porto in Portugal, and I am now a special student at Unicamp’s Institute of Computing, where I research the security of RAG systems. I also go back to FATEC Sorocaba to give talks and courses to students, and I run a YouTube channel about hands-on IT, with {total} views since January 2026 across {videos} videos and {shorts} Shorts.",
@@ -732,7 +756,7 @@
     },
     "trajetoria": {
       "titulo": "Career",
-      "sub": "Alberflex, Sorocaba, Brazil, May 2024 to December 2026.",
+      "sub": "Alberflex, Sorocaba, Brazil, May 2024 to December 2026, and Upper Group from January 2027.",
       "fatos": [
         {
           "valor": "2 years 8 months",
@@ -788,6 +812,14 @@
             "RAG AI assistant and a tool calling application, both with Qwen3:4B running locally.",
             "ADVPL customizations for production orders and for OMS."
           ]
+        },
+        {
+          "periodo": "Jan 2027, present",
+          "cargo": "Junior SAP Analyst",
+          "resumo": "I start in January 2027 at Upper Group, an SAP Gold Partner with more than 20 years of SAP Business One implementation, training and support.",
+          "feitos": [],
+          "empresa": "Upper Group",
+          "logo": "img/logos/upper.png"
         }
       ]
     },
