@@ -385,7 +385,9 @@ strong{font-weight:500;color:var(--ink)}
 .lg.flag{padding:0;border-color:transparent;overflow:hidden}
 .md li>.lg.flag{padding:0}
 .lg.flag img,.md li>.lg.flag img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
-@media (min-width:700px){.md ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:700px){.md ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* o item que sobra sozinho na última linha ocupa as duas colunas */
+  .md li:last-child:nth-child(odd):not(:first-child){grid-column:1/-1}}
 @media (max-width:699px){.mctl{top:6px;right:6px;grid-auto-flow:column;gap:3px}.mctl button{width:32px;height:32px;font-size:12px}.mhint{display:none}}
 @media (max-width:479px){.mtabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (hover:none){.mhint{display:none}}
