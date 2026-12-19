@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T15:49:59.848Z",
-  "total": 3975,
+  "updated": "2026-12-19T15:02:09.318Z",
+  "total": 3982,
   "videos": {
     "count": 14,
-    "views": 986,
+    "views": 990,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
-      "views": 397
+      "views": 399
     }
   },
   "shorts": {
     "count": 24,
-    "views": 2989,
+    "views": 2992,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1866
+      "views": 1869
     }
   },
   "latest": [
@@ -36,7 +36,7 @@
       "id": "9Aobd4aURUk",
       "title": "Intercâmbio em Portugal pela FIAP: estudei IA no Porto (ISEP)",
       "published": "2026-10-13T22:00:08Z",
-      "views": 87
+      "views": 89
     }
   ]
 }
