@@ -1,6 +1,6 @@
 # MyNameIsGustavo.github.io - Portfólio pessoal
 
-Código-fonte do site pessoal de **Gustavo Rocha Maia**, publicado no GitHub Pages em **https://mynameisgustavo.github.io/**.
+Código-fonte do site pessoal de **Gustavo Rocha Maia**, publicado no GitHub Pages em **https://gustavorocha.dev/**.
 
 O site é um portfólio profissional que apresenta quem é o Gustavo, sua trajetória, os projetos desenvolvidos (incluindo projetos de ERP TOTVS, integrações e inteligência artificial aplicada), a experiência internacional, a formação e as certificações, as palestras e o trabalho voluntário, e o canal no YouTube. Ele está disponível em quatro idiomas: português do Brasil, português de Portugal, espanhol e inglês.
 
@@ -110,6 +110,6 @@ YT_API_KEY=sua_chave node tools/update-stats.mjs
 
 ## Contato
 
-- Site: https://mynameisgustavo.github.io/
+- Site: https://gustavorocha.dev/
 - GitHub: https://github.com/MyNameIsGustavo
 - LinkedIn: https://www.linkedin.com/in/gustavorochamaia/

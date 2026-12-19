@@ -41,7 +41,7 @@ Outras opções:
 ## Limites
 
 - Nenhum leitor de PDF comum (Chrome, Edge, Acrobat, Preview do Mac, Gmail, celular) anima um GIF dentro do PDF: ele apareceria parado. Por isso a carta mostra uma imagem por projeto, com o botão de play, e o clique, ou o código QR ao lado, abre o GIF animado.
-- Os links e os códigos QR apontam para https://mynameisgustavo.github.io/: só funcionam depois do push, com a pasta `carta/animacoes/` junto.
+- Os links e os códigos QR apontam para https://gustavorocha.dev/: só funcionam depois do push, com a pasta `carta/animacoes/` junto.
 - O e-mail fica de fora da carta até você decidir qual publicar.
 
 ## Cache dos PDFs
