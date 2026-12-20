@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-19T15:02:09.318Z",
-  "total": 3982,
+  "updated": "2026-12-20T15:17:24.373Z",
+  "total": 3992,
   "videos": {
     "count": 14,
-    "views": 990,
+    "views": 997,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
-      "views": 399
+      "views": 401
     }
   },
   "shorts": {
     "count": 24,
-    "views": 2992,
+    "views": 2995,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1869
+      "views": 1871
     }
   },
   "latest": [
