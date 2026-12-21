@@ -1,42 +1,42 @@
 {
-  "updated": "2026-12-20T15:17:24.373Z",
-  "total": 3992,
+  "updated": "2026-12-21T19:09:08.655Z",
+  "total": 4010,
   "videos": {
-    "count": 14,
-    "views": 997,
+    "count": 15,
+    "views": 1007,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
-      "views": 401
+      "views": 403
     }
   },
   "shorts": {
     "count": 24,
-    "views": 2995,
+    "views": 3003,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1871
+      "views": 1878
     }
   },
   "latest": [
     {
+      "id": "0kQBzYnl1Co",
+      "title": "Tecnologia na Prática: ERP, IA, Banco de Dados e Carreira em TI | Trailer",
+      "published": "2026-12-21T14:05:15Z",
+      "views": 3
+    },
+    {
       "id": "L-AumYepjkA",
       "title": "Faculdade de TI ainda vale a pena? Minha opinião",
       "published": "2026-10-16T22:10:19Z",
-      "views": 51
+      "views": 52
     },
     {
       "id": "IAAMyfLn21Y",
       "title": "Vibe coding funciona? Como eu programo com IA",
       "published": "2026-10-14T22:24:48Z",
       "views": 70
-    },
-    {
-      "id": "9Aobd4aURUk",
-      "title": "Intercâmbio em Portugal pela FIAP: estudei IA no Porto (ISEP)",
-      "published": "2026-10-13T22:00:08Z",
-      "views": 89
     }
   ]
 }
