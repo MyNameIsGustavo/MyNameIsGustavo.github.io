@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T19:09:08.655Z",
-  "total": 4010,
+  "updated": "2026-12-22T16:54:53.816Z",
+  "total": 4016,
   "videos": {
     "count": 15,
-    "views": 1007,
+    "views": 1011,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
@@ -12,11 +12,11 @@
   },
   "shorts": {
     "count": 24,
-    "views": 3003,
+    "views": 3005,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1878
+      "views": 1880
     }
   },
   "latest": [
@@ -24,7 +24,7 @@
       "id": "0kQBzYnl1Co",
       "title": "Tecnologia na Prática: ERP, IA, Banco de Dados e Carreira em TI | Trailer",
       "published": "2026-12-21T14:05:15Z",
-      "views": 3
+      "views": 6
     },
     {
       "id": "L-AumYepjkA",
