@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29T17:22:09.043Z",
-  "total": 4073,
+  "updated": "2026-12-30T20:00:09.634Z",
+  "total": 4119,
   "videos": {
     "count": 15,
-    "views": 1035,
+    "views": 1046,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
@@ -12,11 +12,11 @@
   },
   "shorts": {
     "count": 24,
-    "views": 3038,
+    "views": 3073,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1911
+      "views": 1918
     }
   },
   "latest": [
@@ -24,13 +24,13 @@
       "id": "0kQBzYnl1Co",
       "title": "Tecnologia na Prática: ERP, IA, Banco de Dados e Carreira em TI | Trailer",
       "published": "2026-12-21T14:05:15Z",
-      "views": 10
+      "views": 11
     },
     {
       "id": "L-AumYepjkA",
       "title": "Faculdade de TI ainda vale a pena? Minha opinião",
       "published": "2026-10-16T22:10:19Z",
-      "views": 52
+      "views": 55
     },
     {
       "id": "IAAMyfLn21Y",
