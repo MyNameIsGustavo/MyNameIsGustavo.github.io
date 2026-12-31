@@ -53,8 +53,7 @@ p.msg{margin:12px 0 0;color:var(--mute)}
     en:{k:'Error 404',h:'This page doesn’t exist',m:'The address may have changed or been mistyped. Everything on the site is still on the home page.',b1:'Back to home',b2:'Get in touch',t:'Page not found'},
     es:{k:'Error 404',h:'Esta página no existe',m:'La dirección puede haber cambiado o estar mal escrita. Todo el contenido del sitio sigue en la página de inicio.',b1:'Volver al inicio',b2:'Contactarme',t:'Página no encontrada'}
   };
-  var l=null;try{l=localStorage.getItem('lang')}catch(e){}
-  if(!l){var n=(navigator.language||'').toLowerCase();l=n==='pt-pt'?'pt-PT':n.indexOf('es')===0?'es':n.indexOf('en')===0?'en':'pt-BR';}
+  var l=null;try{l=localStorage.getItem('idioma')}catch(e){}
   var d=T[l];
   if(d){document.documentElement.lang=l;document.title=d.t+' | Gustavo Rocha';
     [].forEach.call(document.querySelectorAll('[data-t]'),function(el){if(d[el.dataset.t])el.textContent=d[el.dataset.t];});}

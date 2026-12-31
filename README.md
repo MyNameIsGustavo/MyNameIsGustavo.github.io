@@ -23,7 +23,7 @@ Além disso, o site mostra o calendário de contribuições do GitHub e tem uma 
 
 ## Funcionalidades
 
-- **Quatro idiomas** (\`pt-BR\`, \`pt-PT\`, \`es\` e \`en\`), com escolha salva no navegador e detecção do idioma do visitante.
+- **Quatro idiomas** (\`pt-BR\`, \`pt-PT\`, \`es\` e \`en\`), com o português do Brasil como padrão e a escolha do visitante salva no navegador.
 - **Seção de projetos com animações 3D** feitas em three.js. O conteúdo vem de \`data/projetos.json\` e é gerado no build, ficando no HTML estático para buscadores e leitores de tela. O three.js só é baixado quando alguém abre uma animação.
 - **Carta de apresentação em PDF** em cada idioma, com GIFs animados dos projetos, além do currículo.
 - **Números do canal no YouTube** atualizados automaticamente todos os dias por um workflow do GitHub Actions.
