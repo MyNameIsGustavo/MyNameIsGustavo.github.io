@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T20:00:09.634Z",
-  "total": 4119,
+  "updated": "2026-12-31T17:18:26.445Z",
+  "total": 4138,
   "videos": {
     "count": 15,
-    "views": 1046,
+    "views": 1053,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
@@ -12,11 +12,11 @@
   },
   "shorts": {
     "count": 24,
-    "views": 3073,
+    "views": 3085,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1918
+      "views": 1921
     }
   },
   "latest": [
@@ -24,19 +24,19 @@
       "id": "0kQBzYnl1Co",
       "title": "Tecnologia na Prática: ERP, IA, Banco de Dados e Carreira em TI | Trailer",
       "published": "2026-12-21T14:05:15Z",
-      "views": 11
+      "views": 13
     },
     {
       "id": "L-AumYepjkA",
       "title": "Faculdade de TI ainda vale a pena? Minha opinião",
       "published": "2026-10-16T22:10:19Z",
-      "views": 55
+      "views": 56
     },
     {
       "id": "IAAMyfLn21Y",
       "title": "Vibe coding funciona? Como eu programo com IA",
       "published": "2026-10-14T22:24:48Z",
-      "views": 70
+      "views": 71
     }
   ]
 }
