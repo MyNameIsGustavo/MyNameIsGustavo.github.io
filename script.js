@@ -239,12 +239,14 @@ Na {alb|Alberflex} (2024–2026), participei da implantação do {prot|TOTVS Pro
 Adequei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
 Criei o {etq|Gerenciador de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local usando {qwen|Qwen3}.
+## Projeto próprio
+Fundei o {sk|Sidekiddo}, app Android em {kt|Kotlin}, com landing e API em {react|React e Node.js} e dados no {supa|Supabase}.
 ## Formação
 Pós em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, pesquisando {rag|RAG} e LLMs.
 ## Canal
 Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
-        e:{joins:'começa_em',worked:'trabalhou_em',impl:'implantou',with:'com',uses:'usa',adapt:'adequado_à',migr:'migrado_para',runs:'roda_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'pesquisa',special:'aluno_especial',hosts:'apresenta'}},
+        e:{founded:'fundou',joins:'começa_em',worked:'trabalhou_em',impl:'implantou',with:'com',uses:'usa',adapt:'adequado_à',migr:'migrado_para',runs:'roda_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'pesquisa',special:'aluno_especial',hosts:'apresenta'}},
       'pt-PT':{doc:`# {me|Gustavo Rocha} · Analista de TI
 ## Experiência
 Em janeiro de 2027, começo como Analista SAP Júnior na {upper|Upper Group}, parceira Gold da SAP.
@@ -252,12 +254,14 @@ Na {alb|Alberflex} (2024–2026), participei na implementação do {prot|TOTVS P
 Adaptei o {logix|TOTVS Logix} à {rt|reforma tributária de 2026}.
 Migrei dados do {ora|Oracle} para o {sql|SQL Server}.
 Criei o {etq|Gestor de Etiquetas} em {react|React e Node.js} e um {ia|Assistente de IA} com {rag|RAG} local a usar o {qwen|Qwen3}.
+## Projeto próprio
+Fundei o {sk|Sidekiddo}, app Android em {kt|Kotlin}, com landing e API em {react|React e Node.js} e dados no {supa|Supabase}.
 ## Formação
 Pós-graduação em Full Stack na {fiap|FIAP} e IA no {isep|ISEP}, no Porto.
 Aluno especial na {uni|Unicamp}, a investigar {rag|RAG} e LLMs.
 ## Canal
 Vídeos sobre TI, carreira e IA no {yt|YouTube}.`,
-        e:{joins:'começa_em',worked:'trabalhou_em',impl:'implementou',with:'com',uses:'usa',adapt:'adaptado_à',migr:'migrado_para',runs:'corre_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'investiga',special:'aluno_especial',hosts:'apresenta'}},
+        e:{founded:'fundou',joins:'começa_em',worked:'trabalhou_em',impl:'implementou',with:'com',uses:'usa',adapt:'adaptado_à',migr:'migrado_para',runs:'corre_em',built:'criou',stack:'feito_em',studied:'estudou_em',research:'investiga',special:'aluno_especial',hosts:'apresenta'}},
       en:{doc:`# {me|Gustavo Rocha} · IT Analyst
 ## Experience
 In January 2027, I start as a Junior SAP Analyst at {upper|Upper Group}, an SAP Gold Partner.
@@ -265,12 +269,14 @@ At {alb|Alberflex} (2024–2026), I helped deploy {prot|TOTVS Protheus} with {to
 I adapted {logix|TOTVS Logix} to the {rt|2026 tax reform}.
 I migrated data from {ora|Oracle} to {sql|SQL Server}.
 I built the {etq|Label Manager} with {react|React and Node.js} and an {ia|AI assistant} using local {rag|RAG} with {qwen|Qwen3}.
+## Own product
+I founded {sk|Sidekiddo}, an Android app in {kt|Kotlin}, with the landing page and API in {react|React and Node.js} and data on {supa|Supabase}.
 ## Education
 Postgrad in Full Stack at {fiap|FIAP} and AI at {isep|ISEP}, in Porto.
 Special student at {uni|Unicamp}, researching {rag|RAG} and LLMs.
 ## Channel
 Videos on IT, careers and AI on {yt|YouTube}.`,
-        e:{joins:'starts_at',worked:'worked_at',impl:'deployed',with:'with',uses:'uses',adapt:'adapted_to',migr:'migrated_to',runs:'runs_on',built:'built',stack:'built_with',studied:'studied_at',research:'researches',special:'special_student',hosts:'hosts'}},
+        e:{founded:'founded',joins:'starts_at',worked:'worked_at',impl:'deployed',with:'with',uses:'uses',adapt:'adapted_to',migr:'migrated_to',runs:'runs_on',built:'built',stack:'built_with',studied:'studied_at',research:'researches',special:'special_student',hosts:'hosts'}},
       es:{doc:`# {me|Gustavo Rocha} · Analista de TI
 ## Experiencia
 En enero de 2027, empiezo como Analista SAP Junior en {upper|Upper Group}, partner Gold de SAP.
@@ -278,22 +284,25 @@ En {alb|Alberflex} (2024–2026), participé en la implantación de {prot|TOTVS 
 Adecué {logix|TOTVS Logix} a la {rt|reforma tributaria de 2026}.
 Migré datos de {ora|Oracle} a {sql|SQL Server}.
 Creé el {etq|Gestor de Etiquetas} en {react|React y Node.js} y un {ia|Asistente de IA} con {rag|RAG} local usando {qwen|Qwen3}.
+## Producto propio
+Fundé {sk|Sidekiddo}, app Android en {kt|Kotlin}, con landing y API en {react|React y Node.js} y datos en {supa|Supabase}.
 ## Formación
 Posgrado en Full Stack en {fiap|FIAP} e IA en el {isep|ISEP}, en Oporto.
 Alumno especial en la {uni|Unicamp}, investigando {rag|RAG} y LLMs.
 ## Canal
 Videos sobre TI, carrera e IA en {yt|YouTube}.`,
-        e:{joins:'empieza_en',worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
+        e:{founded:'fundó',joins:'empieza_en',worked:'trabajó_en',impl:'implantó',with:'con',uses:'usa',adapt:'adecuado_a',migr:'migrado_a',runs:'corre_en',built:'creó',stack:'hecho_en',studied:'estudió_en',research:'investiga',special:'alumno_especial',hosts:'presenta'}}
     };
     const EDGES=[['me','alb','worked'],['alb','prot','impl'],['prot','totvs','with'],['alb','logix','uses'],['logix','rt','adapt'],['ora','sql','migr'],['prot','sql','runs'],
-      ['me','etq','built'],['etq','react','stack'],['me','ia','built'],['ia','rag','uses'],['ia','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts'],['me','upper','joins']];
+      ['me','etq','built'],['etq','react','stack'],['me','ia','built'],['ia','rag','uses'],['ia','qwen','uses'],['me','fiap','studied'],['me','isep','studied'],['me','uni','special'],['uni','rag','research'],['me','yt','hosts'],['me','upper','joins'],
+      ['me','sk','founded'],['sk','kt','stack'],['sk','react','stack'],['sk','supa','uses']];
     /* posição de cada nó: largo (desktop) e alto (celular); o rótulo fica à direita do ponto */
     const LAY={
-      wide:{w:640,h:480,fs:13,lh:24,tx:34,pos:{me:[230,250],alb:[370,185],prot:[460,108],totvs:[350,34],sql:[520,212],ora:[530,300],logix:[240,112],rt:[96,46],etq:[322,338],react:[392,420],ia:[108,408],rag:[90,354],qwen:[60,438],uni:[40,322],isep:[34,236],fiap:[70,156],yt:[250,450],upper:[400,292]}},
-      tall:{w:340,h:500,fs:12,lh:21,tx:22,el:10.5,
+      wide:{w:640,h:500,fs:13,lh:24,tx:34,lt:[.66,.31,.56,.33,.25,.31,.69,.49,.53,.31,.59,.52,.56,.78,.66,.6,.78,.65,.65,.56,.77,.6],pos:{me:[236,251],upper:[397,327],alb:[287,189],prot:[416,77],totvs:[377,15],logix:[240,114],rt:[105,23],ora:[530,300],sql:[520,213],etq:[419,388],react:[363,488],ia:[95,398],rag:[87,354],qwen:[65,444],sk:[273,350],kt:[266,439],supa:[332,395],fiap:[121,95],isep:[61,108],uni:[63,176],yt:[241,460]}},
+      tall:{w:340,h:580,fs:12,lh:21,tx:22,el:10.5,
         /* onde fica o rótulo de cada ligação, de 0 (origem) a 1 (destino), na ordem de EDGES; ajustado para nenhum texto encostar em outro */
-        lt:[.5,.46,.5,.5,.5,.5,.49,.47,.5,.5,.5,.62,.74,.5,.59,.53,.3,.76],
-        pos:{me:[122,267],alb:[158,176],prot:[196,88],totvs:[212,41],sql:[233,156],ora:[236,270],logix:[70,92],rt:[6,16],etq:[136,340],react:[160,424],ia:[82,440],rag:[38,404],qwen:[22,476],uni:[13,332],isep:[10,190],fiap:[30,132],yt:[240,312],upper:[250,291]}}
+        lt:[.78,.54,.5,.53,.28,.68,.74,.71,.78,.59,.53,.42,.46,.58,.71,.69,.65,.64,.54,.5,.49,.5],
+        pos:{me:[117,262],upper:[241,311],alb:[142,170],prot:[196,87],totvs:[212,41],logix:[70,92],rt:[19,11],ora:[240,271],sql:[233,159],etq:[155,353],react:[205,445],ia:[66,441],rag:[41,399],qwen:[31,490],sk:[110,492],kt:[128,552],supa:[24,545],fiap:[47,138],isep:[11,189],uni:[23,336],yt:[199,333]}}
     };
     const svg=kgSec.querySelector('.kg-svg'),sr=kgSec.querySelector('.kg-sr'),track=kgSec.querySelector('.kg-track'),sticky=kgSec.querySelector('.kg-sticky');
     const steps=[...kgSec.querySelectorAll('.kg-step')],pills=[...kgSec.querySelectorAll('.kg-pills button')];
