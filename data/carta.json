@@ -191,6 +191,11 @@
       "certificacoes": "Certificações",
       "certs": [
         {
+          "logo": "img/logos/aws-aip.png",
+          "nome": "AWS Certified AI Practitioner",
+          "det": "AIF-C01, desde jan/2027"
+        },
+        {
           "logo": "img/logos/aws-ccp.png",
           "nome": "AWS Certified Cloud Practitioner",
           "det": "CLF-C02, desde set/2024"
@@ -413,6 +418,11 @@
       },
       "certificacoes": "Certificações",
       "certs": [
+        {
+          "logo": "img/logos/aws-aip.png",
+          "nome": "AWS Certified AI Practitioner",
+          "det": "AIF-C01, desde jan/2027"
+        },
         {
           "logo": "img/logos/aws-ccp.png",
           "nome": "AWS Certified Cloud Practitioner",
@@ -637,6 +647,11 @@
       "certificacoes": "Certificaciones",
       "certs": [
         {
+          "logo": "img/logos/aws-aip.png",
+          "nome": "AWS Certified AI Practitioner",
+          "det": "AIF-C01, desde ene/2027"
+        },
+        {
           "logo": "img/logos/aws-ccp.png",
           "nome": "AWS Certified Cloud Practitioner",
           "det": "CLF-C02, desde sep/2024"
@@ -859,6 +874,11 @@
       },
       "certificacoes": "Certifications",
       "certs": [
+        {
+          "logo": "img/logos/aws-aip.png",
+          "nome": "AWS Certified AI Practitioner",
+          "det": "AIF-C01, since Jan 2027"
+        },
         {
           "logo": "img/logos/aws-ccp.png",
           "nome": "AWS Certified Cloud Practitioner",

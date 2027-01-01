@@ -39,7 +39,7 @@
   const techIcon=k=>{const v=TECH[k];if(!v)return "";return v.startsWith('<')?v:`<img src="img/tech/${v}.svg" alt="" width="16" height="16" loading="lazy" decoding="async">`;};
   const techify=()=>document.querySelectorAll('.stack li,.skills span,.tags span').forEach(el=>{if(el.querySelector('.ti'))return;const ic=[...new Set(el.textContent.split(' · ').map(t=>techIcon(t.trim().toLowerCase())).filter(Boolean))].join('');if(ic)el.insertAdjacentHTML('afterbegin',`<span class="ti">${ic}</span>`);});
   /* carta de apresentação: um PDF por idioma, gerado por tools/carta */
-  const CARTA_V='7341b7c4f1';const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
+  const CARTA_V='c11feed598';const CARTA={'pt-BR':'carta-de-apresentacao-gustavo-rocha.pdf','pt-PT':'carta-de-apresentacao-gustavo-rocha-pt.pdf','es':'carta-de-presentacion-gustavo-rocha.pdf','en':'cover-letter-gustavo-rocha.pdf'};
   const render=l=>{
     lang=l;
     root.lang=l;
