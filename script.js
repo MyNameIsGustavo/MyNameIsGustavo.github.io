@@ -75,7 +75,7 @@
   langBox.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{try{localStorage.setItem('idioma',b.dataset.lang)}catch(e){}apply(b.dataset.lang);setLang(false);langBtn.focus();}));
   document.addEventListener('click',e=>{if(!langBox.contains(e.target))setLang(false);});
   links.forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){setMenu(false);setLang(false);}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(nav.classList.contains('open'))setMenu(false);setLang(false);}});
   nav.querySelector('.scrim').addEventListener('click',()=>setMenu(false));
   nav.querySelector('.collapse').addEventListener('click',()=>{setMenu(false);burger.focus();});
   nav.querySelector('.dhead a').addEventListener('click',()=>setMenu(false));
@@ -154,7 +154,7 @@
     lb.querySelector('.lb-n').addEventListener('click',()=>show(cur+1));
     lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close();});
     lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1);});
-    lb.addEventListener('close',()=>{root.classList.remove('lock');set[cur].focus();});
+    lb.addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))root.classList.remove('lock');set[cur].focus();});
     lbLabel=l=>{lb.querySelector('.lb-x').setAttribute('aria-label',UI[l].lbClose);lb.querySelector('.lb-p').setAttribute('aria-label',UI[l].lbPrev);lb.querySelector('.lb-n').setAttribute('aria-label',UI[l].lbNext);};
   }
 
@@ -165,7 +165,7 @@
     play.addEventListener('click',e=>{e.preventDefault();tocar(bts.find(x=>x.getAttribute('aria-pressed')==='true')||bts[0],true);});
     bts.forEach(b=>b.addEventListener('click',()=>tocar(b,false)));}
 
-  /* fundador: janela com a arquitetura e as decisões de engenharia; a captura da landing só carrega ao abrir */
+  /* fundador: janela com os detalhes e os posts de divulgação; a captura da landing só carrega ao abrir */
   const fdDet=document.getElementById('fd-det'),fdVer=document.querySelector('.fd-ver');
   if(fdDet&&fdVer&&window.HTMLDialogElement){
     fdVer.addEventListener('click',()=>{const im=fdDet.querySelector('img[data-src]');if(im){im.src=im.dataset.src;im.removeAttribute('data-src');}fdDet.showModal();root.classList.add('lock');});
