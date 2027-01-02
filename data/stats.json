@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T17:33:12.673Z",
-  "total": 4142,
+  "updated": "2027-01-02T16:22:50.465Z",
+  "total": 4152,
   "videos": {
     "count": 15,
-    "views": 1054,
+    "views": 1056,
     "top": {
       "id": "XT4obC1SGsk",
       "title": "Estruturas de Dados: Pilhas, Filas, Listas, Árvores e Algoritmos de Ordenação",
@@ -12,11 +12,11 @@
   },
   "shorts": {
     "count": 24,
-    "views": 3088,
+    "views": 3096,
     "top": {
       "id": "yIOqEAgfh_Y",
       "title": "PÓS-TECH NA FIAP",
-      "views": 1924
+      "views": 1932
     }
   },
   "latest": [
@@ -30,7 +30,7 @@
       "id": "L-AumYepjkA",
       "title": "Faculdade de TI ainda vale a pena? Minha opinião",
       "published": "2026-10-16T22:10:19Z",
-      "views": 56
+      "views": 57
     },
     {
       "id": "IAAMyfLn21Y",
